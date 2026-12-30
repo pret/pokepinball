@@ -224,7 +224,7 @@ SoftReset:
 	ld a, $0
 	ld [wUpdateAudioEngineUsingTimerInterrupt], a
 	ld [wToggleAudioEngineUpdateMethod], a
-	ld a, BANK(Func_3c000)
+	ld a, BANK(InitSound_BankF)
 	call SetSongBank
 	ldh a, [hSGBFlag]
 	and a
@@ -2102,7 +2102,7 @@ Main: ; 0x1ffc
 	ld [wd806], a
 	ld a, $4
 	ld [wd807], a
-	callba Func_3c000
+	callba InitSound_BankF
 	ld a, $1
 	ld [wAudioEngineEnabled], a
 	ld a, $37 ; space character for player high scores name

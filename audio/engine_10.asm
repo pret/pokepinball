@@ -1,11 +1,11 @@
-Func_40000:
+InitSound_Bank10:
 	push hl
 	push de
 	push bc
 	push af
-	call Func_40b1b
-	ld hl, wChannel0
-	ld de, wMusicRAMEnd - wChannel0
+	call MusicOff_Bank10
+	ld hl, wChannel1
+	ld de, wMusicRAMEnd - wChannel1
 .clearLoop
 	xor a
 	ld [hli], a
@@ -37,14 +37,14 @@ Func_40000:
 	ld [wPitchSweep], a
 	ld a, $77
 	ld [wVolume], a
-	call Func_40b15
+	call MusicOn_Bank10
 	pop af
 	pop bc
 	pop de
 	pop hl
 	ret
 
-Func_40042:
+LoadChannel_Bank10:
 	ld a, [de]
 	inc de
 	and $7
@@ -100,9 +100,9 @@ Unused_4008b: ; 4008b
 
 PlaySong_Bank10:
 	push de
-	call Func_40000
+	call InitSound_Bank10
 	pop de
-	call Func_40b1b
+	call MusicOff_Bank10
 	ld hl, wMusicID
 	ld [hl], e
 	inc hl
@@ -120,19 +120,19 @@ PlaySong_Bank10:
 	inc a
 .asm_400ac
 	push af
-	call Func_40042
-	call Func_40adf
+	call LoadChannel_Bank10
+	call StartChannel_Bank10
 	pop af
 	dec a
 	jr nz, .asm_400ac
-	call Func_40b15
+	call MusicOn_Bank10
 	ret
 
 Unused_400bb: ; 400bb
 	db $2e, $3d, $3e, $0d, $0e
 
 PlaySoundEffect_Bank10:
-	call Func_40b1b
+	call MusicOff_Bank10
 	ld hl, wMusicID
 	ld [hl], e
 	inc hl
@@ -150,15 +150,15 @@ PlaySoundEffect_Bank10:
 	inc a
 .asm_400d7
 	push af
-	call Func_40042
+	call LoadChannel_Bank10
 	ld hl, $0002
 	add hl, bc
 	set 3, [hl]
-	call Func_40adf
+	call StartChannel_Bank10
 	pop af
 	dec a
 	jr nz, .asm_400d7
-	call Func_40b15
+	call MusicOn_Bank10
 	ret
 
 Unused_400ec:
@@ -168,7 +168,7 @@ Unused_400ec:
 PlayCry_Bank10:
 ; Plays a Pokemon cry.
 ; Input: e = mon id
-	call Func_40b1b
+	call MusicOff_Bank10
 	ld a, e
 	and a
 	ret z
@@ -210,7 +210,7 @@ PlayCry_Bank10:
 	inc a
 .asm_4012a
 	push af
-	call Func_40042
+	call LoadChannel_Bank10
 	ld hl, $0002
 	add hl, bc
 	set 5, [hl]
@@ -234,7 +234,7 @@ PlayCry_Bank10:
 	ld a, [wCryLength + 1]
 	ld [hl], a
 .asm_4015b
-	call Func_40adf
+	call StartChannel_Bank10
 	pop af
 	dec a
 	jr nz, .asm_4012a
@@ -248,21 +248,21 @@ PlayCry_Bank10:
 .asm_40173
 	ld a, $1
 	ld [wSFXPriority], a
-	call Func_40b15
+	call MusicOn_Bank10
 	ret
 
 Unused_4017c: ; 0x4017c
 ; ???
 	db $EE, $CD, $51, $30
 
-Func_40180:
+UpdateSound_Bank10:
 	ld a, [wMusicPlaying]
 	and a
 	ret z
 	xor a
 	ld [wCurChannel], a
 	ld [wSoundOutput], a
-	ld bc, wChannel0
+	ld bc, wChannel1
 .asm_4018f
 	ld hl, $0002
 	add hl, bc
@@ -292,7 +292,7 @@ Func_40180:
 	ld hl, $0003
 	add hl, bc
 	res 1, [hl]
-	call Func_40670
+	call ParseMusic_Bank10
 .asm_401c1
 	ld hl, $000d
 	add hl, bc
@@ -304,17 +304,14 @@ Func_40180:
 	ld [wCurTrackFrequency], a
 	ld a, [hl]
 	ld [wCurTrackFrequency + 1], a
-	call Func_404f0
-	call Func_40632
+	call GeneralHandler_Bank10
+	call HandleNoise_Bank10
 	ld a, [wSFXPriority]
 	and a
 	jr z, .asm_4020a
 	ld a, [wCurChannel]
 	cp $4
 	jr nc, .asm_40219
-	ld hl, wChannel4 + 2
-	bit 0, [hl]
-	jr nz, .asm_40204
 	ld hl, wChannel5 + 2
 	bit 0, [hl]
 	jr nz, .asm_40204
@@ -322,6 +319,9 @@ Func_40180:
 	bit 0, [hl]
 	jr nz, .asm_40204
 	ld hl, wChannel7 + 2
+	bit 0, [hl]
+	jr nz, .asm_40204
+	ld hl, wChannel8 + 2
 	bit 0, [hl]
 	jr z, .asm_4020a
 .asm_40204
@@ -337,7 +337,7 @@ Func_40180:
 	bit 0, [hl]
 	jr nz, .asm_40227
 .asm_40219
-	call Func_4024d
+	call UpdateChannels_Bank10
 	ld hl, $0019
 	add hl, bc
 	ld a, [wSoundOutput]
@@ -358,15 +358,15 @@ Func_40180:
 	ld [wCurChannel], a
 	cp $8
 	jp nz, .asm_4018f
-	call Func_4040d
+	call FadeMusic_Bank10
 	ld a, [wVolume]
 	ldh [rNR50], a
 	ld a, [wSoundOutput]
 	ldh [rNR51], a
 	ret
 
-Func_4024d:
-	ld hl, PointerTable_4025e
+UpdateChannels_Bank10:
+	ld hl, UpdateChannels_ChannelFunctions_Bank10
 	ld a, [wCurChannel]
 	and $7
 	add a
@@ -378,17 +378,17 @@ Func_4024d:
 	ld l, a
 	jp hl
 
-PointerTable_4025e:
-	dw Func_4026e
-	dw Func_402e0
-	dw Func_40349
-	dw Func_403cf
-	dw Func_4026e
-	dw Func_402e0
-	dw Func_40349
-	dw Func_403cf
+UpdateChannels_ChannelFunctions_Bank10:
+	dw UpdateChannels_Channel1_Bank10
+	dw UpdateChannels_Channel2_Bank10
+	dw UpdateChannels_Channel3_Bank10
+	dw UpdateChannels_Channel4_Bank10
+	dw UpdateChannels_Channel1_Bank10
+	dw UpdateChannels_Channel2_Bank10
+	dw UpdateChannels_Channel3_Bank10
+	dw UpdateChannels_Channel4_Bank10
 
-Func_4026e:
+UpdateChannels_Channel1_Bank10:
 	ld hl, $000b
 	add hl, bc
 	bit 3, [hl]
@@ -454,7 +454,7 @@ Func_4026e:
 	ldh [rNR14], a
 	ret
 
-Func_402e0:
+UpdateChannels_Channel2_Bank10:
 	ld hl, $000b
 	add hl, bc
 	bit 5, [hl]
@@ -515,7 +515,7 @@ Func_402e0:
 	ldh [rNR24], a
 	ret
 
-Func_40349:
+UpdateChannels_Channel3_Bank10:
 	ld hl, $000b
 	add hl, bc
 	bit 5, [hl]
@@ -599,7 +599,7 @@ LoadWavePattern_Bank10:
 	ldh [rNR32], a  ; set volume of wave channel
 	ret
 
-Func_403cf:
+UpdateChannels_Channel4_Bank10:
 	ld hl, $000b
 	add hl, bc
 	bit 5, [hl]
@@ -637,7 +637,7 @@ Func_403cf:
 	ldh [rNR44], a
 	ret
 
-Func_4040d:
+FadeMusic_Bank10:
 	ld a, [wMusicFade]
 	and a
 	ret z
@@ -692,7 +692,7 @@ Func_4040d:
 	ld [wVolume], a
 	ret
 
-Func_4045c:
+LoadNote_Bank10:
 	ld hl, $0003
 	add hl, bc
 	bit 1, [hl]
@@ -801,7 +801,7 @@ Func_4045c:
 
 	; fall through
 
-Func_404f0:
+GeneralHandler_Bank10:
 	ld hl, $0003
 	add hl, bc
 	bit 2, [hl]
@@ -1016,7 +1016,7 @@ Func_404f0:
 	set 5, [hl]
 	ret
 
-Func_40632:
+HandleNoise_Bank10:
 	ld hl, $0002
 	add hl, bc
 	bit 4, [hl]
@@ -1057,28 +1057,28 @@ Func_40632:
 	set 4, [hl]
 	ret
 
-Func_40670:
-	call Func_40a10
+ParseMusic_Bank10:
+	call GetMusicByte_Bank10
 	cp $ff
 	jr z, .asm_406c9
 	cp $d0
 	jr c, .asm_40680
 .asm_4067b
-	call Func_40786
-	jr Func_40670
+	call ParseMusicCommand_Bank10
+	jr ParseMusic_Bank10
 
 .asm_40680
 	ld hl, $0002
 	add hl, bc
 	bit 3, [hl]
-	jp nz, Func_40723
+	jp nz, ParseSFXOrCry_Bank10
 	bit 5, [hl]
-	jp nz, Func_40723
+	jp nz, ParseSFXOrCry_Bank10
 	bit 4, [hl]
-	jp nz, Func_40750
+	jp nz, GetNoiseSample_Bank10
 	ld a, [wCurMusicByte]
 	and $f
-	call Func_40a5b
+	call SetNoteDuration_Bank10
 	ld a, [wCurMusicByte]
 	swap a
 	and $f
@@ -1090,7 +1090,7 @@ Func_40670:
 	ld hl, $0012
 	add hl, bc
 	ld d, [hl]
-	call Func_40a2b
+	call GetFrequency_Bank10
 	ld hl, $000f
 	add hl, bc
 	ld [hl], e
@@ -1099,7 +1099,7 @@ Func_40670:
 	ld hl, $000b
 	add hl, bc
 	set 4, [hl]
-	jp Func_4045c
+	jp LoadNote_Bank10
 
 .asm_406c2
 	ld hl, $000b
@@ -1123,7 +1123,7 @@ Func_40670:
 	ld hl, $0002
 	add hl, bc
 	bit 5, [hl]
-	call nz, Func_40704
+	call nz, RestoreVolume_Bank10
 	ld a, [wCurChannel]
 	cp $4
 	jr nz, .asm_406f6
@@ -1141,15 +1141,15 @@ Func_40670:
 	ld [hli], a
 	ret
 
-Func_40704:
+RestoreVolume_Bank10:
 	ld a, [wCurChannel]
 	cp $4
 	ret nz
 	xor a
-	ld hl, wChannel5 + $26
+	ld hl, wChannel6 + $26
 	ld [hli], a
 	ld [hl], a
-	ld hl, wChannel7 + $26
+	ld hl, wChannel8 + $26
 	ld [hli], a
 	ld [hl], a
 	ld a, [wLastVolume]
@@ -1159,17 +1159,17 @@ Func_40704:
 	ld [wSFXPriority], a
 	ret
 
-Func_40723:
+ParseSFXOrCry_Bank10:
 	ld hl, $000b
 	add hl, bc
 	set 4, [hl]
 	ld a, [wCurMusicByte]
-	call Func_40a5b
-	call Func_40a10
+	call SetNoteDuration_Bank10
+	call GetMusicByte_Bank10
 	ld hl, $000e
 	add hl, bc
 	ld [hl], a
-	call Func_40a10
+	call GetMusicByte_Bank10
 	ld hl, $000f
 	add hl, bc
 	ld [hl], a
@@ -1177,19 +1177,19 @@ Func_40723:
 	and $3
 	cp $3
 	ret z
-	call Func_40a10
+	call GetMusicByte_Bank10
 	ld hl, $0010
 	add hl, bc
 	ld [hl], a
 	ret
 
-Func_40750:
+GetNoiseSample_Bank10:
 	ld a, [wCurChannel]
 	cp $3
 	ret nz
 	ld a, [wCurMusicByte]
 	and $f
-	call Func_40a5b
+	call SetNoteDuration_Bank10
 	ld a, [wSFXNoiseSampleSet]
 	ld e, a
 	ld d, $0
@@ -1215,12 +1215,12 @@ Func_40750:
 	ld [wNoiseSampleDelay], a
 	ret
 
-Func_40786:
+ParseMusicCommand_Bank10:
 	ld a, [wCurMusicByte]
 	sub $d0
 	ld e, a
 	ld d, $0
-	ld hl, PointerTable_40797
+	ld hl, MusicCommands_Bank10
 	add hl, de
 	add hl, de
 	ld a, [hli]
@@ -1228,60 +1228,76 @@ Func_40786:
 	ld l, a
 	jp hl
 
-PointerTable_40797:
-	dw Func_409b6
-	dw Func_409b6
-	dw Func_409b6
-	dw Func_409b6
-	dw Func_409b6
-	dw Func_409b6
-	dw Func_409b6
-	dw Func_409b6
-	dw Func_40973
-	dw Func_409c1
-	dw Func_409aa
-	dw Func_40994
-	dw Func_409a1
-	dw Func_40987
-	dw Func_40939
-	dw Func_40951
-	dw Func_408ff
-	dw Func_408c4
-	dw Func_408b5
-	dw Func_4095f
-	dw Func_409ca
-	dw Func_409da
-	dw Func_40926
-	dw Func_407f7
-	dw Func_407f7
-	dw Func_409e9
-	dw Func_407f7
-	dw Func_407f7
-	dw Func_40a05
-	dw Func_40a0b
-	dw Func_407f7
-	dw Func_407f7
-	dw Func_407f7
-	dw Func_407f7
-	dw Func_407f7
-	dw Func_407f7
-	dw Func_407f7
-	dw Func_407f7
-	dw Func_407f7
-	dw Func_407f7
-	dw Func_407f7
-	dw Func_407f7
-	dw Func_40885
-	dw Func_4088e
-	dw Func_40833
-	dw Func_40843
-	dw Func_4080d
-	dw Func_407f8
+MusicCommands_Bank10:
+	dw Music_Octave_Bank10
+	dw Music_Octave_Bank10
+	dw Music_Octave_Bank10
+	dw Music_Octave_Bank10
+	dw Music_Octave_Bank10
+	dw Music_Octave_Bank10
+	dw Music_Octave_Bank10
+	dw Music_Octave_Bank10
+	dw Music_NoteType_Bank10
+	dw Music_Transpose_Bank10
+	dw Music_Tempo_Bank10
+	dw Music_DutyCycle_Bank10
+	dw Music_VolumeEnvelope_Bank10
+	dw Music_PitchSweep_Bank10
+	dw Music_DutyCyclePattern_Bank10
+	dw Music_ToggleSFX_Bank10
+	dw Music_PitchSlide_Bank10
+	dw Music_Vibrato_Bank10
+	dw MusicE2_Bank10
+	dw Music_ToggleNoise_Bank10
+	dw Music_ForceStereoPanning_Bank10
+	dw Music_Volume_Bank10
+	dw Music_PitchOffset_Bank10
+	dw MusicE7_Bank10
+	dw MusicE8_Bank10
+	dw Music_TempoRelative_Bank10
+	dw MusicEA_Bank10
+	dw MusicEB_Bank10
+	dw Music_SFXPriorityOn_Bank10
+	dw Music_SFXPriorityOff_Bank10
+	dw MusicEE_Bank10
+	dw MusicEF_Bank10
+	dw MusicF0_Bank10
+	dw MusicF1_Bank10
+	dw MusicF2_Bank10
+	dw MusicF3_Bank10
+	dw MusicF4_Bank10
+	dw MusicF5_Bank10
+	dw MusicF6_Bank10
+	dw MusicF7_Bank10
+	dw MusicF8_Bank10
+	dw MusicF9_Bank10
+	dw Music_SetCondition_Bank10
+	dw Music_JumpIf_Bank10
+	dw Music_Jump_Bank10
+	dw Music_Loop_Bank10
+	dw Music_Call_Bank10
+	dw Music_Ret_Bank10
 
-Func_407f7:
+MusicE7_Bank10:
+MusicE8_Bank10:
+MusicEA_Bank10:
+MusicEB_Bank10:
+MusicEE_Bank10:
+MusicEF_Bank10:
+MusicF0_Bank10:
+MusicF1_Bank10:
+MusicF2_Bank10:
+MusicF3_Bank10:
+MusicF4_Bank10:
+MusicF5_Bank10:
+MusicF6_Bank10:
+MusicF7_Bank10:
+MusicF8_Bank10:
+MusicF9_Bank10:
+; unimplemented commands
 	ret
 
-Func_407f8:
+Music_Ret_Bank10:
 	ld hl, $0002
 	add hl, bc
 	res 1, [hl]
@@ -1297,10 +1313,10 @@ Func_407f8:
 	ld [hl], d
 	ret
 
-Func_4080d:
-	call Func_40a10
+Music_Call_Bank10:
+	call GetMusicByte_Bank10
 	ld e, a
-	call Func_40a10
+	call GetMusicByte_Bank10
 	ld d, a
 	push de
 	ld hl, $0005
@@ -1324,10 +1340,10 @@ Func_4080d:
 	set 1, [hl]
 	ret
 
-Func_40833:
-	call Func_40a10
+Music_Jump_Bank10:
+	call GetMusicByte_Bank10
 	ld e, a
-	call Func_40a10
+	call GetMusicByte_Bank10
 	ld d, a
 	ld hl, $0005
 	add hl, bc
@@ -1336,8 +1352,8 @@ Func_40833:
 	ld [hl], d
 	ret
 
-Func_40843:
-	call Func_40a10
+Music_Loop_Bank10:
+	call GetMusicByte_Bank10
 	ld hl, $0002
 	add hl, bc
 	bit 2, [hl]
@@ -1357,9 +1373,9 @@ Func_40843:
 	jr z, .asm_40872
 	dec [hl]
 .asm_40862
-	call Func_40a10
+	call GetMusicByte_Bank10
 	ld e, a
-	call Func_40a10
+	call GetMusicByte_Bank10
 	ld d, a
 	ld hl, $0005
 	add hl, bc
@@ -1384,15 +1400,15 @@ Func_40843:
 	ld [hl], e
 	ret
 
-Func_40885:
-	call Func_40a10
+Music_SetCondition_Bank10:
+	call GetMusicByte_Bank10
 	ld hl, $000c
 	add hl, bc
 	ld [hl], a
 	ret
 
-Func_4088e:
-	call Func_40a10
+Music_JumpIf_Bank10:
+	call GetMusicByte_Bank10
 	ld hl, $000c
 	add hl, bc
 	cp [hl]
@@ -1410,9 +1426,9 @@ Func_4088e:
 	ret
 
 .asm_408a5
-	call Func_40a10
+	call GetMusicByte_Bank10
 	ld e, a
-	call Func_40a10
+	call GetMusicByte_Bank10
 	ld d, a
 	ld hl, $0005
 	add hl, bc
@@ -1421,8 +1437,8 @@ Func_4088e:
 	ld [hl], d
 	ret
 
-Func_408b5:
-	call Func_40a10
+MusicE2_Bank10:
+	call GetMusicByte_Bank10
 	ld hl, $0025
 	add hl, bc
 	ld [hl], a
@@ -1431,21 +1447,21 @@ Func_408b5:
 	set 3, [hl]
 	ret
 
-Func_408c4:
+Music_Vibrato_Bank10:
 	ld hl, $0003
 	add hl, bc
 	set 0, [hl]
 	ld hl, $0004
 	add hl, bc
 	res 0, [hl]
-	call Func_40a10
+	call GetMusicByte_Bank10
 	ld hl, $001c
 	add hl, bc
 	ld [hl], a
 	ld hl, $001b
 	add hl, bc
 	ld [hl], a
-	call Func_40a10
+	call GetMusicByte_Bank10
 	ld hl, $001d
 	add hl, bc
 	ld d, a
@@ -1467,10 +1483,10 @@ Func_408c4:
 	ld [hl], a
 	ret
 
-Func_408ff:
-	call Func_40a10
+Music_PitchSlide_Bank10:
+	call GetMusicByte_Bank10
 	ld [wCurNoteDuration], a
-	call Func_40a10
+	call GetMusicByte_Bank10
 	ld d, a
 	and $f
 	ld e, a
@@ -1478,7 +1494,7 @@ Func_408ff:
 	swap a
 	and $f
 	ld d, a
-	call Func_40a2b
+	call GetFrequency_Bank10
 	ld hl, $001f
 	add hl, bc
 	ld [hl], e
@@ -1490,23 +1506,23 @@ Func_408ff:
 	set 1, [hl]
 	ret
 
-Func_40926:
+Music_PitchOffset_Bank10:
 	ld hl, $0003
 	add hl, bc
 	set 4, [hl]
 	ld hl, $0027
 	add hl, bc
-	call Func_40a10
+	call GetMusicByte_Bank10
 	ld [hld], a
-	call Func_40a10
+	call GetMusicByte_Bank10
 	ld [hl], a
 	ret
 
-Func_40939:
+Music_DutyCyclePattern_Bank10:
 	ld hl, $0003
 	add hl, bc
 	set 2, [hl]
-	call Func_40a10
+	call GetMusicByte_Bank10
 	rrca
 	rrca
 	ld hl, $001a
@@ -1518,7 +1534,7 @@ Func_40939:
 	ld [hl], a
 	ret
 
-Func_40951:
+Music_ToggleSFX_Bank10:
 	ld hl, $0002
 	add hl, bc
 	bit 3, [hl]
@@ -1530,7 +1546,7 @@ Func_40951:
 	set 3, [hl]
 	ret
 
-Func_4095f:
+Music_ToggleNoise_Bank10:
 	ld hl, $0002
 	add hl, bc
 	bit 4, [hl]
@@ -1540,12 +1556,12 @@ Func_4095f:
 
 .asm_4096a
 	set 4, [hl]
-	call Func_40a10
+	call GetMusicByte_Bank10
 	ld [wSFXNoiseSampleSet], a
 	ret
 
-Func_40973:
-	call Func_40a10
+Music_NoteType_Bank10:
+	call GetMusicByte_Bank10
 	ld hl, $0028
 	add hl, bc
 	ld [hl], a
@@ -1553,19 +1569,19 @@ Func_40973:
 	and $3
 	cp $3
 	ret z
-	call Func_409a1
+	call Music_VolumeEnvelope_Bank10
 	ret
 
-Func_40987:
-	call Func_40a10
+Music_PitchSweep_Bank10:
+	call GetMusicByte_Bank10
 	ld [wPitchSweep], a
 	ld hl, $000b
 	add hl, bc
 	set 3, [hl]
 	ret
 
-Func_40994:
-	call Func_40a10
+Music_DutyCycle_Bank10:
+	call GetMusicByte_Bank10
 	rrca
 	rrca
 	and $c0
@@ -1574,22 +1590,22 @@ Func_40994:
 	ld [hl], a
 	ret
 
-Func_409a1:
-	call Func_40a10
+Music_VolumeEnvelope_Bank10:
+	call GetMusicByte_Bank10
 	ld hl, $000e
 	add hl, bc
 	ld [hl], a
 	ret
 
-Func_409aa:
-	call Func_40a10
+Music_Tempo_Bank10:
+	call GetMusicByte_Bank10
 	ld d, a
-	call Func_40a10
+	call GetMusicByte_Bank10
 	ld e, a
-	call Func_40a95
+	call SetGlobalTempo_Bank10
 	ret
 
-Func_409b6:
+Music_Octave_Bank10:
 	ld hl, $0012
 	add hl, bc
 	ld a, [wCurMusicByte]
@@ -1597,25 +1613,25 @@ Func_409b6:
 	ld [hl], a
 	ret
 
-Func_409c1:
-	call Func_40a10
+Music_Transpose_Bank10:
+	call GetMusicByte_Bank10
 	ld hl, $0013
 	add hl, bc
 	ld [hl], a
 	ret
 
-Func_409ca:
+Music_ForceStereoPanning_Bank10:
 	ld a, [wCurChannel]
-	call Func_40af4
-	call Func_40a10
+	call SetLRTracks_Bank10
+	call GetMusicByte_Bank10
 	ld hl, $0019
 	add hl, bc
 	and [hl]
 	ld [hl], a
 	ret
 
-Func_409da:
-	call Func_40a10
+Music_Volume_Bank10:
+	call GetMusicByte_Bank10
 	ld a, [wMusicFade]
 	and a
 	ret nz
@@ -1623,8 +1639,8 @@ Func_409da:
 	ld [wVolume], a
 	ret
 
-Func_409e9:
-	call Func_40a10
+Music_TempoRelative_Bank10:
+	call GetMusicByte_Bank10
 	; cast to s16
 	ld e, a
 	cp $80
@@ -1643,20 +1659,20 @@ Func_409e9:
 	add hl, de
 	ld e, l
 	ld d, h
-	call Func_40a95
+	call SetGlobalTempo_Bank10
 	ret
 
-Func_40a05:
+Music_SFXPriorityOn_Bank10:
 	ld a, $1
 	ld [wSFXPriority], a
 	ret
 
-Func_40a0b:
+Music_SFXPriorityOff_Bank10:
 	xor a
 	ld [wSFXPriority], a
 	ret
 
-Func_40a10:
+GetMusicByte_Bank10:
 	push hl
 	push de
 	ld hl, $0005
@@ -1677,7 +1693,7 @@ Func_40a10:
 	ld a, [wCurMusicByte]
 	ret
 
-Func_40a2b:
+GetFrequency_Bank10:
 	ld hl, $0013
 	add hl, bc
 	ld a, [hl]
@@ -1694,7 +1710,7 @@ Func_40a2b:
 	ld h, d
 	add hl, de
 	add hl, hl
-	ld de, Data_40b20
+	ld de, FrequencyTable_Bank10
 	add hl, de
 	ld e, [hl]
 	inc hl
@@ -1714,7 +1730,7 @@ Func_40a2b:
 	ld d, a
 	ret
 
-Func_40a5b:
+SetNoteDuration_Bank10:
 	inc a
 	ld e, a
 	ld d, $0
@@ -1722,7 +1738,7 @@ Func_40a5b:
 	add hl, bc
 	ld a, [hl]
 	ld l, $0
-	call Func_40a86
+	call SetNoteDuration_Multiply_Bank10
 	ld a, l
 	ld hl, $0017
 	add hl, bc
@@ -1732,7 +1748,7 @@ Func_40a5b:
 	ld hl, $0015
 	add hl, bc
 	ld l, [hl]
-	call Func_40a86
+	call SetNoteDuration_Multiply_Bank10
 	ld e, l
 	ld d, h
 	ld hl, $0015
@@ -1743,7 +1759,7 @@ Func_40a5b:
 	ld [hl], d
 	ret
 
-Func_40a86:
+SetNoteDuration_Multiply_Bank10:
 	ld h, $0
 .asm_40a88
 	srl a
@@ -1756,35 +1772,35 @@ Func_40a86:
 	jr nz, .asm_40a88
 	ret
 
-Func_40a95:
+SetGlobalTempo_Bank10:
 	push bc
 	ld a, [wCurChannel]
 	cp $4
 	jr nc, .asm_40ab7
-	ld bc, wChannel0
-	call Func_40ad1
 	ld bc, wChannel1
-	call Func_40ad1
+	call Tempo_Bank10
 	ld bc, wChannel2
-	call Func_40ad1
+	call Tempo_Bank10
 	ld bc, wChannel3
-	call Func_40ad1
+	call Tempo_Bank10
+	ld bc, wChannel4
+	call Tempo_Bank10
 	jr .asm_40acf
 
 .asm_40ab7
-	ld bc, wChannel4
-	call Func_40ad1
 	ld bc, wChannel5
-	call Func_40ad1
+	call Tempo_Bank10
 	ld bc, wChannel6
-	call Func_40ad1
+	call Tempo_Bank10
 	ld bc, wChannel7
-	call Func_40ad1
+	call Tempo_Bank10
+	ld bc, wChannel8
+	call Tempo_Bank10
 .asm_40acf
 	pop bc
 	ret
 
-Func_40ad1:
+Tempo_Bank10:
 	ld hl, $0017
 	add hl, bc
 	ld [hl], e
@@ -1796,25 +1812,25 @@ Func_40ad1:
 	ld [hl], a
 	ret
 
-Func_40adf:
-	call Func_40b06
+StartChannel_Bank10:
+	call ResetPitchSweep_Bank10
 	ld a, [wCurLoadingChannel]
 	jr .asm_40aea
 
 	ld a, [wCurChannel]
 .asm_40aea
-	call Func_40af4
+	call SetLRTracks_Bank10
 	ld hl, $0002
 	add hl, bc
 	set 0, [hl]
 	ret
 
-Func_40af4:
+SetLRTracks_Bank10:
 	push de
 	and $3
 	ld e, a
 	ld d, $0
-	ld hl, Data_40c8e
+	ld hl, MonoTracks_Bank10
 	add hl, de
 	ld a, [hl]
 	ld hl, $0019
@@ -1823,7 +1839,8 @@ Func_40af4:
 	pop de
 	ret
 
-Func_40b06:
+ResetPitchSweep_Bank10:
+; Clears the pitch sweep when the channel being loaded is a pulse 1 channel (channel 1 or 5).
 	ld a, [wCurLoadingChannel]
 	and $3
 	cp $0
@@ -1833,17 +1850,17 @@ Func_40b06:
 	ld [wPitchSweep], a
 	ret
 
-Func_40b15:
+MusicOn_Bank10:
 	ld a, $1
 	ld [wMusicPlaying], a
 	ret
 
-Func_40b1b:
+MusicOff_Bank10:
 	xor a
 	ld [wMusicPlaying], a
 	ret
 
-Data_40b20:
+FrequencyTable_Bank10:
 	dw $0000
 	dw $f82c
 	dw $f89d
@@ -1876,11 +1893,10 @@ INCLUDE "audio/wave_samples.asm"
 Drumkits_Bank10:
 INCLUDE "audio/drumkits.asm"
 
-Data_40c8e:
+MonoTracks_Bank10:
 	db $11, $22, $44, $88
 
 ChannelPointers_Bank10:
-	dw wChannel0
 	dw wChannel1
 	dw wChannel2
 	dw wChannel3
@@ -1888,6 +1904,7 @@ ChannelPointers_Bank10:
 	dw wChannel5
 	dw wChannel6
 	dw wChannel7
+	dw wChannel8
 
 SongHeaderPointers_Bank10:
 	dw Music_Nothing10

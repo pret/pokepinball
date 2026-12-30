@@ -2510,28 +2510,28 @@ SECTION "Audio RAM", WRAMX
 wMusicPlaying:: ; 0xdd00
 	ds $1
 
-wChannel0:: ; 0xdd01
+wChannel1:: ; 0xdd01
 	ds $32
 
-wChannel1:: ; 0xdd33
+wChannel2:: ; 0xdd33
 	ds $32
 
-wChannel2:: ; 0xdd65
+wChannel3:: ; 0xdd65
 	ds $32
 
-wChannel3:: ; 0xdd97
+wChannel4:: ; 0xdd97
 	ds $32
 
-wChannel4:: ; 0xddc9
+wChannel5:: ; 0xddc9
 	ds $32
 
-wChannel5:: ; 0xddfb
+wChannel6:: ; 0xddfb
 	ds $32
 
-wChannel6:: ; 0xde2d
+wChannel7:: ; 0xde2d
 	ds $32
 
-wChannel7:: ; 0xde5f
+wChannel8:: ; 0xde5f
 	ds $32
 
 wCurTrackDuty:: ; 0xde91

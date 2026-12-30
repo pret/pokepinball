@@ -8,6 +8,44 @@ MACRO animation
 \1Index:: ds 1
 endm
 
+; See constants/audio_constants.asm for offsets and flag bits.
+MACRO channel_struct
+\1MusicID::                  dw
+\1Flags1::                   db ; 0:on/off 1:subroutine 2:looping 3:sfx 4:noise 5:cry
+\1Flags2::                   db ; 0:vibrato on/off 1:pitch slide 2:duty cycle pattern 3:note cutoff 4:pitch offset
+\1Flags3::                   db ; 0:vibrato up/down 1:pitch slide direction
+\1MusicAddress::             dw
+\1LastMusicAddress::         dw
+                             ds 2
+\1NoteFlags::                db ; 5:rest
+\1Condition::                db ; conditional jumps
+\1DutyCycle::                db ; bits 6-7 (0:12.5% 1:25% 2:50% 3:75%)
+\1VolumeEnvelope::           db ; hi:volume lo:fade
+\1Frequency::                dw ; 11 bits
+\1Pitch::                    db ; 0:rest 1-c:note
+\1Octave::                   db ; 7-0 (0 is highest)
+\1Transposition::            db ; raises existing octaves (to repeat phrases)
+\1NoteDuration::             db ; frames remaining for the current note
+\1NoteDurationModifier::     db
+\1LoopCount::                db
+\1Tempo::                    dw
+\1Tracks::                   db ; hi:left lo:right
+\1DutyCyclePattern::         db
+\1VibratoDelayCount::        db ; initialized by \1VibratoDelay
+\1VibratoDelay::             db ; number of frames a note plays until vibrato starts
+\1VibratoExtent::            db
+\1VibratoRate::              db ; hi:frames for each alt lo:frames to the next alt
+\1PitchSlideTarget::         dw ; frequency endpoint for pitch slide
+\1PitchSlideAmount::         db
+\1PitchSlideAmountFraction:: db
+\1Field23::                  db
+\1NoteCutoffDelayCount::     db ; initialized by \1NoteCutoffDelay
+\1NoteCutoffDelay::          db ; number of frames a note plays until it is cut off
+\1PitchOffset::              dw
+\1NoteLength::               db ; frames per 16th note
+                             ds 9
+ENDM
+
 SECTION "WRAM Bank 0", WRAM0
 
 wc000:: ; 0xc000
@@ -2511,28 +2549,28 @@ wMusicPlaying:: ; 0xdd00
 	ds $1
 
 wChannel1:: ; 0xdd01
-	ds $32
+	channel_struct wChannel1
 
 wChannel2:: ; 0xdd33
-	ds $32
+	channel_struct wChannel2
 
 wChannel3:: ; 0xdd65
-	ds $32
+	channel_struct wChannel3
 
 wChannel4:: ; 0xdd97
-	ds $32
+	channel_struct wChannel4
 
 wChannel5:: ; 0xddc9
-	ds $32
+	channel_struct wChannel5
 
 wChannel6:: ; 0xddfb
-	ds $32
+	channel_struct wChannel6
 
 wChannel7:: ; 0xde2d
-	ds $32
+	channel_struct wChannel7
 
 wChannel8:: ; 0xde5f
-	ds $32
+	channel_struct wChannel8
 
 wCurTrackDuty:: ; 0xde91
 	ds $1

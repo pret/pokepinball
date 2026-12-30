@@ -46,10 +46,10 @@ PlaySFXIfNoneActive: ; 0x4d8
 	push bc
 	push de
 	push hl
-	ld a, [wChannel5 + 2]
-	ld hl, wChannel6 + 2
+	ld a, [wChannel5Flags1]
+	ld hl, wChannel6Flags1
 	or [hl]
-	ld hl, wChannel7 + 2
+	ld hl, wChannel7Flags1
 	or [hl]
 	and $1
 	call z, PlaySoundEffect

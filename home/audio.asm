@@ -18,7 +18,7 @@ PlaySong: ; 0x490
 PlaySoundEffect: ; 0x4af
 ; u8 d = duration
 ; u8 e = SFX ID
-	ld a, [wdead]
+	ld a, [wSFXPriority]
 	and a
 	ret nz
 	ld a, [wSFXTimer]

@@ -2507,7 +2507,7 @@ wBootCheck:: ; 0xdaa3
 ; $25c bytes of free space
 
 SECTION "Audio RAM", WRAMX
-wdd00:: ; 0xdd00
+wMusicPlaying:: ; 0xdd00
 	ds $1
 
 wChannel0:: ; 0xdd01
@@ -2534,34 +2534,31 @@ wChannel6:: ; 0xde2d
 wChannel7:: ; 0xde5f
 	ds $32
 
-wde91:: ; 0xde91
+wCurTrackDuty:: ; 0xde91
 	ds $1
 
-wde92:: ; 0xde92
+wCurTrackVolumeEnvelope:: ; 0xde92
 	ds $1
 
-wde93:: ; 0xde93
+wCurTrackFrequency:: ; 0xde93
+	ds $2
+
+wCurNoteDuration:: ; 0xde95
 	ds $1
 
-wde94:: ; 0xde94
+wCurMusicByte:: ; 0xde96
 	ds $1
 
-wde95:: ; 0xde95
+wCurChannel:: ; 0xde97
 	ds $1
 
-wde96:: ; 0xde96
+wVolume:: ; 0xde98
 	ds $1
 
-wde97:: ; 0xde97
+wSoundOutput:: ; 0xde99
 	ds $1
 
-wde98:: ; 0xde98
-	ds $1
-
-wde99:: ; 0xde99
-	ds $1
-
-wde9a:: ; 0xde9a
+wPitchSweep:: ; 0xde9a
 	ds $1
 
 wde9b:: ; 0xde9b
@@ -2570,22 +2567,21 @@ wde9b:: ; 0xde9b
 wde9c:: ; 0xde9c
 	ds $1
 
-wde9d:: ; 0xde9d
-	ds $1
-
-wde9e:: ; 0xde9e
-	ds $1
-
-wde9f:: ; 0xde9f
+wNoiseSampleAddress:: ; 0xde9d
 	ds $2
 
-wdea1:: ; 0xdea1
+wNoiseSampleDelay:: ; 0xde9f
 	ds $1
 
-wdea2:: ; 0xdea2
 	ds $1
 
-wdea3:: ; 0xdea3
+wSFXNoiseSampleSet:: ; 0xdea1
+	ds $1
+
+wMusicFade:: ; 0xdea2
+	ds $1
+
+wMusicFadeCount:: ; 0xdea3
 	ds $1
 
 wdea4:: ; 0xdea4
@@ -2606,10 +2602,10 @@ wdeaa:: ; 0xdeaa
 wdeab:: ; 0xdeab
 	ds $1
 
-wdeac:: ; 0xdeac
+wLastVolume:: ; 0xdeac
 	ds $1
 
-wdead:: ; 0xdead
+wSFXPriority:: ; 0xdead
 	ds $1
 
 wdeae:: ; 0xdeae

@@ -34,9 +34,9 @@ Func_4c000:
 	dec e
 	jr nz, .loop
 	ld a, $8
-	ld [wde9a], a
+	ld [wPitchSweep], a
 	ld a, $77
-	ld [wde98], a
+	ld [wVolume], a
 	call Func_4cb15
 	pop af
 	pop bc
@@ -223,7 +223,7 @@ PlayCry_Bank13:
 	ld [hli], a
 	ld a, [wdea9]
 	ld [hl], a
-	ld a, [wde97]
+	ld a, [wCurChannel]
 	and $3
 	cp $3
 	jr nc, .asm_4c15b
@@ -238,16 +238,16 @@ PlayCry_Bank13:
 	pop af
 	dec a
 	jr nz, .asm_4c12a
-	ld a, [wdeac]
+	ld a, [wLastVolume]
 	and a
 	jr nz, .asm_4c173
-	ld a, [wde98]
-	ld [wdeac], a
+	ld a, [wVolume]
+	ld [wLastVolume], a
 	ld a, $77
-	ld [wde98], a
+	ld [wVolume], a
 .asm_4c173
 	ld a, $1
-	ld [wdead], a
+	ld [wSFXPriority], a
 	call Func_4cb15
 	ret
 
@@ -256,12 +256,12 @@ Unused_4c17c: ; 0x4017c
 	db $C1, $41, $52, $00
 
 Func_4c180:
-	ld a, [wdd00]
+	ld a, [wMusicPlaying]
 	and a
 	ret z
 	xor a
-	ld [wde97], a
-	ld [wde99], a
+	ld [wCurChannel], a
+	ld [wSoundOutput], a
 	ld bc, wChannel0
 .asm_4c18f
 	ld hl, $0002
@@ -297,19 +297,19 @@ Func_4c180:
 	ld hl, $000d
 	add hl, bc
 	ld a, [hli]
-	ld [wde91], a
+	ld [wCurTrackDuty], a
 	ld a, [hli]
-	ld [wde92], a
+	ld [wCurTrackVolumeEnvelope], a
 	ld a, [hli]
-	ld [wde93], a
+	ld [wCurTrackFrequency], a
 	ld a, [hl]
-	ld [wde94], a
+	ld [wCurTrackFrequency + 1], a
 	call Func_4c4f0
 	call Func_4c632
-	ld a, [wdead]
+	ld a, [wSFXPriority]
 	and a
 	jr z, .asm_4c20a
-	ld a, [wde97]
+	ld a, [wCurChannel]
 	cp $4
 	jr nc, .asm_4c219
 	ld hl, wChannel4 + 2
@@ -329,7 +329,7 @@ Func_4c180:
 	add hl, bc
 	set 5, [hl]
 .asm_4c20a
-	ld a, [wde97]
+	ld a, [wCurChannel]
 	cp $4
 	jr nc, .asm_4c219
 	ld hl, $00ca
@@ -340,9 +340,9 @@ Func_4c180:
 	call Func_4c24d
 	ld hl, $0019
 	add hl, bc
-	ld a, [wde99]
+	ld a, [wSoundOutput]
 	or [hl]
-	ld [wde99], a
+	ld [wSoundOutput], a
 .asm_4c227
 	ld hl, $000b
 	add hl, bc
@@ -353,21 +353,21 @@ Func_4c180:
 	add hl, bc
 	ld c, l
 	ld b, h
-	ld a, [wde97]
+	ld a, [wCurChannel]
 	inc a
-	ld [wde97], a
+	ld [wCurChannel], a
 	cp $8
 	jp nz, .asm_4c18f
 	call Func_4c40d
-	ld a, [wde98]
+	ld a, [wVolume]
 	ldh [rNR50], a
-	ld a, [wde99]
+	ld a, [wSoundOutput]
 	ldh [rNR51], a
 	ret
 
 Func_4c24d:
 	ld hl, PointerTable_4c25e
-	ld a, [wde97]
+	ld a, [wCurChannel]
 	and $7
 	add a
 	ld e, a
@@ -393,7 +393,7 @@ Func_4c26e:
 	add hl, bc
 	bit 3, [hl]
 	jr z, .asm_4c27b
-	ld a, [wde9a]
+	ld a, [wPitchSweep]
 	ldh [rNR10], a
 .asm_4c27b
 	bit 5, [hl]
@@ -404,22 +404,22 @@ Func_4c26e:
 	jr nz, .asm_4c2b4
 	bit 1, [hl]
 	jr z, .asm_4c295
-	ld a, [wde93]
+	ld a, [wCurTrackFrequency]
 	ldh [rNR13], a
-	ld a, [wde94]
+	ld a, [wCurTrackFrequency + 1]
 	ldh [rNR14], a
 .asm_4c295
 	bit 2, [hl]
 	jr z, .asm_4c2a5
-	ld a, [wde92]
+	ld a, [wCurTrackVolumeEnvelope]
 	ldh [rNR12], a
-	ld a, [wde94]
+	ld a, [wCurTrackFrequency + 1]
 	or $80
 	ldh [rNR14], a
 .asm_4c2a5
 	bit 0, [hl]
 	ret z
-	ld a, [wde91]
+	ld a, [wCurTrackDuty]
 	ld d, a
 	ldh a, [rNR11]
 	and $3f
@@ -428,28 +428,28 @@ Func_4c26e:
 	ret
 
 .asm_4c2b4
-	ld a, [wde93]
+	ld a, [wCurTrackFrequency]
 	ldh [rNR13], a
 	ret
 
 .asm_4c2ba
 	ld a, $8
 	ldh [rNR12], a
-	ld a, [wde94]
+	ld a, [wCurTrackFrequency + 1]
 	or $80
 	ldh [rNR14], a
 	ret
 
 .asm_4c2c6
-	ld hl, wde91
+	ld hl, wCurTrackDuty
 	ld a, $3f
 	or [hl]
 	ldh [rNR11], a
-	ld a, [wde92]
+	ld a, [wCurTrackVolumeEnvelope]
 	ldh [rNR12], a
-	ld a, [wde93]
+	ld a, [wCurTrackFrequency]
 	ldh [rNR13], a
-	ld a, [wde94]
+	ld a, [wCurTrackFrequency + 1]
 	or $80
 	ldh [rNR14], a
 	ret
@@ -465,22 +465,22 @@ Func_4c2e0:
 	jr nz, .asm_4c31d
 	bit 1, [hl]
 	jr z, .asm_4c2fe
-	ld a, [wde93]
+	ld a, [wCurTrackFrequency]
 	ldh [rNR23], a
-	ld a, [wde94]
+	ld a, [wCurTrackFrequency + 1]
 	ldh [rNR24], a
 .asm_4c2fe
 	bit 2, [hl]
 	jr z, .asm_4c30e
-	ld a, [wde92]
+	ld a, [wCurTrackVolumeEnvelope]
 	ldh [rNR22], a
-	ld a, [wde94]
+	ld a, [wCurTrackFrequency + 1]
 	or $80
 	ldh [rNR24], a
 .asm_4c30e
 	bit 0, [hl]
 	ret z
-	ld a, [wde91]
+	ld a, [wCurTrackDuty]
 	ld d, a
 	ldh a, [rNR21]
 	and $3f
@@ -489,28 +489,28 @@ Func_4c2e0:
 	ret
 
 .asm_4c31d
-	ld a, [wde93]
+	ld a, [wCurTrackFrequency]
 	ldh [rNR23], a
 	ret
 
 .asm_4c323
 	ld a, $8
 	ldh [rNR22], a
-	ld a, [wde94]
+	ld a, [wCurTrackFrequency + 1]
 	or $80
 	ldh [rNR24], a
 	ret
 
 .asm_4c32f
-	ld hl, wde91
+	ld hl, wCurTrackDuty
 	ld a, $3f
 	or [hl]
 	ldh [rNR21], a
-	ld a, [wde92]
+	ld a, [wCurTrackVolumeEnvelope]
 	ldh [rNR22], a
-	ld a, [wde93]
+	ld a, [wCurTrackFrequency]
 	ldh [rNR23], a
-	ld a, [wde94]
+	ld a, [wCurTrackFrequency + 1]
 	or $80
 	ldh [rNR24], a
 	ret
@@ -526,9 +526,9 @@ Func_4c349:
 	jr nz, .asm_4c381
 	bit 1, [hl]
 	jr z, .asm_4c367
-	ld a, [wde93]
+	ld a, [wCurTrackFrequency]
 	ldh [rNR33], a
-	ld a, [wde94]
+	ld a, [wCurTrackFrequency + 1]
 	ldh [rNR34], a
 .asm_4c367
 	bit 2, [hl]
@@ -538,15 +538,15 @@ Func_4c349:
 	call LoadWavePattern_Bank13
 	ld a, $80
 	ldh [rNR30], a
-	ld a, [wde93]
+	ld a, [wCurTrackFrequency]
 	ldh [rNR33], a
-	ld a, [wde94]
+	ld a, [wCurTrackFrequency + 1]
 	or $80
 	ldh [rNR34], a
 	ret
 
 .asm_4c381
-	ld a, [wde93]
+	ld a, [wCurTrackFrequency]
 	ldh [rNR33], a
 	ret
 
@@ -563,16 +563,16 @@ Func_4c349:
 	call LoadWavePattern_Bank13
 	ld a, $80
 	ldh [rNR30], a
-	ld a, [wde93]
+	ld a, [wCurTrackFrequency]
 	ldh [rNR33], a
-	ld a, [wde94]
+	ld a, [wCurTrackFrequency + 1]
 	or $80
 	ldh [rNR34], a
 	ret
 
 LoadWavePattern_Bank13:
 	push hl
-	ld a, [wde92]
+	ld a, [wCurTrackVolumeEnvelope]
 	and $f
 	ld l, a
 	ld h, $0
@@ -593,7 +593,7 @@ LoadWavePattern_Bank13:
 	jr nz, .loop
 	pop bc
 	pop hl
-	ld a, [wde92]
+	ld a, [wCurTrackVolumeEnvelope]
 	and $f0
 	sla a
 	ldh [rNR32], a  ; set volume of wave channel
@@ -608,12 +608,12 @@ Func_4c3cf:
 	jr nz, .asm_4c3fa
 	bit 1, [hl]
 	jr z, .asm_4c3e4
-	ld a, [wde93]
+	ld a, [wCurTrackFrequency]
 	ldh [rNR43], a
 .asm_4c3e4
 	bit 2, [hl]
 	ret z
-	ld a, [wde92]
+	ld a, [wCurTrackVolumeEnvelope]
 	ldh [rNR42], a
 	ld a, $80
 	ldh [rNR44], a
@@ -629,31 +629,31 @@ Func_4c3cf:
 .asm_4c3fa
 	ld a, $3f
 	ldh [rNR41], a
-	ld a, [wde92]
+	ld a, [wCurTrackVolumeEnvelope]
 	ldh [rNR42], a
-	ld a, [wde93]
+	ld a, [wCurTrackFrequency]
 	ldh [rNR43], a
 	ld a, $80
 	ldh [rNR44], a
 	ret
 
 Func_4c40d:
-	ld a, [wdea2]
+	ld a, [wMusicFade]
 	and a
 	ret z
-	ld a, [wdea3]
+	ld a, [wMusicFadeCount]
 	and a
 	jr z, .asm_4c41d
 	dec a
-	ld [wdea3], a
+	ld [wMusicFadeCount], a
 	ret
 
 .asm_4c41d
-	ld a, [wdea2]
+	ld a, [wMusicFade]
 	ld d, a
 	and $7f
-	ld [wdea3], a
-	ld a, [wde98]
+	ld [wMusicFadeCount], a
+	ld a, [wVolume]
 	and $7
 	bit 7, d
 	jr nz, .asm_4c448
@@ -670,7 +670,7 @@ Func_4c40d:
 	push bc
 	call PlaySong_Bank13
 	pop bc
-	ld hl, wdea2
+	ld hl, wMusicFade
 	set 7, [hl]
 	ret
 
@@ -682,14 +682,14 @@ Func_4c40d:
 
 .asm_4c44f
 	xor a
-	ld [wdea2], a
+	ld [wMusicFade], a
 	ret
 
 .asm_4c454
 	ld d, a
 	swap a
 	or d
-	ld [wde98], a
+	ld [wVolume], a
 	ret
 
 Func_4c45c:
@@ -700,7 +700,7 @@ Func_4c45c:
 	ld hl, $0014
 	add hl, bc
 	ld a, [hl]
-	ld hl, wde95
+	ld hl, wCurNoteDuration
 	sub [hl]
 	jr nc, .asm_4c470
 	ld a, $1
@@ -769,7 +769,7 @@ Func_4c45c:
 	ld d, a
 .asm_4c4c9
 	push bc
-	ld hl, wde95
+	ld hl, wCurNoteDuration
 	ld b, $0
 .asm_4c4cf
 	inc b
@@ -813,7 +813,7 @@ Func_4c4f0:
 	rlca
 	ld [hl], a
 	and $c0
-	ld [wde91], a
+	ld [wCurTrackDuty], a
 	ld hl, $000b
 	add hl, bc
 	set 0, [hl]
@@ -827,14 +827,14 @@ Func_4c4f0:
 	ld e, [hl]
 	inc hl
 	ld d, [hl]
-	ld hl, wde93
+	ld hl, wCurTrackFrequency
 	ld a, [hli]
 	ld h, [hl]
 	ld l, a
 	add hl, de
 	ld e, l
 	ld d, h
-	ld hl, wde93
+	ld hl, wCurTrackFrequency
 	ld [hl], e
 	inc hl
 	ld [hl], d
@@ -968,7 +968,7 @@ Func_4c4f0:
 	swap [hl]
 	or [hl]
 	ld [hl], a
-	ld a, [wde93]
+	ld a, [wCurTrackFrequency]
 	ld e, a
 	ld hl, $0004
 	add hl, bc
@@ -993,7 +993,7 @@ Func_4c4f0:
 	jr nc, .asm_4c611
 	ld a, $ff
 .asm_4c611
-	ld [wde93], a
+	ld [wCurTrackFrequency], a
 	ld hl, $000b
 	add hl, bc
 	set 6, [hl]
@@ -1021,15 +1021,15 @@ Func_4c632:
 	add hl, bc
 	bit 4, [hl]
 	ret z
-	ld a, [wde9f]
+	ld a, [wNoiseSampleDelay]
 	and a
 	jr z, .asm_4c644
 	dec a
-	ld [wde9f], a
+	ld [wNoiseSampleDelay], a
 	ret
 
 .asm_4c644
-	ld hl, wde9d
+	ld hl, wNoiseSampleAddress
 	ld e, [hl]
 	inc hl
 	ld d, [hl]
@@ -1039,16 +1039,16 @@ Func_4c632:
 	ret z
 	and $f
 	inc a
-	ld [wde9f], a
+	ld [wNoiseSampleDelay], a
 	ld a, [de]
 	inc de
-	ld [wde92], a
+	ld [wCurTrackVolumeEnvelope], a
 	ld a, [de]
 	inc de
-	ld [wde93], a
+	ld [wCurTrackFrequency], a
 	xor a
-	ld [wde94], a
-	ld hl, wde9d
+	ld [wCurTrackFrequency + 1], a
+	ld hl, wNoiseSampleAddress
 	ld [hl], e
 	inc hl
 	ld [hl], d
@@ -1076,10 +1076,10 @@ Func_4c670:
 	jp nz, Func_4c723
 	bit 4, [hl]
 	jp nz, Func_4c750
-	ld a, [wde96]
+	ld a, [wCurMusicByte]
 	and $f
 	call Func_4ca5b
-	ld a, [wde96]
+	ld a, [wCurMusicByte]
 	swap a
 	and $f
 	jr z, .asm_4c6c2
@@ -1112,7 +1112,7 @@ Func_4c670:
 	add hl, bc
 	bit 1, [hl]
 	jr nz, .asm_4c67b
-	ld a, [wde97]
+	ld a, [wCurChannel]
 	cp $4
 	jr nc, .asm_4c6e0
 	ld hl, $00ca
@@ -1124,12 +1124,12 @@ Func_4c670:
 	add hl, bc
 	bit 5, [hl]
 	call nz, Func_4c704
-	ld a, [wde97]
+	ld a, [wCurChannel]
 	cp $4
 	jr nz, .asm_4c6f6
 	xor a
 	ldh [rNR10], a
-	ld [wde9a], a
+	ld [wPitchSweep], a
 .asm_4c6f6
 	ld hl, $0002
 	add hl, bc
@@ -1142,7 +1142,7 @@ Func_4c670:
 	ret
 
 Func_4c704:
-	ld a, [wde97]
+	ld a, [wCurChannel]
 	cp $4
 	ret nz
 	xor a
@@ -1152,18 +1152,18 @@ Func_4c704:
 	ld hl, wChannel7 + $26
 	ld [hli], a
 	ld [hl], a
-	ld a, [wdeac]
-	ld [wde98], a
+	ld a, [wLastVolume]
+	ld [wVolume], a
 	xor a
-	ld [wdeac], a
-	ld [wdead], a
+	ld [wLastVolume], a
+	ld [wSFXPriority], a
 	ret
 
 Func_4c723:
 	ld hl, $000b
 	add hl, bc
 	set 4, [hl]
-	ld a, [wde96]
+	ld a, [wCurMusicByte]
 	call Func_4ca5b
 	call Func_4ca10
 	ld hl, $000e
@@ -1173,7 +1173,7 @@ Func_4c723:
 	ld hl, $000f
 	add hl, bc
 	ld [hl], a
-	ld a, [wde97]
+	ld a, [wCurChannel]
 	and $3
 	cp $3
 	ret z
@@ -1184,13 +1184,13 @@ Func_4c723:
 	ret
 
 Func_4c750:
-	ld a, [wde97]
+	ld a, [wCurChannel]
 	cp $3
 	ret nz
-	ld a, [wde96]
+	ld a, [wCurMusicByte]
 	and $f
 	call Func_4ca5b
-	ld a, [wdea1]
+	ld a, [wSFXNoiseSampleSet]
 	ld e, a
 	ld d, $0
 	ld hl, Drumkits_Bank13
@@ -1199,7 +1199,7 @@ Func_4c750:
 	ld a, [hli]
 	ld h, [hl]
 	ld l, a
-	ld a, [wde96]
+	ld a, [wCurMusicByte]
 	swap a
 	and $f
 	ret z
@@ -1208,15 +1208,15 @@ Func_4c750:
 	add hl, de
 	add hl, de
 	ld a, [hli]
-	ld [wde9d], a
+	ld [wNoiseSampleAddress], a
 	ld a, [hl]
-	ld [wde9e], a
+	ld [wNoiseSampleAddress + 1], a
 	xor a
-	ld [wde9f], a
+	ld [wNoiseSampleDelay], a
 	ret
 
 Func_4c786:
-	ld a, [wde96]
+	ld a, [wCurMusicByte]
 	sub $d0
 	ld e, a
 	ld d, $0
@@ -1469,7 +1469,7 @@ Func_4c8c4:
 
 Func_4c8ff:
 	call Func_4ca10
-	ld [wde95], a
+	ld [wCurNoteDuration], a
 	call Func_4ca10
 	ld d, a
 	and $f
@@ -1541,7 +1541,7 @@ Func_4c95f:
 .asm_4c96a
 	set 4, [hl]
 	call Func_4ca10
-	ld [wdea1], a
+	ld [wSFXNoiseSampleSet], a
 	ret
 
 Func_4c973:
@@ -1549,7 +1549,7 @@ Func_4c973:
 	ld hl, $0028
 	add hl, bc
 	ld [hl], a
-	ld a, [wde97]
+	ld a, [wCurChannel]
 	and $3
 	cp $3
 	ret z
@@ -1558,7 +1558,7 @@ Func_4c973:
 
 Func_4c987:
 	call Func_4ca10
-	ld [wde9a], a
+	ld [wPitchSweep], a
 	ld hl, $000b
 	add hl, bc
 	set 3, [hl]
@@ -1592,7 +1592,7 @@ Func_4c9aa:
 Func_4c9b6:
 	ld hl, $0012
 	add hl, bc
-	ld a, [wde96]
+	ld a, [wCurMusicByte]
 	and $7
 	ld [hl], a
 	ret
@@ -1605,7 +1605,7 @@ Func_4c9c1:
 	ret
 
 Func_4c9ca:
-	ld a, [wde97]
+	ld a, [wCurChannel]
 	call Func_4caf4
 	call Func_4ca10
 	ld hl, $0019
@@ -1616,11 +1616,11 @@ Func_4c9ca:
 
 Func_4c9da:
 	call Func_4ca10
-	ld a, [wdea2]
+	ld a, [wMusicFade]
 	and a
 	ret nz
-	ld a, [wde96]
-	ld [wde98], a
+	ld a, [wCurMusicByte]
+	ld [wVolume], a
 	ret
 
 Func_4c9e9:
@@ -1648,12 +1648,12 @@ Func_4c9e9:
 
 Func_4ca05:
 	ld a, $1
-	ld [wdead], a
+	ld [wSFXPriority], a
 	ret
 
 Func_4ca0b:
 	xor a
-	ld [wdead], a
+	ld [wSFXPriority], a
 	ret
 
 Func_4ca10:
@@ -1665,7 +1665,7 @@ Func_4ca10:
 	inc hl
 	ld d, [hl]
 	ld a, [de]
-	ld [wde96], a
+	ld [wCurMusicByte], a
 	inc de
 	ld hl, $0005
 	add hl, bc
@@ -1674,7 +1674,7 @@ Func_4ca10:
 	ld [hl], d
 	pop de
 	pop hl
-	ld a, [wde96]
+	ld a, [wCurMusicByte]
 	ret
 
 Func_4ca2b:
@@ -1758,7 +1758,7 @@ Func_4ca86:
 
 Func_4ca95:
 	push bc
-	ld a, [wde97]
+	ld a, [wCurChannel]
 	cp $4
 	jr nc, .asm_4cab7
 	ld bc, wChannel0
@@ -1801,7 +1801,7 @@ Func_4cadf:
 	ld a, [wdeae]
 	jr .asm_4caea
 
-	ld a, [wde97]
+	ld a, [wCurChannel]
 .asm_4caea
 	call Func_4caf4
 	ld hl, $0002
@@ -1830,17 +1830,17 @@ Func_4cb06:
 	ret nz
 	xor a
 	ldh [rNR10], a
-	ld [wde9a], a
+	ld [wPitchSweep], a
 	ret
 
 Func_4cb15:
 	ld a, $1
-	ld [wdd00], a
+	ld [wMusicPlaying], a
 	ret
 
 Func_4cb1b:
 	xor a
-	ld [wdd00], a
+	ld [wMusicPlaying], a
 	ret
 
 Data_4cb20:

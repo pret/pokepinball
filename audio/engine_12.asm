@@ -5,7 +5,7 @@ Func_48000:
 	push af
 	call Func_48b1b
 	ld hl, wChannel0
-	ld de, wdeb0 - wChannel0
+	ld de, wMusicRAMEnd - wChannel0
 .clearLoop
 	xor a
 	ld [hli], a
@@ -48,7 +48,7 @@ Func_48042:
 	ld a, [de]
 	inc de
 	and $7
-	ld [wdeae], a
+	ld [wCurLoadingChannel], a
 	ld c, a
 	ld b, $0
 	ld hl, ChannelPointers_Bank12
@@ -89,9 +89,9 @@ Func_48042:
 	inc de
 	ld hl, $0000
 	add hl, bc
-	ld a, [wde9b]
+	ld a, [wMusicID]
 	ld [hli], a
-	ld a, [wde9c]
+	ld a, [wMusicID + 1]
 	ld [hl], a
 	ret
 
@@ -103,7 +103,7 @@ PlaySong_Bank12:
 	call Func_48000
 	pop de
 	call Func_48b1b
-	ld hl, wde9b
+	ld hl, wMusicID
 	ld [hl], e
 	inc hl
 	ld [hl], d
@@ -133,7 +133,7 @@ Unused_480bb: ; 400bb
 
 PlaySoundEffect_Bank12:
 	call Func_48b1b
-	ld hl, wde9b
+	ld hl, wMusicID
 	ld [hl], e
 	inc hl
 	ld [hl], d
@@ -186,14 +186,14 @@ PlayCry_Bank12:
 	ld d, [hl]  ; de = base cry id
 	inc hl
 	ld a, [hli]
-	ld [wdea8], a
+	ld [wCryPitch], a
 	ld a, [hli]
-	ld [wdea9], a  ; dea8 = cry pitch
+	ld [wCryPitch + 1], a  ; dea8 = cry pitch
 	ld a, [hli]
-	ld [wdeaa], a
+	ld [wCryLength], a
 	ld a, [hl]
-	ld [wdeab], a  ; deaa = cry length
-	ld hl, wde9b
+	ld [wCryLength + 1], a  ; deaa = cry length
+	ld hl, wMusicID
 	ld [hl], e
 	inc hl
 	ld [hl], d
@@ -219,9 +219,9 @@ PlayCry_Bank12:
 	set 4, [hl]
 	ld hl, $0026
 	add hl, bc
-	ld a, [wdea8]
+	ld a, [wCryPitch]
 	ld [hli], a
-	ld a, [wdea9]
+	ld a, [wCryPitch + 1]
 	ld [hl], a
 	ld a, [wCurChannel]
 	and $3
@@ -229,9 +229,9 @@ PlayCry_Bank12:
 	jr nc, .asm_4815b
 	ld hl, $0017
 	add hl, bc
-	ld a, [wdeaa]
+	ld a, [wCryLength]
 	ld [hli], a
-	ld a, [wdeab]
+	ld a, [wCryLength + 1]
 	ld [hl], a
 .asm_4815b
 	call Func_48adf
@@ -663,9 +663,9 @@ Func_4840d:
 	jr .asm_48454
 
 .asm_48435
-	ld a, [wdea4]
+	ld a, [wMusicFadeID]
 	ld e, a
-	ld a, [wdea5]
+	ld a, [wMusicFadeID + 1]
 	ld d, a
 	push bc
 	call PlaySong_Bank12
@@ -1798,7 +1798,7 @@ Func_48ad1:
 
 Func_48adf:
 	call Func_48b06
-	ld a, [wdeae]
+	ld a, [wCurLoadingChannel]
 	jr .asm_48aea
 
 	ld a, [wCurChannel]
@@ -1824,7 +1824,7 @@ Func_48af4:
 	ret
 
 Func_48b06:
-	ld a, [wdeae]
+	ld a, [wCurLoadingChannel]
 	and $3
 	cp $0
 	ret nz

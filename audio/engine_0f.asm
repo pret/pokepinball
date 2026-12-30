@@ -5,7 +5,7 @@ Func_3c000: ; 0x3c000
 	push af
 	call Func_3cb1b
 	ld hl, wChannel0
-	ld de, wdeb0 - wChannel0
+	ld de, wMusicRAMEnd - wChannel0
 .clearLoop
 	xor a
 	ld [hli], a
@@ -48,7 +48,7 @@ Func_3c042: ; 0x3c042
 	ld a, [de]
 	inc de
 	and $7
-	ld [wdeae], a
+	ld [wCurLoadingChannel], a
 	ld c, a
 	ld b, $0
 	ld hl, ChannelPointers_BankF
@@ -89,9 +89,9 @@ Func_3c042: ; 0x3c042
 	inc de
 	ld hl, $0000
 	add hl, bc
-	ld a, [wde9b]
+	ld a, [wMusicID]
 	ld [hli], a
-	ld a, [wde9c]
+	ld a, [wMusicID + 1]
 	ld [hl], a
 	ret
 
@@ -105,7 +105,7 @@ PlaySong_BankF: ; 0x3c090
 	call Func_3c000
 	pop de
 	call Func_3cb1b
-	ld hl, wde9b
+	ld hl, wMusicID
 	ld [hl], e
 	inc hl
 	ld [hl], d
@@ -138,7 +138,7 @@ Unused_3c0bb: ; 3c0bb
 
 PlaySoundEffect_BankF: ; 0x3c0c0
 	call Func_3cb1b
-	ld hl, wde9b
+	ld hl, wMusicID
 	ld [hl], e
 	inc hl
 	ld [hl], d
@@ -191,14 +191,14 @@ PlayCry_BankF: ; 0x3c0f0
 	ld d, [hl]  ; de = base cry id
 	inc hl
 	ld a, [hli]
-	ld [wdea8], a
+	ld [wCryPitch], a
 	ld a, [hli]
-	ld [wdea9], a  ; dea8 = cry pitch
+	ld [wCryPitch + 1], a  ; dea8 = cry pitch
 	ld a, [hli]
-	ld [wdeaa], a
+	ld [wCryLength], a
 	ld a, [hl]
-	ld [wdeab], a  ; deaa = cry length
-	ld hl, wde9b
+	ld [wCryLength + 1], a  ; deaa = cry length
+	ld hl, wMusicID
 	ld [hl], e
 	inc hl
 	ld [hl], d
@@ -224,9 +224,9 @@ PlayCry_BankF: ; 0x3c0f0
 	set 4, [hl]
 	ld hl, $0026
 	add hl, bc
-	ld a, [wdea8]
+	ld a, [wCryPitch]
 	ld [hli], a
-	ld a, [wdea9]
+	ld a, [wCryPitch + 1]
 	ld [hl], a
 	ld a, [wCurChannel]
 	and $3
@@ -234,9 +234,9 @@ PlayCry_BankF: ; 0x3c0f0
 	jr nc, .asm_3c15b
 	ld hl, $0017
 	add hl, bc
-	ld a, [wdeaa]
+	ld a, [wCryLength]
 	ld [hli], a
-	ld a, [wdeab]
+	ld a, [wCryLength + 1]
 	ld [hl], a
 .asm_3c15b
 	call Func_3cadf
@@ -668,9 +668,9 @@ Func_3c40d: ; 0x3c40d
 	jr .asm_3c454
 
 .asm_3c435
-	ld a, [wdea4]
+	ld a, [wMusicFadeID]
 	ld e, a
-	ld a, [wdea5]
+	ld a, [wMusicFadeID + 1]
 	ld d, a
 	push bc
 	call PlaySong_BankF
@@ -1803,7 +1803,7 @@ Func_3cad1: ; 0x3cad1
 
 Func_3cadf: ; 0x3cadf
 	call Func_3cb06
-	ld a, [wdeae]
+	ld a, [wCurLoadingChannel]
 	jr .asm_3caea
 
 	ld a, [wCurChannel]
@@ -1829,7 +1829,7 @@ Func_3caf4: ; 0x3caf4
 	ret
 
 Func_3cb06: ; 0x3cb06
-	ld a, [wdeae]
+	ld a, [wCurLoadingChannel]
 	and $3
 	cp $0
 	ret nz

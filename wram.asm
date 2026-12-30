@@ -2561,11 +2561,8 @@ wSoundOutput:: ; 0xde99
 wPitchSweep:: ; 0xde9a
 	ds $1
 
-wde9b:: ; 0xde9b
-	ds $1
-
-wde9c:: ; 0xde9c
-	ds $1
+wMusicID:: ; 0xde9b
+	ds $2
 
 wNoiseSampleAddress:: ; 0xde9d
 	ds $2
@@ -2584,23 +2581,16 @@ wMusicFade:: ; 0xdea2
 wMusicFadeCount:: ; 0xdea3
 	ds $1
 
-wdea4:: ; 0xdea4
-	ds $1
+wMusicFadeID:: ; 0xdea4
+	ds $2
 
-wdea5:: ; 0xdea5
-	ds $3
+	ds $2
 
-wdea8:: ; 0xdea8
-	ds $1
+wCryPitch:: ; 0xdea8
+	ds $2
 
-wdea9:: ; 0xdea9
-	ds $1
-
-wdeaa:: ; 0xdeaa
-	ds $1
-
-wdeab:: ; 0xdeab
-	ds $1
+wCryLength:: ; 0xdeaa
+	ds $2
 
 wLastVolume:: ; 0xdeac
 	ds $1
@@ -2608,11 +2598,12 @@ wLastVolume:: ; 0xdeac
 wSFXPriority:: ; 0xdead
 	ds $1
 
-wdeae:: ; 0xdeae
-	ds $2
+wCurLoadingChannel:: ; 0xdeae
+	ds $1
 
-wMusicRAMEnd:: ; deb0
-wdeb0:: ; 0xdeb0
+	ds $1
+
+wMusicRAMEnd:: ; 0xdeb0
 	ds $50
 
 SECTION "Stack", WRAMX

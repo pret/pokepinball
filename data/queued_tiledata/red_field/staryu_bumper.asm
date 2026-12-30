@@ -1,28 +1,28 @@
-TileDataPointers_16899:
-	dw TileData_168a1
-	dw TileData_168a8
-	dw TileData_168af
-	dw TileData_168af
+StaryuTileDataPointers_Top_GameBoy:
+	dw StaryuTileData_Top_GameBoy_0
+	dw StaryuTileData_Top_GameBoy_1
+	dw StaryuTileData_Top_GameBoy_2
+	dw StaryuTileData_Top_GameBoy_2
 
-TileData_168a1: ; 0x168a1
+StaryuTileData_Top_GameBoy_0: ; 0x168a1
 	db $03
-	dw TileData_168b6
-	dw TileData_168c0
-	dw TileData_168ca
+	dw StaryuTileData_Top_GameBoy_0_1
+	dw StaryuTileData_Top_GameBoy_0_2
+	dw StaryuTileData_Top_GameBoy_0_3
 
-TileData_168a8: ; 0x168a8
+StaryuTileData_Top_GameBoy_1: ; 0x168a8
 	db $03
-	dw TileData_168d4
-	dw TileData_168de
-	dw TileData_168e8
+	dw StaryuTileData_Top_GameBoy_1_1
+	dw StaryuTileData_Top_GameBoy_1_2
+	dw StaryuTileData_Top_GameBoy_1_3
 
-TileData_168af: ; 0x168af
+StaryuTileData_Top_GameBoy_2: ; 0x168af
 	db $03
-	dw TileData_168f2
-	dw TileData_168fc
-	dw TileData_16906
+	dw StaryuTileData_Top_GameBoy_2_1
+	dw StaryuTileData_Top_GameBoy_2_2
+	dw StaryuTileData_Top_GameBoy_2_3
 
-TileData_168b6: ; 0x168b6
+StaryuTileData_Top_GameBoy_0_1: ; 0x168b6
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesSH tile $50
@@ -30,7 +30,7 @@ TileData_168b6: ; 0x168b6
 	db Bank(StageRedFieldTopBaseGameBoyGfx)
 	db $00
 
-TileData_168c0: ; 0x168c0
+StaryuTileData_Top_GameBoy_0_2: ; 0x168c0
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesSH tile $53
@@ -38,7 +38,7 @@ TileData_168c0: ; 0x168c0
 	db Bank(StageRedFieldTopBaseGameBoyGfx)
 	db $00
 
-TileData_168ca: ; 0x168ca
+StaryuTileData_Top_GameBoy_0_3: ; 0x168ca
 	dw LoadQueuedTiles
 	db $10, $01
 	dw vTilesSH tile $56
@@ -46,7 +46,7 @@ TileData_168ca: ; 0x168ca
 	db Bank(StageRedFieldTopBaseGameBoyGfx)
 	db $00
 
-TileData_168d4: ; 0x168d4
+StaryuTileData_Top_GameBoy_1_1: ; 0x168d4
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesSH tile $52
@@ -54,7 +54,7 @@ TileData_168d4: ; 0x168d4
 	db Bank(StageRedFieldTopBaseGameBoyGfx)
 	db $00
 
-TileData_168de: ; 0x168de
+StaryuTileData_Top_GameBoy_1_2: ; 0x168de
 	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesSH tile $55
@@ -62,7 +62,7 @@ TileData_168de: ; 0x168de
 	db Bank(StageRedFieldTopBaseGameBoyGfx)
 	db $00
 
-TileData_168e8: ; 0x168e8
+StaryuTileData_Top_GameBoy_1_3: ; 0x168e8
 	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesSH tile $50
@@ -70,7 +70,7 @@ TileData_168e8: ; 0x168e8
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_168f2: ; 0x168f2
+StaryuTileData_Top_GameBoy_2_1: ; 0x168f2
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesSH tile $51
@@ -78,7 +78,7 @@ TileData_168f2: ; 0x168f2
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_168fc: ; 0x168fc
+StaryuTileData_Top_GameBoy_2_2: ; 0x168fc
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesSH tile $54
@@ -86,7 +86,7 @@ TileData_168fc: ; 0x168fc
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_16906: ; 0x16906
+StaryuTileData_Top_GameBoy_2_3: ; 0x16906
 	dw LoadQueuedTiles
 	db $10, $01
 	dw vTilesSH tile $50
@@ -94,25 +94,25 @@ TileData_16906: ; 0x16906
 	db Bank(StageRedFieldTopBaseGameBoyGfx)
 	db $00
 
-TileDataPointers_16910:
-	dw TileData_16918
-	dw TileData_1691b
-	dw TileData_1691e
-	dw TileData_1691e
+StaryuTileDataPointers_Top_GameBoyColor:
+	dw StaryuTileData_Top_GameBoyColor_0
+	dw StaryuTileData_Top_GameBoyColor_1
+	dw StaryuTileData_Top_GameBoyColor_2
+	dw StaryuTileData_Top_GameBoyColor_2
 
-TileData_16918: ;0x16918
+StaryuTileData_Top_GameBoyColor_0: ;0x16918
 	db $01
-	dw TileData_16921
+	dw StaryuTileData_Top_GameBoyColor_0_1
 
-TileData_1691b: ;0x1691b
+StaryuTileData_Top_GameBoyColor_1: ;0x1691b
 	db $01
-	dw TileData_16934
+	dw StaryuTileData_Top_GameBoyColor_1_1
 
-TileData_1691e: ;0x1691e
+StaryuTileData_Top_GameBoyColor_2: ;0x1691e
 	db $01
-	dw TileData_16947
+	dw StaryuTileData_Top_GameBoyColor_2_1
 
-TileData_16921: ; 0x16921
+StaryuTileData_Top_GameBoyColor_0_1: ; 0x16921
 	dw LoadQueuedTileIds
 	db $06
 
@@ -130,7 +130,7 @@ TileData_16921: ; 0x16921
 
 	db $00
 
-TileData_16934: ; 0x16934
+StaryuTileData_Top_GameBoyColor_1_1: ; 0x16934
 	dw LoadQueuedTileIds
 	db $06
 
@@ -148,7 +148,7 @@ TileData_16934: ; 0x16934
 
 	db $00
 
-TileData_16947: ; 0x16947
+StaryuTileData_Top_GameBoyColor_2_1: ; 0x16947
 	dw LoadQueuedTileIds
 	db $06
 
@@ -166,19 +166,19 @@ TileData_16947: ; 0x16947
 
 	db $00
 
-TileDataPointers_1695a:
-	dw TileData_1695e
-	dw TileData_16961
+StaryuTileDataPointers_Bottom_GameBoy:
+	dw StaryuTileData_Bottom_GameBoy_0
+	dw StaryuTileData_Bottom_GameBoy_1
 
-TileData_1695e: ; 0x1695e
+StaryuTileData_Bottom_GameBoy_0: ; 0x1695e
 	db $01
-	dw TileData_16964
+	dw StaryuTileData_Bottom_GameBoy_0_1
 
-TileData_16961: ; 0x16961
+StaryuTileData_Bottom_GameBoy_1: ; 0x16961
 	db $01
-	dw TileData_16972
+	dw StaryuTileData_Bottom_GameBoy_1_1
 
-TileData_16964: ; 0x16964
+StaryuTileData_Bottom_GameBoy_0_1: ; 0x16964
 	dw LoadQueuedTileIds
 	db $04
 
@@ -192,7 +192,7 @@ TileData_16964: ; 0x16964
 
 	db $00
 
-TileData_16972: ; 0x16972
+StaryuTileData_Bottom_GameBoy_1_1: ; 0x16972
 	dw LoadQueuedTileIds
 	db $04
 
@@ -206,19 +206,19 @@ TileData_16972: ; 0x16972
 
 	db $00
 
-TileDataPointers_16980:
-	dw TileData_16984
-	dw TileData_16987
+StaryuTileDataPointers_Bottom_GameBoyColor:
+	dw StaryuTileData_Bottom_GameBoyColor_0
+	dw StaryuTileData_Bottom_GameBoyColor_1
 
-TileData_16984: ; 0x16984
+StaryuTileData_Bottom_GameBoyColor_0: ; 0x16984
 	db $01
-	dw TileData_1698a
+	dw StaryuTileData_Bottom_GameBoyColor_0_1
 
-TileData_16987: ; 0x16987
+StaryuTileData_Bottom_GameBoyColor_1: ; 0x16987
 	db $01
-	dw TileData_16998
+	dw StaryuTileData_Bottom_GameBoyColor_1_1
 
-TileData_1698a: ; 0x1698a
+StaryuTileData_Bottom_GameBoyColor_0_1: ; 0x1698a
 	dw LoadQueuedTileIds
 	db $04
 
@@ -232,7 +232,7 @@ TileData_1698a: ; 0x1698a
 
 	db $00
 
-TileData_16998: ; 0x16998
+StaryuTileData_Bottom_GameBoyColor_1_1: ; 0x16998
 	dw LoadQueuedTileIds
 	db $04
 

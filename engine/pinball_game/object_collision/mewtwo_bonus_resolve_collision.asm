@@ -55,18 +55,18 @@ QueueGateGraphics_MewtwoBonus: ; 0x194ac
 	ret
 
 GateTileDataPointers_MewtwoBonus_GameBoy:
-	dw Data_194cd
-	dw Data_194d0
+	dw GateTileData_MewtwoBonus_GameBoy_Open
+	dw GateTileData_MewtwoBonus_GameBoy_Closed
 
-Data_194cd: ; 0x194cd
+GateTileData_MewtwoBonus_GameBoy_Open: ; 0x194cd
 	db 1
-	dw Data_194d3
+	dw GateTileData_MewtwoBonus_GameBoy_Open_1
 
-Data_194d0: ; 0x194d0
+GateTileData_MewtwoBonus_GameBoy_Closed: ; 0x194d0
 	db 1
-	dw Data_194e8
+	dw GateTileData_MewtwoBonus_GameBoy_Closed_1
 
-Data_194d3: ; 0x194d3
+GateTileData_MewtwoBonus_GameBoy_Open_1: ; 0x194d3
 	dw LoadQueuedTileIds
 	db $05 ; total number of tiles to load
 
@@ -88,7 +88,7 @@ Data_194d3: ; 0x194d3
 
 	db $00 ; terminator
 
-Data_194e8: ; 0x194e8
+GateTileData_MewtwoBonus_GameBoy_Closed_1: ; 0x194e8
 	dw LoadQueuedTileIds
 	db $05 ; total number of tiles to load
 
@@ -111,18 +111,18 @@ Data_194e8: ; 0x194e8
 	db $00 ; terminator
 
 GateTileDataPointers_MewtwoBonus_GameBoyColor:
-	dw Data_19501
-	dw Data_19504
+	dw GateTileData_MewtwoBonus_GameBoyColor_Open
+	dw GateTileData_MewtwoBonus_GameBoyColor_Closed
 
-Data_19501: ; 0x19501
+GateTileData_MewtwoBonus_GameBoyColor_Open: ; 0x19501
 	db 1
-	dw Data_19507
+	dw GateTileData_MewtwoBonus_GameBoyColor_Open_1
 
-Data_19504: ; 0x19504
+GateTileData_MewtwoBonus_GameBoyColor_Closed: ; 0x19504
 	db 1
-	dw Data_1951c
+	dw GateTileData_MewtwoBonus_GameBoyColor_Closed_1
 
-Data_19507: ; 0x19507
+GateTileData_MewtwoBonus_GameBoyColor_Open_1: ; 0x19507
 	dw LoadQueuedTileIds
 	db $05 ; total number of tiles to load
 
@@ -144,7 +144,7 @@ Data_19507: ; 0x19507
 
 	db $00 ; terminator
 
-Data_1951c: ; 0x1951c
+GateTileData_MewtwoBonus_GameBoyColor_Closed_1: ; 0x1951c
 	dw LoadQueuedTileIds
 	db $05 ; total number of tiles to load
 

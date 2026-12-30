@@ -1,36 +1,36 @@
-TileListDataPointers_14a11: ; 0x14a11
-	dw TileListData_14a1d
-	dw TileListData_14a20
-	dw TileListData_14a23
-	dw TileListData_14a26
-	dw TileListData_14a29
-	dw TileListData_14a2c
+DiglettTileDataPointers_RedField_GameBoy: ; 0x14a11
+	dw DiglettTileData_RedField_GameBoy_0
+	dw DiglettTileData_RedField_GameBoy_1
+	dw DiglettTileData_RedField_GameBoy_2
+	dw DiglettTileData_RedField_GameBoy_3
+	dw DiglettTileData_RedField_GameBoy_4
+	dw DiglettTileData_RedField_GameBoy_5
 
-TileListData_14a1d: ; 0x14a1d
+DiglettTileData_RedField_GameBoy_0: ; 0x14a1d
 	db $01
-	dw TileListData_14a2f
+	dw DiglettTileData_RedField_GameBoy_0_1
 
-TileListData_14a20: ; 0x14a20
+DiglettTileData_RedField_GameBoy_1: ; 0x14a20
 	db $01
-	dw TileListData_14a3d
+	dw DiglettTileData_RedField_GameBoy_1_1
 
-TileListData_14a23: ; 0x14a23
+DiglettTileData_RedField_GameBoy_2: ; 0x14a23
 	db $01
-	dw TileListData_14a4b
+	dw DiglettTileData_RedField_GameBoy_2_1
 
-TileListData_14a26: ; 0x14a26
+DiglettTileData_RedField_GameBoy_3: ; 0x14a26
 	db $01
-	dw TileListData_14a59
+	dw DiglettTileData_RedField_GameBoy_3_1
 
-TileListData_14a29: ; 0x14a29
+DiglettTileData_RedField_GameBoy_4: ; 0x14a29
 	db $01
-	dw TileListData_14a67
+	dw DiglettTileData_RedField_GameBoy_4_1
 
-TileListData_14a2c: ; 0x14a2c
+DiglettTileData_RedField_GameBoy_5: ; 0x14a2c
 	db $01
-	dw TileListData_14a75
+	dw DiglettTileData_RedField_GameBoy_5_1
 
-TileListData_14a2f: ; 0x14a2f
+DiglettTileData_RedField_GameBoy_0_1: ; 0x14a2f
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
 
@@ -44,7 +44,7 @@ TileListData_14a2f: ; 0x14a2f
 
 	db $00  ; terminator
 
-TileListData_14a3d: ; 0x14a3d
+DiglettTileData_RedField_GameBoy_1_1: ; 0x14a3d
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
 
@@ -58,7 +58,7 @@ TileListData_14a3d: ; 0x14a3d
 
 	db $00  ; terminator
 
-TileListData_14a4b: ; 0x14a4b
+DiglettTileData_RedField_GameBoy_2_1: ; 0x14a4b
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
 
@@ -72,7 +72,7 @@ TileListData_14a4b: ; 0x14a4b
 
 	db $00  ; terminator
 
-TileListData_14a59: ; 0x14a59
+DiglettTileData_RedField_GameBoy_3_1: ; 0x14a59
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
 
@@ -86,7 +86,7 @@ TileListData_14a59: ; 0x14a59
 
 	db $00  ; terminator
 
-TileListData_14a67: ; 0x14a67
+DiglettTileData_RedField_GameBoy_4_1: ; 0x14a67
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
 
@@ -100,7 +100,7 @@ TileListData_14a67: ; 0x14a67
 
 	db $00  ; terminator
 
-TileListData_14a75: ; 0x14a75
+DiglettTileData_RedField_GameBoy_5_1: ; 0x14a75
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
 
@@ -114,39 +114,39 @@ TileListData_14a75: ; 0x14a75
 
 	db $00  ; terminator
 
-TileListDataPointers_14a83:
-	dw TileListData_14a8f
-	dw TileListData_14a92
-	dw TileListData_14a95
-	dw TileListData_14a98
-	dw TileListData_14a9b
-	dw TileListData_14a9e
+DiglettTileDataPointers_RedField_GameBoyColor:
+	dw DiglettTileData_RedField_GameBoyColor_0
+	dw DiglettTileData_RedField_GameBoyColor_1
+	dw DiglettTileData_RedField_GameBoyColor_2
+	dw DiglettTileData_RedField_GameBoyColor_3
+	dw DiglettTileData_RedField_GameBoyColor_4
+	dw DiglettTileData_RedField_GameBoyColor_5
 
-TileListData_14a8f: ; 0x14a8f
+DiglettTileData_RedField_GameBoyColor_0: ; 0x14a8f
 	db $01
-	dw TileListData_14aa1
+	dw DiglettTileData_RedField_GameBoyColor_0_1
 
-TileListData_14a92: ; 0x14a92
+DiglettTileData_RedField_GameBoyColor_1: ; 0x14a92
 	db $01
-	dw TileListData_14aaf
+	dw DiglettTileData_RedField_GameBoyColor_1_1
 
-TileListData_14a95: ; 0x14a95
+DiglettTileData_RedField_GameBoyColor_2: ; 0x14a95
 	db $01
-	dw TileListData_14abd
+	dw DiglettTileData_RedField_GameBoyColor_2_1
 
-TileListData_14a98: ; 0x14a98
+DiglettTileData_RedField_GameBoyColor_3: ; 0x14a98
 	db $01
-	dw TileListData_14acb
+	dw DiglettTileData_RedField_GameBoyColor_3_1
 
-TileListData_14a9b: ; 0x14a9b
+DiglettTileData_RedField_GameBoyColor_4: ; 0x14a9b
 	db $01
-	dw TileListData_14ad9
+	dw DiglettTileData_RedField_GameBoyColor_4_1
 
-TileListData_14a9e: ; 0x14a9e
+DiglettTileData_RedField_GameBoyColor_5: ; 0x14a9e
 	db $01
-	dw TileListData_14ae7
+	dw DiglettTileData_RedField_GameBoyColor_5_1
 
-TileListData_14aa1: ; 0x14aa1
+DiglettTileData_RedField_GameBoyColor_0_1: ; 0x14aa1
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
 
@@ -160,7 +160,7 @@ TileListData_14aa1: ; 0x14aa1
 
 	db $00
 
-TileListData_14aaf: ; 0x14aaf
+DiglettTileData_RedField_GameBoyColor_1_1: ; 0x14aaf
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
 
@@ -174,7 +174,7 @@ TileListData_14aaf: ; 0x14aaf
 
 	db $00 ; terminator
 
-TileListData_14abd: ; 0x14abd
+DiglettTileData_RedField_GameBoyColor_2_1: ; 0x14abd
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
 
@@ -188,7 +188,7 @@ TileListData_14abd: ; 0x14abd
 
 	db $00 ; terminator
 
-TileListData_14acb: ; 0x14acb
+DiglettTileData_RedField_GameBoyColor_3_1: ; 0x14acb
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
 
@@ -202,7 +202,7 @@ TileListData_14acb: ; 0x14acb
 
 	db $00 ; terminator
 
-TileListData_14ad9: ; 0x14ad9
+DiglettTileData_RedField_GameBoyColor_4_1: ; 0x14ad9
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
 
@@ -216,7 +216,7 @@ TileListData_14ad9: ; 0x14ad9
 
 	db $00 ; terminator
 
-TileListData_14ae7: ; 0x14ae7
+DiglettTileData_RedField_GameBoyColor_5_1: ; 0x14ae7
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
 
@@ -230,73 +230,73 @@ TileListData_14ae7: ; 0x14ae7
 
 	db $00 ; terminator
 
-Data_14af5: ; 0x14af5
-	dw Data_14b05
-	dw Data_14b0e
-	dw Data_14b17
-	dw Data_14b20
-	dw Data_14b29
-	dw Data_14b32
-	dw Data_14b3b
-	dw Data_14b44
+DiglettNumberTileDataPointers_RedField_GameBoy: ; 0x14af5
+	dw DiglettNumberTileData_RedField_GameBoy_0
+	dw DiglettNumberTileData_RedField_GameBoy_1
+	dw DiglettNumberTileData_RedField_GameBoy_2
+	dw DiglettNumberTileData_RedField_GameBoy_3
+	dw DiglettNumberTileData_RedField_GameBoy_4
+	dw DiglettNumberTileData_RedField_GameBoy_5
+	dw DiglettNumberTileData_RedField_GameBoy_6
+	dw DiglettNumberTileData_RedField_GameBoy_7
 
-Data_14b05: ; 0x14b05
+DiglettNumberTileData_RedField_GameBoy_0: ; 0x14b05
 	db $04
-	dw Data_14b4d
-	dw Data_14b57
-	dw Data_14b61
-	dw Data_14b6b
+	dw DiglettNumberTileData_RedField_GameBoy_0_1
+	dw DiglettNumberTileData_RedField_GameBoy_0_2
+	dw DiglettNumberTileData_RedField_GameBoy_0_3
+	dw DiglettNumberTileData_RedField_GameBoy_0_4
 
-Data_14b0e: ; 0x14b0e
+DiglettNumberTileData_RedField_GameBoy_1: ; 0x14b0e
 	db $04
-	dw Data_14b75
-	dw Data_14b7f
-	dw Data_14b89
-	dw Data_14b93
+	dw DiglettNumberTileData_RedField_GameBoy_1_1
+	dw DiglettNumberTileData_RedField_GameBoy_1_2
+	dw DiglettNumberTileData_RedField_GameBoy_1_3
+	dw DiglettNumberTileData_RedField_GameBoy_1_4
 
-Data_14b17: ; 0x14b17
+DiglettNumberTileData_RedField_GameBoy_2: ; 0x14b17
 	db $04
-	dw Data_14b9d
-	dw Data_14ba7
-	dw Data_14bb1
-	dw Data_14bbb
+	dw DiglettNumberTileData_RedField_GameBoy_2_1
+	dw DiglettNumberTileData_RedField_GameBoy_2_2
+	dw DiglettNumberTileData_RedField_GameBoy_2_3
+	dw DiglettNumberTileData_RedField_GameBoy_2_4
 
-Data_14b20: ; 0x14b20
+DiglettNumberTileData_RedField_GameBoy_3: ; 0x14b20
 	db $04
-	dw Data_14bc5
-	dw Data_14bcf
-	dw Data_14bd9
-	dw Data_14be3
+	dw DiglettNumberTileData_RedField_GameBoy_3_1
+	dw DiglettNumberTileData_RedField_GameBoy_3_2
+	dw DiglettNumberTileData_RedField_GameBoy_3_3
+	dw DiglettNumberTileData_RedField_GameBoy_3_4
 
-Data_14b29: ; 0x14b29
+DiglettNumberTileData_RedField_GameBoy_4: ; 0x14b29
 	db $04
-	dw Data_14bed
-	dw Data_14bf7
-	dw Data_14c01
-	dw Data_14c0b
+	dw DiglettNumberTileData_RedField_GameBoy_4_1
+	dw DiglettNumberTileData_RedField_GameBoy_4_2
+	dw DiglettNumberTileData_RedField_GameBoy_4_3
+	dw DiglettNumberTileData_RedField_GameBoy_4_4
 
-Data_14b32: ; 0x14b32
+DiglettNumberTileData_RedField_GameBoy_5: ; 0x14b32
 	db $04
-	dw Data_14c15
-	dw Data_14c1f
-	dw Data_14c29
-	dw Data_14c33
+	dw DiglettNumberTileData_RedField_GameBoy_5_1
+	dw DiglettNumberTileData_RedField_GameBoy_5_2
+	dw DiglettNumberTileData_RedField_GameBoy_5_3
+	dw DiglettNumberTileData_RedField_GameBoy_5_4
 
-Data_14b3b: ; 0x14b3b
+DiglettNumberTileData_RedField_GameBoy_6: ; 0x14b3b
 	db $04
-	dw Data_14c3d
-	dw Data_14c47
-	dw Data_14c51
-	dw Data_14c5b
+	dw DiglettNumberTileData_RedField_GameBoy_6_1
+	dw DiglettNumberTileData_RedField_GameBoy_6_2
+	dw DiglettNumberTileData_RedField_GameBoy_6_3
+	dw DiglettNumberTileData_RedField_GameBoy_6_4
 
-Data_14b44: ; 0x14b44
+DiglettNumberTileData_RedField_GameBoy_7: ; 0x14b44
 	db $04
-	dw Data_14c65
-	dw Data_14c6f
-	dw Data_14c79
-	dw Data_14c83
+	dw DiglettNumberTileData_RedField_GameBoy_7_1
+	dw DiglettNumberTileData_RedField_GameBoy_7_2
+	dw DiglettNumberTileData_RedField_GameBoy_7_3
+	dw DiglettNumberTileData_RedField_GameBoy_7_4
 
-Data_14b4d: ; 0x14b4d
+DiglettNumberTileData_RedField_GameBoy_0_1: ; 0x14b4d
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $26
@@ -304,7 +304,7 @@ Data_14b4d: ; 0x14b4d
 	db Bank(StageRedFieldBottomBaseGameBoyGfx)
 	db $00 ; terminator
 
-Data_14b57: ; 0x14b57
+DiglettNumberTileData_RedField_GameBoy_0_2: ; 0x14b57
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $29
@@ -312,7 +312,7 @@ Data_14b57: ; 0x14b57
 	db Bank(StageRedFieldBottomBaseGameBoyGfx)
 	db $00 ; terminator
 
-Data_14b61: ; 0x14b61
+DiglettNumberTileData_RedField_GameBoy_0_3: ; 0x14b61
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $2C
@@ -320,7 +320,7 @@ Data_14b61: ; 0x14b61
 	db Bank(StageRedFieldBottomBaseGameBoyGfx)
 	db $00 ; terminator
 
-Data_14b6b: ; 0x14b6b
+DiglettNumberTileData_RedField_GameBoy_0_4: ; 0x14b6b
 	dw LoadQueuedTiles
 	db $10, $01
 	dw vTilesBG tile $2F
@@ -328,7 +328,7 @@ Data_14b6b: ; 0x14b6b
 	db Bank(StageRedFieldBottomBaseGameBoyGfx)
 	db $00 ; terminator
 
-Data_14b75: ; 0x14b75
+DiglettNumberTileData_RedField_GameBoy_1_1: ; 0x14b75
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $26
@@ -336,7 +336,7 @@ Data_14b75: ; 0x14b75
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00 ; terminator
 
-Data_14b7f: ; 0x14b7f
+DiglettNumberTileData_RedField_GameBoy_1_2: ; 0x14b7f
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $29
@@ -344,7 +344,7 @@ Data_14b7f: ; 0x14b7f
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00 ; terminator
 
-Data_14b89: ; 0x14b89
+DiglettNumberTileData_RedField_GameBoy_1_3: ; 0x14b89
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $2C
@@ -352,7 +352,7 @@ Data_14b89: ; 0x14b89
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00 ; terminator
 
-Data_14b93: ; 0x14b93
+DiglettNumberTileData_RedField_GameBoy_1_4: ; 0x14b93
 	dw LoadQueuedTiles
 	db $10, $01
 	dw vTilesBG tile $2F
@@ -360,7 +360,7 @@ Data_14b93: ; 0x14b93
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00 ; terminator
 
-Data_14b9d: ; 0x14b9d
+DiglettNumberTileData_RedField_GameBoy_2_1: ; 0x14b9d
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $26
@@ -368,7 +368,7 @@ Data_14b9d: ; 0x14b9d
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00 ; terminator
 
-Data_14ba7: ; 0x14ba7
+DiglettNumberTileData_RedField_GameBoy_2_2: ; 0x14ba7
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $29
@@ -376,7 +376,7 @@ Data_14ba7: ; 0x14ba7
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00 ; terminator
 
-Data_14bb1: ; 0x14bb1
+DiglettNumberTileData_RedField_GameBoy_2_3: ; 0x14bb1
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $2C
@@ -384,7 +384,7 @@ Data_14bb1: ; 0x14bb1
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00 ; terminator
 
-Data_14bbb: ; 0x14bbb
+DiglettNumberTileData_RedField_GameBoy_2_4: ; 0x14bbb
 	dw LoadQueuedTiles
 	db $10, $01
 	dw vTilesBG tile $2F
@@ -392,7 +392,7 @@ Data_14bbb: ; 0x14bbb
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00 ; terminator
 
-Data_14bc5: ; 0x14bc5
+DiglettNumberTileData_RedField_GameBoy_3_1: ; 0x14bc5
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $26
@@ -400,7 +400,7 @@ Data_14bc5: ; 0x14bc5
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00 ; terminator
 
-Data_14bcf: ; 0x14bcf
+DiglettNumberTileData_RedField_GameBoy_3_2: ; 0x14bcf
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $29
@@ -408,7 +408,7 @@ Data_14bcf: ; 0x14bcf
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00 ; terminator
 
-Data_14bd9: ; 0x14bd9
+DiglettNumberTileData_RedField_GameBoy_3_3: ; 0x14bd9
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $2C
@@ -416,7 +416,7 @@ Data_14bd9: ; 0x14bd9
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00 ; terminator
 
-Data_14be3: ; 0x14be3
+DiglettNumberTileData_RedField_GameBoy_3_4: ; 0x14be3
 	dw LoadQueuedTiles
 	db $10, $01
 	dw vTilesBG tile $2F
@@ -424,7 +424,7 @@ Data_14be3: ; 0x14be3
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00 ; terminator
 
-Data_14bed: ; 0x14bed
+DiglettNumberTileData_RedField_GameBoy_4_1: ; 0x14bed
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $30
@@ -432,7 +432,7 @@ Data_14bed: ; 0x14bed
 	db Bank(StageRedFieldBottomBaseGameBoyGfx)
 	db $00 ; terminator
 
-Data_14bf7: ; 0x14bf7
+DiglettNumberTileData_RedField_GameBoy_4_2: ; 0x14bf7
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $33
@@ -440,7 +440,7 @@ Data_14bf7: ; 0x14bf7
 	db Bank(StageRedFieldBottomBaseGameBoyGfx)
 	db $00 ; terminator
 
-Data_14c01: ; 0x14c01
+DiglettNumberTileData_RedField_GameBoy_4_3: ; 0x14c01
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $36
@@ -448,7 +448,7 @@ Data_14c01: ; 0x14c01
 	db Bank(StageRedFieldBottomBaseGameBoyGfx)
 	db $00 ; terminator
 
-Data_14c0b: ; 0x14c0b
+DiglettNumberTileData_RedField_GameBoy_4_4: ; 0x14c0b
 	dw LoadQueuedTiles
 	db $10, $01
 	dw vTilesBG tile $39
@@ -456,7 +456,7 @@ Data_14c0b: ; 0x14c0b
 	db Bank(StageRedFieldBottomBaseGameBoyGfx)
 	db $00 ; terminator
 
-Data_14c15: ; 0x14c15
+DiglettNumberTileData_RedField_GameBoy_5_1: ; 0x14c15
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $30
@@ -464,7 +464,7 @@ Data_14c15: ; 0x14c15
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00 ; terminator
 
-Data_14c1f: ; 0x14c1f
+DiglettNumberTileData_RedField_GameBoy_5_2: ; 0x14c1f
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $33
@@ -472,7 +472,7 @@ Data_14c1f: ; 0x14c1f
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00 ; terminator
 
-Data_14c29: ; 0x14c29
+DiglettNumberTileData_RedField_GameBoy_5_3: ; 0x14c29
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $36
@@ -480,7 +480,7 @@ Data_14c29: ; 0x14c29
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00 ; terminator
 
-Data_14c33: ; 0x14c33
+DiglettNumberTileData_RedField_GameBoy_5_4: ; 0x14c33
 	dw LoadQueuedTiles
 	db $10, $01
 	dw vTilesBG tile $39
@@ -488,7 +488,7 @@ Data_14c33: ; 0x14c33
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00 ; terminator
 
-Data_14c3d: ; 0x14c3d
+DiglettNumberTileData_RedField_GameBoy_6_1: ; 0x14c3d
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $30
@@ -496,7 +496,7 @@ Data_14c3d: ; 0x14c3d
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00 ; terminator
 
-Data_14c47: ; 0x14c47
+DiglettNumberTileData_RedField_GameBoy_6_2: ; 0x14c47
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $33
@@ -504,7 +504,7 @@ Data_14c47: ; 0x14c47
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00 ; terminator
 
-Data_14c51: ; 0x14c51
+DiglettNumberTileData_RedField_GameBoy_6_3: ; 0x14c51
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $36
@@ -512,7 +512,7 @@ Data_14c51: ; 0x14c51
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00 ; terminator
 
-Data_14c5b: ; 0x14c5b
+DiglettNumberTileData_RedField_GameBoy_6_4: ; 0x14c5b
 	dw LoadQueuedTiles
 	db $10, $01
 	dw vTilesBG tile $39
@@ -520,7 +520,7 @@ Data_14c5b: ; 0x14c5b
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00 ; terminator
 
-Data_14c65: ; 0x14c65
+DiglettNumberTileData_RedField_GameBoy_7_1: ; 0x14c65
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $30
@@ -528,7 +528,7 @@ Data_14c65: ; 0x14c65
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00 ; terminator
 
-Data_14c6f: ; 0x14c6f
+DiglettNumberTileData_RedField_GameBoy_7_2: ; 0x14c6f
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $33
@@ -536,7 +536,7 @@ Data_14c6f: ; 0x14c6f
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00 ; terminator
 
-Data_14c79: ; 0x14c79
+DiglettNumberTileData_RedField_GameBoy_7_3: ; 0x14c79
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $36
@@ -544,7 +544,7 @@ Data_14c79: ; 0x14c79
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00 ; terminator
 
-Data_14c83: ; 0x14c83
+DiglettNumberTileData_RedField_GameBoy_7_4: ; 0x14c83
 	dw LoadQueuedTiles
 	db $10, $01
 	dw vTilesBG tile $39
@@ -552,49 +552,49 @@ Data_14c83: ; 0x14c83
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00 ; terminator
 
-TileListDataPointers_14c8d:
-	dw Data_14c9d
-	dw Data_14ca0
-	dw Data_14ca3
-	dw Data_14ca6
-	dw Data_14ca9
-	dw Data_14cac
-	dw Data_14caf
-	dw Data_14cb2
+DiglettNumberTileDataPointers_RedField_GameBoyColor:
+	dw DiglettNumberTileData_RedField_GameBoyColor_0
+	dw DiglettNumberTileData_RedField_GameBoyColor_1
+	dw DiglettNumberTileData_RedField_GameBoyColor_2
+	dw DiglettNumberTileData_RedField_GameBoyColor_3
+	dw DiglettNumberTileData_RedField_GameBoyColor_4
+	dw DiglettNumberTileData_RedField_GameBoyColor_5
+	dw DiglettNumberTileData_RedField_GameBoyColor_6
+	dw DiglettNumberTileData_RedField_GameBoyColor_7
 
-Data_14c9d: ; 0x14c9d
+DiglettNumberTileData_RedField_GameBoyColor_0: ; 0x14c9d
 	db $01
-	dw TileListData_14cb5
+	dw DiglettNumberTileData_RedField_GameBoyColor_0_1
 
-Data_14ca0: ; 0x14ca0
+DiglettNumberTileData_RedField_GameBoyColor_1: ; 0x14ca0
 	db $01
-	dw TileListData_14ccf
+	dw DiglettNumberTileData_RedField_GameBoyColor_1_1
 
-Data_14ca3: ; 0x14ca3
+DiglettNumberTileData_RedField_GameBoyColor_2: ; 0x14ca3
 	db $01
-	dw TileListData_14ce9
+	dw DiglettNumberTileData_RedField_GameBoyColor_2_1
 
-Data_14ca6: ; 0x14ca6
+DiglettNumberTileData_RedField_GameBoyColor_3: ; 0x14ca6
 	db $01
-	dw TileListData_14d03
+	dw DiglettNumberTileData_RedField_GameBoyColor_3_1
 
-Data_14ca9: ; 0x14ca9
+DiglettNumberTileData_RedField_GameBoyColor_4: ; 0x14ca9
 	db $01
-	dw TileListData_14d1d
+	dw DiglettNumberTileData_RedField_GameBoyColor_4_1
 
-Data_14cac: ; 0x14cac
+DiglettNumberTileData_RedField_GameBoyColor_5: ; 0x14cac
 	db $01
-	dw TileListData_14d37
+	dw DiglettNumberTileData_RedField_GameBoyColor_5_1
 
-Data_14caf: ; 0x14caf
+DiglettNumberTileData_RedField_GameBoyColor_6: ; 0x14caf
 	db $01
-	dw TileListData_14d51
+	dw DiglettNumberTileData_RedField_GameBoyColor_6_1
 
-Data_14cb2: ; 0x14cb2
+DiglettNumberTileData_RedField_GameBoyColor_7: ; 0x14cb2
 	db $01
-	dw TileListData_14d6b
+	dw DiglettNumberTileData_RedField_GameBoyColor_7_1
 
-TileListData_14cb5: ; 0x14cb5
+DiglettNumberTileData_RedField_GameBoyColor_0_1: ; 0x14cb5
 	dw LoadQueuedTileIds
 	db $0A ; total number of tiles
 
@@ -616,7 +616,7 @@ TileListData_14cb5: ; 0x14cb5
 
 	db $00 ; terminator
 
-TileListData_14ccf: ; 0x14ccf
+DiglettNumberTileData_RedField_GameBoyColor_1_1: ; 0x14ccf
 	dw LoadQueuedTileIds
 	db $0A ; total number of tiles
 
@@ -638,7 +638,7 @@ TileListData_14ccf: ; 0x14ccf
 
 	db $00 ; terminator
 
-TileListData_14ce9: ; 0x14ce9
+DiglettNumberTileData_RedField_GameBoyColor_2_1: ; 0x14ce9
 	dw LoadQueuedTileIds
 	db $0A ; total number of tiles
 
@@ -660,7 +660,7 @@ TileListData_14ce9: ; 0x14ce9
 
 	db $00 ; terminator
 
-TileListData_14d03: ; 0x14d03
+DiglettNumberTileData_RedField_GameBoyColor_3_1: ; 0x14d03
 	dw LoadQueuedTileIds
 	db $0A ; total number of tiles
 
@@ -682,7 +682,7 @@ TileListData_14d03: ; 0x14d03
 
 	db $00 ; terminator
 
-TileListData_14d1d: ; 014d1d
+DiglettNumberTileData_RedField_GameBoyColor_4_1: ; 014d1d
 	dw LoadQueuedTileIds
 	db $0A ; total number of tiles
 
@@ -704,7 +704,7 @@ TileListData_14d1d: ; 014d1d
 
 	db $00 ; terminator
 
-TileListData_14d37: ; 0x14d37
+DiglettNumberTileData_RedField_GameBoyColor_5_1: ; 0x14d37
 	dw LoadQueuedTileIds
 	db $0A ; total number of tiles
 
@@ -726,7 +726,7 @@ TileListData_14d37: ; 0x14d37
 
 	db $00 ; terminator
 
-TileListData_14d51: ; 0x14d51
+DiglettNumberTileData_RedField_GameBoyColor_6_1: ; 0x14d51
 	dw LoadQueuedTileIds
 	db $0A ; total number of tiles
 
@@ -748,7 +748,7 @@ TileListData_14d51: ; 0x14d51
 
 	db $00 ; terminator
 
-TileListData_14d6b: ; 0x14d6b
+DiglettNumberTileData_RedField_GameBoyColor_7_1: ; 0x14d6b
 	dw LoadQueuedTileIds
 	db $0A ; total number of tiles
 

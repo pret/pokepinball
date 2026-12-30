@@ -1,123 +1,123 @@
-TileDataPointers_169ed:
-	dw TileDataPointers_169f7
-	dw TileDataPointers_16a01
-	dw TileDataPointers_16a0b
-	dw TileDataPointers_16a0f
-	dw TileDataPointers_16a13
+ArrowIndicatorTileDataPointers_RedField_GameBoy:
+	dw ArrowIndicatorTileDataPointers_RedField_GameBoy_0
+	dw ArrowIndicatorTileDataPointers_RedField_GameBoy_1
+	dw ArrowIndicatorTileDataPointers_RedField_GameBoy_2
+	dw ArrowIndicatorTileDataPointers_RedField_GameBoy_3
+	dw ArrowIndicatorTileDataPointers_RedField_GameBoy_4
 
-TileDataPointers_169f7: ; 0x169f7
-	dw TileData_16a17
-	dw TileData_16a1e
-	dw TileData_16a25
-	dw TileData_16a2c
-	dw TileData_16a33
+ArrowIndicatorTileDataPointers_RedField_GameBoy_0: ; 0x169f7
+	dw ArrowIndicatorTileData_RedField_GameBoy_0_0
+	dw ArrowIndicatorTileData_RedField_GameBoy_0_1
+	dw ArrowIndicatorTileData_RedField_GameBoy_0_2
+	dw ArrowIndicatorTileData_RedField_GameBoy_0_3
+	dw ArrowIndicatorTileData_RedField_GameBoy_0_4
 
-TileDataPointers_16a01: ; 0x16a01
-	dw TileData_16a3a
-	dw TileData_16a41
-	dw TileData_16a48
-	dw TileData_16a4f
-	dw TileData_16a56
+ArrowIndicatorTileDataPointers_RedField_GameBoy_1: ; 0x16a01
+	dw ArrowIndicatorTileData_RedField_GameBoy_1_0
+	dw ArrowIndicatorTileData_RedField_GameBoy_1_1
+	dw ArrowIndicatorTileData_RedField_GameBoy_1_2
+	dw ArrowIndicatorTileData_RedField_GameBoy_1_3
+	dw ArrowIndicatorTileData_RedField_GameBoy_1_4
 
-TileDataPointers_16a0b: ; 0x16a0b
-	dw TileData_16a5d
-	dw TileData_16a60
+ArrowIndicatorTileDataPointers_RedField_GameBoy_2: ; 0x16a0b
+	dw ArrowIndicatorTileData_RedField_GameBoy_2_0
+	dw ArrowIndicatorTileData_RedField_GameBoy_2_1
 
-TileDataPointers_16a0f: ; 0x16a0f
-	dw TileData_16a63
-	dw TileData_16a66
+ArrowIndicatorTileDataPointers_RedField_GameBoy_3: ; 0x16a0f
+	dw ArrowIndicatorTileData_RedField_GameBoy_3_0
+	dw ArrowIndicatorTileData_RedField_GameBoy_3_1
 
-TileDataPointers_16a13: ; 0x16a13
-	dw TileData_16a69
-	dw TileData_16a6e
+ArrowIndicatorTileDataPointers_RedField_GameBoy_4: ; 0x16a13
+	dw ArrowIndicatorTileData_RedField_GameBoy_4_0
+	dw ArrowIndicatorTileData_RedField_GameBoy_4_1
 
-TileData_16a17: ; 0x16a17
+ArrowIndicatorTileData_RedField_GameBoy_0_0: ; 0x16a17
 	db $03
-	dw TileData_16a73
-	dw TileData_16a7d
-	dw TileData_16a87
+	dw ArrowIndicatorTileData_RedField_GameBoy_0_0_1
+	dw ArrowIndicatorTileData_RedField_GameBoy_0_0_2
+	dw ArrowIndicatorTileData_RedField_GameBoy_0_0_3
 
-TileData_16a1e: ; 0x16a1e
+ArrowIndicatorTileData_RedField_GameBoy_0_1: ; 0x16a1e
 	db $03
-	dw TileData_16a91
-	dw TileData_16a9b
-	dw TileData_16aa5
+	dw ArrowIndicatorTileData_RedField_GameBoy_0_1_1
+	dw ArrowIndicatorTileData_RedField_GameBoy_0_1_2
+	dw ArrowIndicatorTileData_RedField_GameBoy_0_1_3
 
-TileData_16a25: ; 0x16a25
+ArrowIndicatorTileData_RedField_GameBoy_0_2: ; 0x16a25
 	db $03
-	dw TileData_16aaf
-	dw TileData_16ab9
-	dw TileData_16ac3
+	dw ArrowIndicatorTileData_RedField_GameBoy_0_2_1
+	dw ArrowIndicatorTileData_RedField_GameBoy_0_2_2
+	dw ArrowIndicatorTileData_RedField_GameBoy_0_2_3
 
-TileData_16a2c: ; 0x16a2c
+ArrowIndicatorTileData_RedField_GameBoy_0_3: ; 0x16a2c
 	db $03
-	dw TileData_16acd
-	dw TileData_16ad7
-	dw TileData_16ae1
+	dw ArrowIndicatorTileData_RedField_GameBoy_0_3_1
+	dw ArrowIndicatorTileData_RedField_GameBoy_0_3_2
+	dw ArrowIndicatorTileData_RedField_GameBoy_0_3_3
 
-TileData_16a33: ; 0x16a33
+ArrowIndicatorTileData_RedField_GameBoy_0_4: ; 0x16a33
 	db $03
-	dw TileData_16aeb
-	dw TileData_16af5
-	dw TileData_16aff
+	dw ArrowIndicatorTileData_RedField_GameBoy_0_4_1
+	dw ArrowIndicatorTileData_RedField_GameBoy_0_4_2
+	dw ArrowIndicatorTileData_RedField_GameBoy_0_4_3
 
-TileData_16a3a: ; 0x16a3a
+ArrowIndicatorTileData_RedField_GameBoy_1_0: ; 0x16a3a
 	db $03
-	dw TileData_16b09
-	dw TileData_16b13
-	dw TileData_16b1d
+	dw ArrowIndicatorTileData_RedField_GameBoy_1_0_1
+	dw ArrowIndicatorTileData_RedField_GameBoy_1_0_2
+	dw ArrowIndicatorTileData_RedField_GameBoy_1_0_3
 
-TileData_16a41: ; 0x16a41
+ArrowIndicatorTileData_RedField_GameBoy_1_1: ; 0x16a41
 	db $03
-	dw TileData_16b27
-	dw TileData_16b31
-	dw TileData_16b3b
+	dw ArrowIndicatorTileData_RedField_GameBoy_1_1_1
+	dw ArrowIndicatorTileData_RedField_GameBoy_1_1_2
+	dw ArrowIndicatorTileData_RedField_GameBoy_1_1_3
 
-TileData_16a48: ; 0x16a48
+ArrowIndicatorTileData_RedField_GameBoy_1_2: ; 0x16a48
 	db $03
-	dw TileData_16b45
-	dw TileData_16b4f
-	dw TileData_16b59
+	dw ArrowIndicatorTileData_RedField_GameBoy_1_2_1
+	dw ArrowIndicatorTileData_RedField_GameBoy_1_2_2
+	dw ArrowIndicatorTileData_RedField_GameBoy_1_2_3
 
-TileData_16a4f: ; 0x16a4f
+ArrowIndicatorTileData_RedField_GameBoy_1_3: ; 0x16a4f
 	db $03
-	dw TileData_16b63
-	dw TileData_16b6d
-	dw TileData_16b77
+	dw ArrowIndicatorTileData_RedField_GameBoy_1_3_1
+	dw ArrowIndicatorTileData_RedField_GameBoy_1_3_2
+	dw ArrowIndicatorTileData_RedField_GameBoy_1_3_3
 
-TileData_16a56: ; 0x16a56
+ArrowIndicatorTileData_RedField_GameBoy_1_4: ; 0x16a56
 	db $03
-	dw TileData_16b81
-	dw TileData_16b8b
-	dw TileData_16b95
+	dw ArrowIndicatorTileData_RedField_GameBoy_1_4_1
+	dw ArrowIndicatorTileData_RedField_GameBoy_1_4_2
+	dw ArrowIndicatorTileData_RedField_GameBoy_1_4_3
 
-TileData_16a5d: ; 0x16a5d
+ArrowIndicatorTileData_RedField_GameBoy_2_0: ; 0x16a5d
 	db $01
-	dw TileData_16b9f
+	dw ArrowIndicatorTileData_RedField_GameBoy_2_0_1
 
-TileData_16a60: ; 0x16a60
+ArrowIndicatorTileData_RedField_GameBoy_2_1: ; 0x16a60
 	db $01
-	dw TileData_16ba9
+	dw ArrowIndicatorTileData_RedField_GameBoy_2_1_1
 
-TileData_16a63: ; 0x16a63
+ArrowIndicatorTileData_RedField_GameBoy_3_0: ; 0x16a63
 	db $01
-	dw TileData_16bb3
+	dw ArrowIndicatorTileData_RedField_GameBoy_3_0_1
 
-TileData_16a66: ; 0x16a66
+ArrowIndicatorTileData_RedField_GameBoy_3_1: ; 0x16a66
 	db $01
-	dw TileData_16bbd
+	dw ArrowIndicatorTileData_RedField_GameBoy_3_1_1
 
-TileData_16a69: ; 0x16a69
+ArrowIndicatorTileData_RedField_GameBoy_4_0: ; 0x16a69
 	db $02
-	dw TileData_16bc7
-	dw TileData_16bd1
+	dw ArrowIndicatorTileData_RedField_GameBoy_4_0_1
+	dw ArrowIndicatorTileData_RedField_GameBoy_4_0_2
 
-TileData_16a6e: ; 0x16a6e
+ArrowIndicatorTileData_RedField_GameBoy_4_1: ; 0x16a6e
 	db $02
-	dw TileData_16bdb
-	dw TileData_16be5
+	dw ArrowIndicatorTileData_RedField_GameBoy_4_1_1
+	dw ArrowIndicatorTileData_RedField_GameBoy_4_1_2
 
-TileData_16a73: ; 0x16a73
+ArrowIndicatorTileData_RedField_GameBoy_0_0_1: ; 0x16a73
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $3A
@@ -125,7 +125,7 @@ TileData_16a73: ; 0x16a73
 	db Bank(StageRedFieldBottomBaseGameBoyGfx)
 	db $00
 
-TileData_16a7d: ; 0x16a7d
+ArrowIndicatorTileData_RedField_GameBoy_0_0_2: ; 0x16a7d
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $3D
@@ -133,7 +133,7 @@ TileData_16a7d: ; 0x16a7d
 	db Bank(StageRedFieldBottomBaseGameBoyGfx)
 	db $00
 
-TileData_16a87: ; 0x16a87
+ArrowIndicatorTileData_RedField_GameBoy_0_0_3: ; 0x16a87
 	dw LoadQueuedTiles
 	db $10, $01
 	dw vTilesBG tile $40
@@ -141,7 +141,7 @@ TileData_16a87: ; 0x16a87
 	db Bank(StageRedFieldBottomBaseGameBoyGfx)
 	db $00
 
-TileData_16a91: ; 0x16a91
+ArrowIndicatorTileData_RedField_GameBoy_0_1_1: ; 0x16a91
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $3A
@@ -149,7 +149,7 @@ TileData_16a91: ; 0x16a91
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_16a9b: ; 0x16a9b
+ArrowIndicatorTileData_RedField_GameBoy_0_1_2: ; 0x16a9b
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $3D
@@ -157,7 +157,7 @@ TileData_16a9b: ; 0x16a9b
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_16aa5: ; 0x16aa5
+ArrowIndicatorTileData_RedField_GameBoy_0_1_3: ; 0x16aa5
 	dw LoadQueuedTiles
 	db $10, $01
 	dw vTilesBG tile $40
@@ -165,7 +165,7 @@ TileData_16aa5: ; 0x16aa5
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_16aaf: ; 0x16aaf
+ArrowIndicatorTileData_RedField_GameBoy_0_2_1: ; 0x16aaf
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $3A
@@ -173,7 +173,7 @@ TileData_16aaf: ; 0x16aaf
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_16ab9: ; 0x16ab9
+ArrowIndicatorTileData_RedField_GameBoy_0_2_2: ; 0x16ab9
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $3D
@@ -181,7 +181,7 @@ TileData_16ab9: ; 0x16ab9
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_16ac3: ; 0x16ac3
+ArrowIndicatorTileData_RedField_GameBoy_0_2_3: ; 0x16ac3
 	dw LoadQueuedTiles
 	db $10, $01
 	dw vTilesBG tile $40
@@ -189,7 +189,7 @@ TileData_16ac3: ; 0x16ac3
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_16acd: ; 0x16acd
+ArrowIndicatorTileData_RedField_GameBoy_0_3_1: ; 0x16acd
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $3A
@@ -197,7 +197,7 @@ TileData_16acd: ; 0x16acd
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_16ad7: ; 0x16ad7
+ArrowIndicatorTileData_RedField_GameBoy_0_3_2: ; 0x16ad7
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $3D
@@ -205,7 +205,7 @@ TileData_16ad7: ; 0x16ad7
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_16ae1: ; 0x16ae1
+ArrowIndicatorTileData_RedField_GameBoy_0_3_3: ; 0x16ae1
 	dw LoadQueuedTiles
 	db $10, $01
 	dw vTilesBG tile $40
@@ -213,7 +213,7 @@ TileData_16ae1: ; 0x16ae1
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_16aeb: ; 0x16aeb
+ArrowIndicatorTileData_RedField_GameBoy_0_4_1: ; 0x16aeb
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $3A
@@ -221,7 +221,7 @@ TileData_16aeb: ; 0x16aeb
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_16af5: ; 0x16af5
+ArrowIndicatorTileData_RedField_GameBoy_0_4_2: ; 0x16af5
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $3D
@@ -229,7 +229,7 @@ TileData_16af5: ; 0x16af5
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_16aff: ; 0x16aff
+ArrowIndicatorTileData_RedField_GameBoy_0_4_3: ; 0x16aff
 	dw LoadQueuedTiles
 	db $10, $01
 	dw vTilesBG tile $40
@@ -237,7 +237,7 @@ TileData_16aff: ; 0x16aff
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_16b09: ; 0x16b09
+ArrowIndicatorTileData_RedField_GameBoy_1_0_1: ; 0x16b09
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $41
@@ -245,7 +245,7 @@ TileData_16b09: ; 0x16b09
 	db Bank(StageRedFieldBottomBaseGameBoyGfx)
 	db $00
 
-TileData_16b13: ; 0x16b13
+ArrowIndicatorTileData_RedField_GameBoy_1_0_2: ; 0x16b13
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $44
@@ -253,7 +253,7 @@ TileData_16b13: ; 0x16b13
 	db Bank(StageRedFieldBottomBaseGameBoyGfx)
 	db $00
 
-TileData_16b1d: ; 0x16b1d
+ArrowIndicatorTileData_RedField_GameBoy_1_0_3: ; 0x16b1d
 	dw LoadQueuedTiles
 	db $10, $01
 	dw vTilesBG tile $47
@@ -261,7 +261,7 @@ TileData_16b1d: ; 0x16b1d
 	db Bank(StageRedFieldBottomBaseGameBoyGfx)
 	db $00
 
-TileData_16b27: ; 0x16b27
+ArrowIndicatorTileData_RedField_GameBoy_1_1_1: ; 0x16b27
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $41
@@ -269,7 +269,7 @@ TileData_16b27: ; 0x16b27
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_16b31: ; 0x16b31
+ArrowIndicatorTileData_RedField_GameBoy_1_1_2: ; 0x16b31
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $44
@@ -277,7 +277,7 @@ TileData_16b31: ; 0x16b31
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_16b3b: ; 0x16b3b
+ArrowIndicatorTileData_RedField_GameBoy_1_1_3: ; 0x16b3b
 	dw LoadQueuedTiles
 	db $10, $01
 	dw vTilesBG tile $47
@@ -285,7 +285,7 @@ TileData_16b3b: ; 0x16b3b
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_16b45: ; 0x16b45
+ArrowIndicatorTileData_RedField_GameBoy_1_2_1: ; 0x16b45
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $41
@@ -293,7 +293,7 @@ TileData_16b45: ; 0x16b45
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_16b4f: ; 0x16b4f
+ArrowIndicatorTileData_RedField_GameBoy_1_2_2: ; 0x16b4f
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $44
@@ -301,7 +301,7 @@ TileData_16b4f: ; 0x16b4f
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_16b59: ; 0x16b59
+ArrowIndicatorTileData_RedField_GameBoy_1_2_3: ; 0x16b59
 	dw LoadQueuedTiles
 	db $10, $01
 	dw vTilesBG tile $47
@@ -309,7 +309,7 @@ TileData_16b59: ; 0x16b59
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_16b63: ; 0x16b63
+ArrowIndicatorTileData_RedField_GameBoy_1_3_1: ; 0x16b63
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $41
@@ -317,7 +317,7 @@ TileData_16b63: ; 0x16b63
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_16b6d: ; 0x16b6d
+ArrowIndicatorTileData_RedField_GameBoy_1_3_2: ; 0x16b6d
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $44
@@ -325,7 +325,7 @@ TileData_16b6d: ; 0x16b6d
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_16b77: ; 0x16b77
+ArrowIndicatorTileData_RedField_GameBoy_1_3_3: ; 0x16b77
 	dw LoadQueuedTiles
 	db $10, $01
 	dw vTilesBG tile $47
@@ -333,7 +333,7 @@ TileData_16b77: ; 0x16b77
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_16b81: ; 0x16b81
+ArrowIndicatorTileData_RedField_GameBoy_1_4_1: ; 0x16b81
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $41
@@ -341,7 +341,7 @@ TileData_16b81: ; 0x16b81
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_16b8b: ; 0x16b8b
+ArrowIndicatorTileData_RedField_GameBoy_1_4_2: ; 0x16b8b
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $44
@@ -349,7 +349,7 @@ TileData_16b8b: ; 0x16b8b
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_16b95: ; 0x16b95
+ArrowIndicatorTileData_RedField_GameBoy_1_4_3: ; 0x16b95
 	dw LoadQueuedTiles
 	db $10, $01
 	dw vTilesBG tile $47
@@ -357,7 +357,7 @@ TileData_16b95: ; 0x16b95
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_16b9f: ; 0x16b9f
+ArrowIndicatorTileData_RedField_GameBoy_2_0_1: ; 0x16b9f
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $20
@@ -365,7 +365,7 @@ TileData_16b9f: ; 0x16b9f
 	db Bank(StageRedFieldBottomBaseGameBoyGfx)
 	db $00
 
-TileData_16ba9: ; 0x16ba9
+ArrowIndicatorTileData_RedField_GameBoy_2_1_1: ; 0x16ba9
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $20
@@ -373,7 +373,7 @@ TileData_16ba9: ; 0x16ba9
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_16bb3: ; 0x16bb3
+ArrowIndicatorTileData_RedField_GameBoy_3_0_1: ; 0x16bb3
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $23
@@ -381,7 +381,7 @@ TileData_16bb3: ; 0x16bb3
 	db Bank(StageRedFieldBottomBaseGameBoyGfx)
 	db $00
 
-TileData_16bbd: ; 0x16bbd
+ArrowIndicatorTileData_RedField_GameBoy_3_1_1: ; 0x16bbd
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $23
@@ -389,7 +389,7 @@ TileData_16bbd: ; 0x16bbd
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_16bc7: ; 0x16bc7
+ArrowIndicatorTileData_RedField_GameBoy_4_0_1: ; 0x16bc7
 	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesBG tile $1C
@@ -397,7 +397,7 @@ TileData_16bc7: ; 0x16bc7
 	db Bank(StageRedFieldBottomBaseGameBoyGfx)
 	db $00
 
-TileData_16bd1: ; 0x16bd1
+ArrowIndicatorTileData_RedField_GameBoy_4_0_2: ; 0x16bd1
 	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesBG tile $1E
@@ -405,7 +405,7 @@ TileData_16bd1: ; 0x16bd1
 	db Bank(StageRedFieldBottomBaseGameBoyGfx)
 	db $00
 
-TileData_16bdb: ; 0x16bdb
+ArrowIndicatorTileData_RedField_GameBoy_4_1_1: ; 0x16bdb
 	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesBG tile $1C
@@ -413,7 +413,7 @@ TileData_16bdb: ; 0x16bdb
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_16be5: ; 0x16be5
+ArrowIndicatorTileData_RedField_GameBoy_4_1_2: ; 0x16be5
 	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesBG tile $1E
@@ -421,104 +421,104 @@ TileData_16be5: ; 0x16be5
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileDataPointers_16bef:
-	dw TileDataPointers_16bf9
-	dw TileDataPointers_16c03
-	dw TileDataPointers_16c0d
-	dw TileDataPointers_16c11
-	dw TileDataPointers_16c15
+ArrowIndicatorTileDataPointers_RedField_GameBoyColor:
+	dw ArrowIndicatorTileDataPointers_RedField_GameBoyColor_0
+	dw ArrowIndicatorTileDataPointers_RedField_GameBoyColor_1
+	dw ArrowIndicatorTileDataPointers_RedField_GameBoyColor_2
+	dw ArrowIndicatorTileDataPointers_RedField_GameBoyColor_3
+	dw ArrowIndicatorTileDataPointers_RedField_GameBoyColor_4
 
-TileDataPointers_16bf9: ; 0x16bf9
-	dw TileData_16c19
-	dw TileData_16c1c
-	dw TileData_16c1f
-	dw TileData_16c22
-	dw TileData_16c25
+ArrowIndicatorTileDataPointers_RedField_GameBoyColor_0: ; 0x16bf9
+	dw ArrowIndicatorTileData_RedField_GameBoyColor_0_0
+	dw ArrowIndicatorTileData_RedField_GameBoyColor_0_1
+	dw ArrowIndicatorTileData_RedField_GameBoyColor_0_2
+	dw ArrowIndicatorTileData_RedField_GameBoyColor_0_3
+	dw ArrowIndicatorTileData_RedField_GameBoyColor_0_4
 
-TileDataPointers_16c03: ; 0x16c03
-	dw TileData_16c28
-	dw TileData_16c2b
-	dw TileData_16c2e
-	dw TileData_16c31
-	dw TileData_16c34
+ArrowIndicatorTileDataPointers_RedField_GameBoyColor_1: ; 0x16c03
+	dw ArrowIndicatorTileData_RedField_GameBoyColor_1_0
+	dw ArrowIndicatorTileData_RedField_GameBoyColor_1_1
+	dw ArrowIndicatorTileData_RedField_GameBoyColor_1_2
+	dw ArrowIndicatorTileData_RedField_GameBoyColor_1_3
+	dw ArrowIndicatorTileData_RedField_GameBoyColor_1_4
 
-TileDataPointers_16c0d: ; 0x16c0d
-	dw TileData_16c37
-	dw TileData_16c3a
+ArrowIndicatorTileDataPointers_RedField_GameBoyColor_2: ; 0x16c0d
+	dw ArrowIndicatorTileData_RedField_GameBoyColor_2_0
+	dw ArrowIndicatorTileData_RedField_GameBoyColor_2_1
 
-TileDataPointers_16c11: ; 0x16c11
-	dw TileData_16c3d
-	dw TileData_16c40
+ArrowIndicatorTileDataPointers_RedField_GameBoyColor_3: ; 0x16c11
+	dw ArrowIndicatorTileData_RedField_GameBoyColor_3_0
+	dw ArrowIndicatorTileData_RedField_GameBoyColor_3_1
 
-TileDataPointers_16c15: ; 0x16c15
-	dw TileData_16c43
-	dw TileData_16c46
+ArrowIndicatorTileDataPointers_RedField_GameBoyColor_4: ; 0x16c15
+	dw ArrowIndicatorTileData_RedField_GameBoyColor_4_0
+	dw ArrowIndicatorTileData_RedField_GameBoyColor_4_1
 
-TileData_16c19: ; 0x16c19
+ArrowIndicatorTileData_RedField_GameBoyColor_0_0: ; 0x16c19
 	db $01
-	dw TileData_16c49
+	dw ArrowIndicatorTileData_RedField_GameBoyColor_0_0_1
 
-TileData_16c1c: ; 0x16c1c
+ArrowIndicatorTileData_RedField_GameBoyColor_0_1: ; 0x16c1c
 	db $01
-	dw TileData_16c63
+	dw ArrowIndicatorTileData_RedField_GameBoyColor_0_1_1
 
-TileData_16c1f: ; 0x16c1f
+ArrowIndicatorTileData_RedField_GameBoyColor_0_2: ; 0x16c1f
 	db $01
-	dw TileData_16c7d
+	dw ArrowIndicatorTileData_RedField_GameBoyColor_0_2_1
 
-TileData_16c22: ; 0x16c22
+ArrowIndicatorTileData_RedField_GameBoyColor_0_3: ; 0x16c22
 	db $01
-	dw TileData_16c97
+	dw ArrowIndicatorTileData_RedField_GameBoyColor_0_3_1
 
-TileData_16c25: ; 0x16c25
+ArrowIndicatorTileData_RedField_GameBoyColor_0_4: ; 0x16c25
 	db $01
-	dw TileData_16cb1
+	dw ArrowIndicatorTileData_RedField_GameBoyColor_0_4_1
 
-TileData_16c28: ; 0x16c28
+ArrowIndicatorTileData_RedField_GameBoyColor_1_0: ; 0x16c28
 	db $01
-	dw TileData_16ccb
+	dw ArrowIndicatorTileData_RedField_GameBoyColor_1_0_1
 
-TileData_16c2b: ; 0x16c2b
+ArrowIndicatorTileData_RedField_GameBoyColor_1_1: ; 0x16c2b
 	db $01
-	dw TileData_16ce5
+	dw ArrowIndicatorTileData_RedField_GameBoyColor_1_1_1
 
-TileData_16c2e: ; 0x16c2e
+ArrowIndicatorTileData_RedField_GameBoyColor_1_2: ; 0x16c2e
 	db $01
-	dw TileData_16cff
+	dw ArrowIndicatorTileData_RedField_GameBoyColor_1_2_1
 
-TileData_16c31: ; 0x16c31
+ArrowIndicatorTileData_RedField_GameBoyColor_1_3: ; 0x16c31
 	db $01
-	dw TileData_16d19
+	dw ArrowIndicatorTileData_RedField_GameBoyColor_1_3_1
 
-TileData_16c34: ; 0x16c34
+ArrowIndicatorTileData_RedField_GameBoyColor_1_4: ; 0x16c34
 	db $01
-	dw TileData_16d33
+	dw ArrowIndicatorTileData_RedField_GameBoyColor_1_4_1
 
-TileData_16c37: ; 0x16c37
+ArrowIndicatorTileData_RedField_GameBoyColor_2_0: ; 0x16c37
 	db $01
-	dw TileData_16d4d
+	dw ArrowIndicatorTileData_RedField_GameBoyColor_2_0_1
 
-TileData_16c3a: ; 0x16c3a
+ArrowIndicatorTileData_RedField_GameBoyColor_2_1: ; 0x16c3a
 	db $01
-	dw TileData_16d5a
+	dw ArrowIndicatorTileData_RedField_GameBoyColor_2_1_1
 
-TileData_16c3d: ; 0x16c3d
+ArrowIndicatorTileData_RedField_GameBoyColor_3_0: ; 0x16c3d
 	db $01
-	dw TileData_16d67
+	dw ArrowIndicatorTileData_RedField_GameBoyColor_3_0_1
 
-TileData_16c40: ; 0x16c40
+ArrowIndicatorTileData_RedField_GameBoyColor_3_1: ; 0x16c40
 	db $01
-	dw TileData_16d74
+	dw ArrowIndicatorTileData_RedField_GameBoyColor_3_1_1
 
-TileData_16c43: ; 0x16c43
+ArrowIndicatorTileData_RedField_GameBoyColor_4_0: ; 0x16c43
 	db $01
-	dw TileData_16d81
+	dw ArrowIndicatorTileData_RedField_GameBoyColor_4_0_1
 
-TileData_16c46: ; 0x16c46
+ArrowIndicatorTileData_RedField_GameBoyColor_4_1: ; 0x16c46
 	db $01
-	dw TileData_16d8f
+	dw ArrowIndicatorTileData_RedField_GameBoyColor_4_1_1
 
-TileData_16c49: ; 0x16c49
+ArrowIndicatorTileData_RedField_GameBoyColor_0_0_1: ; 0x16c49
 	dw LoadQueuedTileIds
 	db $07
 
@@ -544,7 +544,7 @@ TileData_16c49: ; 0x16c49
 
 	db $00
 
-TileData_16c63: ; 0x16c63
+ArrowIndicatorTileData_RedField_GameBoyColor_0_1_1: ; 0x16c63
 	dw LoadQueuedTileIds
 	db $07
 
@@ -570,7 +570,7 @@ TileData_16c63: ; 0x16c63
 
 	db $00
 
-TileData_16c7d: ; 0x16c7d
+ArrowIndicatorTileData_RedField_GameBoyColor_0_2_1: ; 0x16c7d
 	dw LoadQueuedTileIds
 	db $07
 
@@ -596,7 +596,7 @@ TileData_16c7d: ; 0x16c7d
 
 	db $00
 
-TileData_16c97: ; 0x16c97
+ArrowIndicatorTileData_RedField_GameBoyColor_0_3_1: ; 0x16c97
 	dw LoadQueuedTileIds
 	db $07
 
@@ -622,7 +622,7 @@ TileData_16c97: ; 0x16c97
 
 	db $00
 
-TileData_16cb1: ; 0x16cb1
+ArrowIndicatorTileData_RedField_GameBoyColor_0_4_1: ; 0x16cb1
 	dw LoadQueuedTileIds
 	db $07
 
@@ -648,7 +648,7 @@ TileData_16cb1: ; 0x16cb1
 
 	db $00
 
-TileData_16ccb: ; 0x16ccb
+ArrowIndicatorTileData_RedField_GameBoyColor_1_0_1: ; 0x16ccb
 	dw LoadQueuedTileIds
 	db $07
 
@@ -674,7 +674,7 @@ TileData_16ccb: ; 0x16ccb
 
 	db $00
 
-TileData_16ce5: ; 0x16ce5
+ArrowIndicatorTileData_RedField_GameBoyColor_1_1_1: ; 0x16ce5
 	dw LoadQueuedTileIds
 	db $07
 
@@ -700,7 +700,7 @@ TileData_16ce5: ; 0x16ce5
 
 	db $00
 
-TileData_16cff: ; 0x16cff
+ArrowIndicatorTileData_RedField_GameBoyColor_1_2_1: ; 0x16cff
 	dw LoadQueuedTileIds
 	db $07
 
@@ -726,7 +726,7 @@ TileData_16cff: ; 0x16cff
 
 	db $00
 
-TileData_16d19: ; 0x16d19
+ArrowIndicatorTileData_RedField_GameBoyColor_1_3_1: ; 0x16d19
 	dw LoadQueuedTileIds
 	db $07
 
@@ -752,7 +752,7 @@ TileData_16d19: ; 0x16d19
 
 	db $00
 
-TileData_16d33: ; 0x16d33
+ArrowIndicatorTileData_RedField_GameBoyColor_1_4_1: ; 0x16d33
 	dw LoadQueuedTileIds
 	db $07
 
@@ -778,7 +778,7 @@ TileData_16d33: ; 0x16d33
 
 	db $00
 
-TileData_16d4d: ; 0x16d4d
+ArrowIndicatorTileData_RedField_GameBoyColor_2_0_1: ; 0x16d4d
 	dw LoadQueuedTileIds
 	db $03
 
@@ -792,7 +792,7 @@ TileData_16d4d: ; 0x16d4d
 
 	db $00
 
-TileData_16d5a: ; 0x16d5a
+ArrowIndicatorTileData_RedField_GameBoyColor_2_1_1: ; 0x16d5a
 	dw LoadQueuedTileIds
 	db $03
 
@@ -806,7 +806,7 @@ TileData_16d5a: ; 0x16d5a
 
 	db $00
 
-TileData_16d67: ; 0x16d67
+ArrowIndicatorTileData_RedField_GameBoyColor_3_0_1: ; 0x16d67
 	dw LoadQueuedTileIds
 	db $03
 
@@ -820,7 +820,7 @@ TileData_16d67: ; 0x16d67
 
 	db $00
 
-TileData_16d74: ; 0x16d74
+ArrowIndicatorTileData_RedField_GameBoyColor_3_1_1: ; 0x16d74
 	dw LoadQueuedTileIds
 	db $03
 
@@ -834,7 +834,7 @@ TileData_16d74: ; 0x16d74
 
 	db $00
 
-TileData_16d81: ; 0x16d81
+ArrowIndicatorTileData_RedField_GameBoyColor_4_0_1: ; 0x16d81
 	dw LoadQueuedTileIds
 	db $04
 
@@ -848,7 +848,7 @@ TileData_16d81: ; 0x16d81
 
 	db $00
 
-TileData_16d8f: ; 0x16d8f
+ArrowIndicatorTileData_RedField_GameBoyColor_4_1_1: ; 0x16d8f
 	dw LoadQueuedTileIds
 	db $04
 

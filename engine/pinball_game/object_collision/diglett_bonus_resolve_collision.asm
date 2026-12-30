@@ -47,16 +47,16 @@ QueueGateGraphics_DiglettBonus: ; 0x19bbd
 	ret
 
 GateTileDataPointers_DiglettBonus_GameBoy:
-	dw Data_19bde
-	dw Data_19be1
+	dw GateTileData_DiglettBonus_GameBoy_Open
+	dw GateTileData_DiglettBonus_GameBoy_Closed
 
-Data_19bde: ; 0x19bde
-	dbw $1, TileListData_19be4
+GateTileData_DiglettBonus_GameBoy_Open: ; 0x19bde
+	dbw $1, GateTileData_DiglettBonus_GameBoy_Open_1
 
-Data_19be1: ; 0x19be1
-	dbw $1, TileListData_19bfd
+GateTileData_DiglettBonus_GameBoy_Closed: ; 0x19be1
+	dbw $1, GateTileData_DiglettBonus_GameBoy_Closed_1
 
-TileListData_19be4: ; 0x19be4
+GateTileData_DiglettBonus_GameBoy_Open_1: ; 0x19be4
 	dw LoadQueuedTileIds
 	db $09
 	db $02
@@ -73,7 +73,7 @@ TileListData_19be4: ; 0x19be4
 	db $49, $4A
 	db $00 ; terminator
 
-TileListData_19bfd: ; 0x19bfd
+GateTileData_DiglettBonus_GameBoy_Closed_1: ; 0x19bfd
 	dw LoadQueuedTileIds
 	db $09
 	db $02
@@ -91,16 +91,16 @@ TileListData_19bfd: ; 0x19bfd
 	db $00  ; terminator
 
 GateTileDataPointers_DiglettBonus_GameBoyColor:
-	dw Data_19c1a
-	dw Data_19c1d
+	dw GateTileData_DiglettBonus_GameBoyColor_Open
+	dw GateTileData_DiglettBonus_GameBoyColor_Closed
 
-Data_19c1a: ; 0x19c1a
-	dbw $1, Data_19c20
+GateTileData_DiglettBonus_GameBoyColor_Open: ; 0x19c1a
+	dbw $1, GateTileData_DiglettBonus_GameBoyColor_Open_1
 
-Data_19c1d: ; 0x19c1d
-	dbw $1, Data_19c39
+GateTileData_DiglettBonus_GameBoyColor_Closed: ; 0x19c1d
+	dbw $1, GateTileData_DiglettBonus_GameBoyColor_Closed_1
 
-Data_19c20: ; 0x19c20
+GateTileData_DiglettBonus_GameBoyColor_Open_1: ; 0x19c20
 	dw LoadQueuedTileIds
 	db $09
 	db $02
@@ -117,7 +117,7 @@ Data_19c20: ; 0x19c20
 	db $49, $4A
 	db $00  ; terminator
 
-Data_19c39: ; 0x19c39
+GateTileData_DiglettBonus_GameBoyColor_Closed_1: ; 0x19c39
 	dw LoadQueuedTileIds
 	db $09
 	db $02

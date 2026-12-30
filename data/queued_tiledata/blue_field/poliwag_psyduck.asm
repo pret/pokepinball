@@ -1,46 +1,46 @@
-TileDataPointers_1df66:
-	dw TileData_1df74
-	dw TileData_1df77
-	dw TileData_1df7a
-	dw TileData_1df7f
-	dw TileData_1df84
-	dw TileData_1df89
-	dw TileData_1df8e
+PsyduckOrPoliwagTileDataPointers_GameBoy:
+	dw PsyduckOrPoliwagTileData_GameBoy_0
+	dw PsyduckOrPoliwagTileData_GameBoy_1
+	dw PsyduckOrPoliwagTileData_GameBoy_2
+	dw PsyduckOrPoliwagTileData_GameBoy_3
+	dw PsyduckOrPoliwagTileData_GameBoy_4
+	dw PsyduckOrPoliwagTileData_GameBoy_5
+	dw PsyduckOrPoliwagTileData_GameBoy_6
 
-TileData_1df74: ; 0x1df74
+PsyduckOrPoliwagTileData_GameBoy_0: ; 0x1df74
 	db $01
-	dw TileData_1df93
+	dw PsyduckOrPoliwagTileData_GameBoy_0_1
 
-TileData_1df77: ; 0x1df77
+PsyduckOrPoliwagTileData_GameBoy_1: ; 0x1df77
 	db $01
-	dw TileData_1df9f
+	dw PsyduckOrPoliwagTileData_GameBoy_1_1
 
-TileData_1df7a: ; 0x1df7a
+PsyduckOrPoliwagTileData_GameBoy_2: ; 0x1df7a
 	db $02
-	dw TileData_1dfab
-	dw TileData_1dfb5
+	dw PsyduckOrPoliwagTileData_GameBoy_2_1
+	dw PsyduckOrPoliwagTileData_GameBoy_2_2
 
-TileData_1df7f: ; 0x1df7f
+PsyduckOrPoliwagTileData_GameBoy_3: ; 0x1df7f
 	db $02
-	dw TileData_1dfbf
-	dw TileData_1dfc9
+	dw PsyduckOrPoliwagTileData_GameBoy_3_1
+	dw PsyduckOrPoliwagTileData_GameBoy_3_2
 
-TileData_1df84: ; 0x1df84
+PsyduckOrPoliwagTileData_GameBoy_4: ; 0x1df84
 	db $02
-	dw TileData_1dfd3
-	dw TileData_1dfdd
+	dw PsyduckOrPoliwagTileData_GameBoy_4_1
+	dw PsyduckOrPoliwagTileData_GameBoy_4_2
 
-TileData_1df89: ; 0x1df89
+PsyduckOrPoliwagTileData_GameBoy_5: ; 0x1df89
 	db $02
-	dw TileData_1dfe7
-	dw TileData_1dff1
+	dw PsyduckOrPoliwagTileData_GameBoy_5_1
+	dw PsyduckOrPoliwagTileData_GameBoy_5_2
 
-TileData_1df8e: ; 0x1df8e
+PsyduckOrPoliwagTileData_GameBoy_6: ; 0x1df8e
 	db $02
-	dw TileData_1dffb
-	dw TileData_1e005
+	dw PsyduckOrPoliwagTileData_GameBoy_6_1
+	dw PsyduckOrPoliwagTileData_GameBoy_6_2
 
-TileData_1df93: ; 0x1df93
+PsyduckOrPoliwagTileData_GameBoy_0_1: ; 0x1df93
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -54,7 +54,7 @@ TileData_1df93: ; 0x1df93
 
 	db $00 ; terminator
 
-TileData_1df9f: ; 0x1df9f
+PsyduckOrPoliwagTileData_GameBoy_1_1: ; 0x1df9f
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -68,7 +68,7 @@ TileData_1df9f: ; 0x1df9f
 
 	db $00 ; terminator
 
-TileData_1dfab: ; 0x1dfab
+PsyduckOrPoliwagTileData_GameBoy_2_1: ; 0x1dfab
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $4E
@@ -76,7 +76,7 @@ TileData_1dfab: ; 0x1dfab
 	db Bank(StageBlueFieldBottomBaseGameBoyGfx)
 	db $00
 
-TileData_1dfb5: ; 0x1dfb5
+PsyduckOrPoliwagTileData_GameBoy_2_2: ; 0x1dfb5
 	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesBG tile $51
@@ -84,7 +84,7 @@ TileData_1dfb5: ; 0x1dfb5
 	db Bank(StageBlueFieldBottomBaseGameBoyGfx)
 	db $00
 
-TileData_1dfbf: ; 0x1dfbf
+PsyduckOrPoliwagTileData_GameBoy_3_1: ; 0x1dfbf
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $4E
@@ -92,7 +92,7 @@ TileData_1dfbf: ; 0x1dfbf
 	db Bank(StageBlueFieldBottomBaseGameBoyGfx)
 	db $00
 
-TileData_1dfc9: ; 0x1dfc9
+PsyduckOrPoliwagTileData_GameBoy_3_2: ; 0x1dfc9
 	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesBG tile $51
@@ -100,7 +100,7 @@ TileData_1dfc9: ; 0x1dfc9
 	db Bank(StageBlueFieldBottomBaseGameBoyGfx)
 	db $00
 
-TileData_1dfd3: ; 0x1dfd3
+PsyduckOrPoliwagTileData_GameBoy_4_1: ; 0x1dfd3
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $4E
@@ -108,7 +108,7 @@ TileData_1dfd3: ; 0x1dfd3
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_1dfdd: ; 0x1dfdd
+PsyduckOrPoliwagTileData_GameBoy_4_2: ; 0x1dfdd
 	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesBG tile $51
@@ -116,7 +116,7 @@ TileData_1dfdd: ; 0x1dfdd
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_1dfe7: ; 0x1dfe7
+PsyduckOrPoliwagTileData_GameBoy_5_1: ; 0x1dfe7
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $4E
@@ -124,7 +124,7 @@ TileData_1dfe7: ; 0x1dfe7
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_1dff1: ; 0x1dff1
+PsyduckOrPoliwagTileData_GameBoy_5_2: ; 0x1dff1
 	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesBG tile $51
@@ -132,7 +132,7 @@ TileData_1dff1: ; 0x1dff1
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_1dffb: ; 0x1dffb
+PsyduckOrPoliwagTileData_GameBoy_6_1: ; 0x1dffb
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $4E
@@ -140,7 +140,7 @@ TileData_1dffb: ; 0x1dffb
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_1e005: ; 0x1e005
+PsyduckOrPoliwagTileData_GameBoy_6_2: ; 0x1e005
 	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesBG tile $51
@@ -148,44 +148,44 @@ TileData_1e005: ; 0x1e005
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileDataPointers_1e00f:
-	dw TileData_1e01d
-	dw TileData_1e020
-	dw TileData_1e023
-	dw TileData_1e026
-	dw TileData_1e029
-	dw TileData_1e02c
-	dw TileData_1e02f
+PsyduckOrPoliwagTileDataPointers_GameBoyColor:
+	dw PsyduckOrPoliwagTileData_GameBoyColor_0
+	dw PsyduckOrPoliwagTileData_GameBoyColor_1
+	dw PsyduckOrPoliwagTileData_GameBoyColor_2
+	dw PsyduckOrPoliwagTileData_GameBoyColor_3
+	dw PsyduckOrPoliwagTileData_GameBoyColor_4
+	dw PsyduckOrPoliwagTileData_GameBoyColor_5
+	dw PsyduckOrPoliwagTileData_GameBoyColor_6
 
-TileData_1e01d: ; 0x1e01d
+PsyduckOrPoliwagTileData_GameBoyColor_0: ; 0x1e01d
 	db $01
-	dw TileData_1e032
+	dw PsyduckOrPoliwagTileData_GameBoyColor_0_1
 
-TileData_1e020: ; 0x1e020
+PsyduckOrPoliwagTileData_GameBoyColor_1: ; 0x1e020
 	db $01
-	dw TileData_1e03e
+	dw PsyduckOrPoliwagTileData_GameBoyColor_1_1
 
-TileData_1e023: ; 0x1e023
+PsyduckOrPoliwagTileData_GameBoyColor_2: ; 0x1e023
 	db $01
-	dw TileData_1e04a
+	dw PsyduckOrPoliwagTileData_GameBoyColor_2_1
 
-TileData_1e026: ; 0x1e026
+PsyduckOrPoliwagTileData_GameBoyColor_3: ; 0x1e026
 	db $01
-	dw TileData_1e05c
+	dw PsyduckOrPoliwagTileData_GameBoyColor_3_1
 
-TileData_1e029: ; 0x1e029
+PsyduckOrPoliwagTileData_GameBoyColor_4: ; 0x1e029
 	db $01
-	dw TileData_1e06e
+	dw PsyduckOrPoliwagTileData_GameBoyColor_4_1
 
-TileData_1e02c: ; 0x1e02c
+PsyduckOrPoliwagTileData_GameBoyColor_5: ; 0x1e02c
 	db $01
-	dw TileData_1e080
+	dw PsyduckOrPoliwagTileData_GameBoyColor_5_1
 
-TileData_1e02f: ; 0x1e02f
+PsyduckOrPoliwagTileData_GameBoyColor_6: ; 0x1e02f
 	db $01
-	dw TileData_1e092
+	dw PsyduckOrPoliwagTileData_GameBoyColor_6_1
 
-TileData_1e032: ; 0x1e032
+PsyduckOrPoliwagTileData_GameBoyColor_0_1: ; 0x1e032
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -199,7 +199,7 @@ TileData_1e032: ; 0x1e032
 
 	db $00 ; terminator
 
-TileData_1e03e: ; 0x1e03e
+PsyduckOrPoliwagTileData_GameBoyColor_1_1: ; 0x1e03e
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -213,7 +213,7 @@ TileData_1e03e: ; 0x1e03e
 
 	db $00 ; terminator
 
-TileData_1e04a: ; 0x1e04a
+PsyduckOrPoliwagTileData_GameBoyColor_2_1: ; 0x1e04a
 	dw LoadQueuedTileIds
 	db $05 ; total number of tiles
 
@@ -231,7 +231,7 @@ TileData_1e04a: ; 0x1e04a
 
 	db $00 ; terminator
 
-TileData_1e05c: ; 0x1e05c
+PsyduckOrPoliwagTileData_GameBoyColor_3_1: ; 0x1e05c
 	dw LoadQueuedTileIds
 	db $05 ; total number of tiles
 
@@ -249,7 +249,7 @@ TileData_1e05c: ; 0x1e05c
 
 	db $00 ; terminator
 
-TileData_1e06e: ; 0x1e06e
+PsyduckOrPoliwagTileData_GameBoyColor_4_1: ; 0x1e06e
 	dw LoadQueuedTileIds
 	db $05 ; total number of tiles
 
@@ -267,7 +267,7 @@ TileData_1e06e: ; 0x1e06e
 
 	db $00 ; terminator
 
-TileData_1e080: ; 0x1e080
+PsyduckOrPoliwagTileData_GameBoyColor_5_1: ; 0x1e080
 	dw LoadQueuedTileIds
 	db $05 ; total number of tiles
 
@@ -285,7 +285,7 @@ TileData_1e080: ; 0x1e080
 
 	db $00 ; terminator
 
-TileData_1e092: ; 0x1e092
+PsyduckOrPoliwagTileData_GameBoyColor_6_1: ; 0x1e092
 	dw LoadQueuedTileIds
 	db $05 ; total number of tiles
 
@@ -303,72 +303,72 @@ TileData_1e092: ; 0x1e092
 
 	db $00 ; terminator
 
-TileDataPointers_1e0a4:
-	dw TileData_1e0b8
-	dw TileData_1e0bf
-	dw TileData_1e0c6
-	dw TileData_1e0cd
-	dw TileData_1e0d4
-	dw TileData_1e0d9
-	dw TileData_1e0de
-	dw TileData_1e0e3
-	dw TileData_1e0e8
-	dw TileData_1e0ed
+PsyduckOrPoliwagNumberTileDataPointers_GameBoy:
+	dw PsyduckOrPoliwagNumberTileData_GameBoy_0
+	dw PsyduckOrPoliwagNumberTileData_GameBoy_1
+	dw PsyduckOrPoliwagNumberTileData_GameBoy_2
+	dw PsyduckOrPoliwagNumberTileData_GameBoy_3
+	dw PsyduckOrPoliwagNumberTileData_GameBoy_4
+	dw PsyduckOrPoliwagNumberTileData_GameBoy_5
+	dw PsyduckOrPoliwagNumberTileData_GameBoy_6
+	dw PsyduckOrPoliwagNumberTileData_GameBoy_7
+	dw PsyduckOrPoliwagNumberTileData_GameBoy_8
+	dw PsyduckOrPoliwagNumberTileData_GameBoy_9
 
-TileData_1e0b8: ; 0x1e0b8
+PsyduckOrPoliwagNumberTileData_GameBoy_0: ; 0x1e0b8
 	db $03
-	dw TileData_1e0f0
-	dw TileData_1e0fa
-	dw TileData_1e104
+	dw PsyduckOrPoliwagNumberTileData_GameBoy_0_1
+	dw PsyduckOrPoliwagNumberTileData_GameBoy_0_2
+	dw PsyduckOrPoliwagNumberTileData_GameBoy_0_3
 
-TileData_1e0bf: ; 0x1e0bf
+PsyduckOrPoliwagNumberTileData_GameBoy_1: ; 0x1e0bf
 	db $03
-	dw TileData_1e10e
-	dw TileData_1e118
-	dw TileData_1e122
+	dw PsyduckOrPoliwagNumberTileData_GameBoy_1_1
+	dw PsyduckOrPoliwagNumberTileData_GameBoy_1_2
+	dw PsyduckOrPoliwagNumberTileData_GameBoy_1_3
 
-TileData_1e0c6: ; 0x1e0c6
+PsyduckOrPoliwagNumberTileData_GameBoy_2: ; 0x1e0c6
 	db $03
-	dw TileData_1e12c
-	dw TileData_1e136
-	dw TileData_1e140
+	dw PsyduckOrPoliwagNumberTileData_GameBoy_2_1
+	dw PsyduckOrPoliwagNumberTileData_GameBoy_2_2
+	dw PsyduckOrPoliwagNumberTileData_GameBoy_2_3
 
-TileData_1e0cd: ; 0x1e0cd
+PsyduckOrPoliwagNumberTileData_GameBoy_3: ; 0x1e0cd
 	db $03
-	dw TileData_1e14a
-	dw TileData_1e154
-	dw TileData_1e15e
+	dw PsyduckOrPoliwagNumberTileData_GameBoy_3_1
+	dw PsyduckOrPoliwagNumberTileData_GameBoy_3_2
+	dw PsyduckOrPoliwagNumberTileData_GameBoy_3_3
 
-TileData_1e0d4: ; 0x1e0d4
+PsyduckOrPoliwagNumberTileData_GameBoy_4: ; 0x1e0d4
 	db $02
-	dw TileData_1e168
-	dw TileData_1e172
+	dw PsyduckOrPoliwagNumberTileData_GameBoy_4_1
+	dw PsyduckOrPoliwagNumberTileData_GameBoy_4_2
 
-TileData_1e0d9: ; 0x1e0d9
+PsyduckOrPoliwagNumberTileData_GameBoy_5: ; 0x1e0d9
 	db $02
-	dw TileData_1e17c
-	dw TileData_1e186
+	dw PsyduckOrPoliwagNumberTileData_GameBoy_5_1
+	dw PsyduckOrPoliwagNumberTileData_GameBoy_5_2
 
-TileData_1e0de: ; 0x1e0de
+PsyduckOrPoliwagNumberTileData_GameBoy_6: ; 0x1e0de
 	db $02
-	dw TileData_1e190
-	dw TileData_1e19a
+	dw PsyduckOrPoliwagNumberTileData_GameBoy_6_1
+	dw PsyduckOrPoliwagNumberTileData_GameBoy_6_2
 
-TileData_1e0e3: ; 0x1e0e3
+PsyduckOrPoliwagNumberTileData_GameBoy_7: ; 0x1e0e3
 	db $02
-	dw TileData_1e1a4
-	dw TileData_1e1ae
+	dw PsyduckOrPoliwagNumberTileData_GameBoy_7_1
+	dw PsyduckOrPoliwagNumberTileData_GameBoy_7_2
 
-TileData_1e0e8: ; 0x1e0e8
+PsyduckOrPoliwagNumberTileData_GameBoy_8: ; 0x1e0e8
 	db $02
-	dw TileData_1e1b8
-	dw TileData_1e1c2
+	dw PsyduckOrPoliwagNumberTileData_GameBoy_8_1
+	dw PsyduckOrPoliwagNumberTileData_GameBoy_8_2
 
-TileData_1e0ed: ; 0x1e0ed
+PsyduckOrPoliwagNumberTileData_GameBoy_9: ; 0x1e0ed
 	db $01
-	dw TileData_1e1cc
+	dw PsyduckOrPoliwagNumberTileData_GameBoy_9_1
 
-TileData_1e0f0: ; 0x1e0f0
+PsyduckOrPoliwagNumberTileData_GameBoy_0_1: ; 0x1e0f0
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $41
@@ -376,7 +376,7 @@ TileData_1e0f0: ; 0x1e0f0
 	db Bank(StageBlueFieldBottomBaseGameBoyGfx)
 	db $00
 
-TileData_1e0fa: ; 0x1e0fa
+PsyduckOrPoliwagNumberTileData_GameBoy_0_2: ; 0x1e0fa
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $44
@@ -384,7 +384,7 @@ TileData_1e0fa: ; 0x1e0fa
 	db Bank(StageBlueFieldBottomBaseGameBoyGfx)
 	db $00
 
-TileData_1e104: ; 0x1e104
+PsyduckOrPoliwagNumberTileData_GameBoy_0_3: ; 0x1e104
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $47
@@ -392,7 +392,7 @@ TileData_1e104: ; 0x1e104
 	db Bank(StageBlueFieldBottomBaseGameBoyGfx)
 	db $00
 
-TileData_1e10e: ; 0x1e10e
+PsyduckOrPoliwagNumberTileData_GameBoy_1_1: ; 0x1e10e
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $41
@@ -400,7 +400,7 @@ TileData_1e10e: ; 0x1e10e
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_1e118: ; 0x1e118
+PsyduckOrPoliwagNumberTileData_GameBoy_1_2: ; 0x1e118
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $44
@@ -408,7 +408,7 @@ TileData_1e118: ; 0x1e118
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_1e122: ; 0x1e122
+PsyduckOrPoliwagNumberTileData_GameBoy_1_3: ; 0x1e122
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $47
@@ -416,7 +416,7 @@ TileData_1e122: ; 0x1e122
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_1e12c: ; 0x1e12c
+PsyduckOrPoliwagNumberTileData_GameBoy_2_1: ; 0x1e12c
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $41
@@ -424,7 +424,7 @@ TileData_1e12c: ; 0x1e12c
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_1e136: ; 0x1e136
+PsyduckOrPoliwagNumberTileData_GameBoy_2_2: ; 0x1e136
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $44
@@ -432,7 +432,7 @@ TileData_1e136: ; 0x1e136
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_1e140: ; 0x1e140
+PsyduckOrPoliwagNumberTileData_GameBoy_2_3: ; 0x1e140
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $47
@@ -440,7 +440,7 @@ TileData_1e140: ; 0x1e140
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_1e14a: ; 0x1e14a
+PsyduckOrPoliwagNumberTileData_GameBoy_3_1: ; 0x1e14a
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $41
@@ -448,7 +448,7 @@ TileData_1e14a: ; 0x1e14a
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_1e154: ; 0x1e154
+PsyduckOrPoliwagNumberTileData_GameBoy_3_2: ; 0x1e154
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $44
@@ -456,7 +456,7 @@ TileData_1e154: ; 0x1e154
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_1e15e: ; 0x1e15e
+PsyduckOrPoliwagNumberTileData_GameBoy_3_3: ; 0x1e15e
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $47
@@ -464,7 +464,7 @@ TileData_1e15e: ; 0x1e15e
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_1e168: ; 0x1e168
+PsyduckOrPoliwagNumberTileData_GameBoy_4_1: ; 0x1e168
 	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesBG tile $58
@@ -472,7 +472,7 @@ TileData_1e168: ; 0x1e168
 	db Bank(StageBlueFieldBottomBaseGameBoyGfx)
 	db $00
 
-TileData_1e172: ; 0x1e172
+PsyduckOrPoliwagNumberTileData_GameBoy_4_2: ; 0x1e172
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $5A
@@ -480,7 +480,7 @@ TileData_1e172: ; 0x1e172
 	db Bank(StageBlueFieldBottomBaseGameBoyGfx)
 	db $00
 
-TileData_1e17c: ; 0x1e17c
+PsyduckOrPoliwagNumberTileData_GameBoy_5_1: ; 0x1e17c
 	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesBG tile $58
@@ -488,7 +488,7 @@ TileData_1e17c: ; 0x1e17c
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_1e186: ; 0x1e186
+PsyduckOrPoliwagNumberTileData_GameBoy_5_2: ; 0x1e186
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $5A
@@ -496,7 +496,7 @@ TileData_1e186: ; 0x1e186
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_1e190: ; 0x1e190
+PsyduckOrPoliwagNumberTileData_GameBoy_6_1: ; 0x1e190
 	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesBG tile $58
@@ -504,7 +504,7 @@ TileData_1e190: ; 0x1e190
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_1e19a: ; 0x1e19a
+PsyduckOrPoliwagNumberTileData_GameBoy_6_2: ; 0x1e19a
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $5A
@@ -512,7 +512,7 @@ TileData_1e19a: ; 0x1e19a
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_1e1a4: ; 0x1e1a4
+PsyduckOrPoliwagNumberTileData_GameBoy_7_1: ; 0x1e1a4
 	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesBG tile $58
@@ -520,7 +520,7 @@ TileData_1e1a4: ; 0x1e1a4
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_1e1ae: ; 0x1e1ae
+PsyduckOrPoliwagNumberTileData_GameBoy_7_2: ; 0x1e1ae
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $5A
@@ -528,7 +528,7 @@ TileData_1e1ae: ; 0x1e1ae
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_1e1b8: ; 0x1e1b8
+PsyduckOrPoliwagNumberTileData_GameBoy_8_1: ; 0x1e1b8
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $44
@@ -536,7 +536,7 @@ TileData_1e1b8: ; 0x1e1b8
 	db Bank(StageBlueFieldBottomBaseGameBoyGfx)
 	db $00
 
-TileData_1e1c2: ; 0x1e1c2
+PsyduckOrPoliwagNumberTileData_GameBoy_8_2: ; 0x1e1c2
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $47
@@ -544,7 +544,7 @@ TileData_1e1c2: ; 0x1e1c2
 	db Bank(StageBlueFieldBottomBaseGameBoyGfx)
 	db $00
 
-TileData_1e1cc: ; 0x1e1cc
+PsyduckOrPoliwagNumberTileData_GameBoy_9_1: ; 0x1e1cc
 	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesBG tile $58
@@ -552,79 +552,79 @@ TileData_1e1cc: ; 0x1e1cc
 	db Bank(StageBlueFieldBottomBaseGameBoyGfx)
 	db $00
 
-TileDataPointers_1e1d6:
-	dw TileData_1e1f2
-	dw TileData_1e1f5
-	dw TileData_1e1f8
-	dw TileData_1e1fb
-	dw TileData_1e1fe
-	dw TileData_1e201
-	dw TileData_1e204
-	dw TileData_1e207
-	dw TileData_1e20a
-	dw TileData_1e20d
-	dw TileData_1e210
-	dw TileData_1e213
-	dw TileData_1e216
-	dw TileData_1e219
+PsyduckOrPoliwagNumberTileDataPointers_GameBoyColor:
+	dw PsyduckOrPoliwagNumberTileData_GameBoyColor_0
+	dw PsyduckOrPoliwagNumberTileData_GameBoyColor_1
+	dw PsyduckOrPoliwagNumberTileData_GameBoyColor_2
+	dw PsyduckOrPoliwagNumberTileData_GameBoyColor_3
+	dw PsyduckOrPoliwagNumberTileData_GameBoyColor_4
+	dw PsyduckOrPoliwagNumberTileData_GameBoyColor_5
+	dw PsyduckOrPoliwagNumberTileData_GameBoyColor_6
+	dw PsyduckOrPoliwagNumberTileData_GameBoyColor_7
+	dw PsyduckOrPoliwagNumberTileData_GameBoyColor_8
+	dw PsyduckOrPoliwagNumberTileData_GameBoyColor_9
+	dw PsyduckOrPoliwagNumberTileData_GameBoyColor_10
+	dw PsyduckOrPoliwagNumberTileData_GameBoyColor_11
+	dw PsyduckOrPoliwagNumberTileData_GameBoyColor_12
+	dw PsyduckOrPoliwagNumberTileData_GameBoyColor_13
 	
-TileData_1e1f2: ; 0x1e1f2
+PsyduckOrPoliwagNumberTileData_GameBoyColor_0: ; 0x1e1f2
 	db $01
-	dw TileData_1e21c
+	dw PsyduckOrPoliwagNumberTileData_GameBoyColor_0_1
 
-TileData_1e1f5: ; 0x1e1f5
+PsyduckOrPoliwagNumberTileData_GameBoyColor_1: ; 0x1e1f5
 	db $01
-	dw TileData_1e238
+	dw PsyduckOrPoliwagNumberTileData_GameBoyColor_1_1
 
-TileData_1e1f8: ; 0x1e1f8
+PsyduckOrPoliwagNumberTileData_GameBoyColor_2: ; 0x1e1f8
 	db $01
-	dw TileData_1e254
+	dw PsyduckOrPoliwagNumberTileData_GameBoyColor_2_1
 
-TileData_1e1fb: ; 0x1e1fb
+PsyduckOrPoliwagNumberTileData_GameBoyColor_3: ; 0x1e1fb
 	db $01
-	dw TileData_1e270
+	dw PsyduckOrPoliwagNumberTileData_GameBoyColor_3_1
 
-TileData_1e1fe: ; 0x1e1fe
+PsyduckOrPoliwagNumberTileData_GameBoyColor_4: ; 0x1e1fe
 	db $01
-	dw TileData_1e28c
+	dw PsyduckOrPoliwagNumberTileData_GameBoyColor_4_1
 
-TileData_1e201: ; 0x1e201
+PsyduckOrPoliwagNumberTileData_GameBoyColor_5: ; 0x1e201
 	db $01
-	dw TileData_1e2a2
+	dw PsyduckOrPoliwagNumberTileData_GameBoyColor_5_1
 
-TileData_1e204: ; 0x1e204
+PsyduckOrPoliwagNumberTileData_GameBoyColor_6: ; 0x1e204
 	db $01
-	dw TileData_1e2b8
+	dw PsyduckOrPoliwagNumberTileData_GameBoyColor_6_1
 
-TileData_1e207: ; 0x1e207
+PsyduckOrPoliwagNumberTileData_GameBoyColor_7: ; 0x1e207
 	db $01
-	dw TileData_1e2ce
+	dw PsyduckOrPoliwagNumberTileData_GameBoyColor_7_1
 
-TileData_1e20a: ; 0x1e20a
+PsyduckOrPoliwagNumberTileData_GameBoyColor_8: ; 0x1e20a
 	db $01
-	dw TileData_1e2e4
+	dw PsyduckOrPoliwagNumberTileData_GameBoyColor_8_1
 
-TileData_1e20d: ; 0x1e20d
+PsyduckOrPoliwagNumberTileData_GameBoyColor_9: ; 0x1e20d
 	db $01
-	dw TileData_1e2fa
+	dw PsyduckOrPoliwagNumberTileData_GameBoyColor_9_1
 
-TileData_1e210: ; 0x1e210
+PsyduckOrPoliwagNumberTileData_GameBoyColor_10: ; 0x1e210
 	db $01
-	dw TileData_1e310
+	dw PsyduckOrPoliwagNumberTileData_GameBoyColor_10_1
 
-TileData_1e213: ; 0x1e213
+PsyduckOrPoliwagNumberTileData_GameBoyColor_11: ; 0x1e213
 	db $01
-	dw TileData_1e326
+	dw PsyduckOrPoliwagNumberTileData_GameBoyColor_11_1
 
-TileData_1e216: ; 0x1e216
+PsyduckOrPoliwagNumberTileData_GameBoyColor_12: ; 0x1e216
 	db $01
-	dw TileData_1e336
+	dw PsyduckOrPoliwagNumberTileData_GameBoyColor_12_1
 
-TileData_1e219: ; 0x1e219
+PsyduckOrPoliwagNumberTileData_GameBoyColor_13: ; 0x1e219
 	db $01
-	dw TileData_1e346
+	dw PsyduckOrPoliwagNumberTileData_GameBoyColor_13_1
 
-TileData_1e21c: ; 0x1e21c
+PsyduckOrPoliwagNumberTileData_GameBoyColor_0_1: ; 0x1e21c
 	dw LoadQueuedTileIds
 	db $0C ; total number of tiles
 
@@ -646,7 +646,7 @@ TileData_1e21c: ; 0x1e21c
 
 	db $00 ; terminator
 
-TileData_1e238: ; 0x1e238
+PsyduckOrPoliwagNumberTileData_GameBoyColor_1_1: ; 0x1e238
 	dw LoadQueuedTileIds
 	db $0C ; total number of tiles
 
@@ -668,7 +668,7 @@ TileData_1e238: ; 0x1e238
 
 	db $00 ; terminator
 
-TileData_1e254: ; 0x1e254
+PsyduckOrPoliwagNumberTileData_GameBoyColor_2_1: ; 0x1e254
 	dw LoadQueuedTileIds
 	db $0C ; total number of tiles
 
@@ -690,7 +690,7 @@ TileData_1e254: ; 0x1e254
 
 	db $00 ; terminator
 
-TileData_1e270: ; 0x1e270
+PsyduckOrPoliwagNumberTileData_GameBoyColor_3_1: ; 0x1e270
 	dw LoadQueuedTileIds
 	db $0C ; total number of tiles
 
@@ -712,7 +712,7 @@ TileData_1e270: ; 0x1e270
 
 	db $00 ; terminator
 
-TileData_1e28c: ; 0x1e28c
+PsyduckOrPoliwagNumberTileData_GameBoyColor_4_1: ; 0x1e28c
 	dw LoadQueuedTileIds
 	db $09 ; total number of tiles
 
@@ -730,7 +730,7 @@ TileData_1e28c: ; 0x1e28c
 
 	db $00 ; terminator
 
-TileData_1e2a2: ; 0x1e2a2
+PsyduckOrPoliwagNumberTileData_GameBoyColor_5_1: ; 0x1e2a2
 	dw LoadQueuedTileIds
 	db $09 ; total number of tiles
 
@@ -748,7 +748,7 @@ TileData_1e2a2: ; 0x1e2a2
 
 	db $00 ; terminator
 
-TileData_1e2b8: ; 0x1e2b8
+PsyduckOrPoliwagNumberTileData_GameBoyColor_6_1: ; 0x1e2b8
 	dw LoadQueuedTileIds
 	db $09 ; total number of tiles
 
@@ -766,7 +766,7 @@ TileData_1e2b8: ; 0x1e2b8
 
 	db $00 ; terminator
 
-TileData_1e2ce: ; 0x1e2ce
+PsyduckOrPoliwagNumberTileData_GameBoyColor_7_1: ; 0x1e2ce
 	dw LoadQueuedTileIds
 	db $09 ; total number of tiles
 
@@ -784,7 +784,7 @@ TileData_1e2ce: ; 0x1e2ce
 
 	db $00 ; terminator
 
-TileData_1e2e4: ; 0x1e2e4
+PsyduckOrPoliwagNumberTileData_GameBoyColor_8_1: ; 0x1e2e4
 	dw LoadQueuedTileIds
 	db $09 ; total number of tiles
 
@@ -802,7 +802,7 @@ TileData_1e2e4: ; 0x1e2e4
 
 	db $00 ; terminator
 
-TileData_1e2fa: ; 0x1e2fa
+PsyduckOrPoliwagNumberTileData_GameBoyColor_9_1: ; 0x1e2fa
 	dw LoadQueuedTileIds
 	db $09 ; total number of tiles
 
@@ -820,7 +820,7 @@ TileData_1e2fa: ; 0x1e2fa
 
 	db $00 ; terminator
 
-TileData_1e310: ; 0x1e310
+PsyduckOrPoliwagNumberTileData_GameBoyColor_10_1: ; 0x1e310
 	dw LoadQueuedTileIds
 	db $09 ; total number of tiles
 
@@ -838,7 +838,7 @@ TileData_1e310: ; 0x1e310
 
 	db $00 ; terminator
 
-TileData_1e326: ; 0x1e326
+PsyduckOrPoliwagNumberTileData_GameBoyColor_11_1: ; 0x1e326
 	dw LoadQueuedTileIds
 	db $06 ; total number of tiles
 
@@ -852,7 +852,7 @@ TileData_1e326: ; 0x1e326
 
 	db $00 ; terminator
 
-TileData_1e336: ; 0x1e336
+PsyduckOrPoliwagNumberTileData_GameBoyColor_12_1: ; 0x1e336
 	dw LoadQueuedTileIds
 	db $06 ; total number of tiles
 
@@ -866,7 +866,7 @@ TileData_1e336: ; 0x1e336
 
 	db $00 ; terminator
 
-TileData_1e346: ; 0x1e346
+PsyduckOrPoliwagNumberTileData_GameBoyColor_13_1: ; 0x1e346
 	dw LoadQueuedTileIds
 	db $06 ; total number of tiles
 

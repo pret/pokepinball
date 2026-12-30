@@ -280,18 +280,18 @@ QueueGateGraphics_MeowthBonus: ; 0x24516
 	ret
 
 GateTileDataPointers_MeowthBonus_GameBoy: ; 0x24533
-	dw TileData_24537
-	dw TileData_2453a
+	dw GateTileData_MeowthBonus_GameBoy_Open
+	dw GateTileData_MeowthBonus_GameBoy_Closed
 
-TileData_24537: ; 0x24537
+GateTileData_MeowthBonus_GameBoy_Open: ; 0x24537
 	db $01
-	dw TileData_2453D
+	dw GateTileData_MeowthBonus_GameBoy_Open_1
 
-TileData_2453a: ; 0x2453a
+GateTileData_MeowthBonus_GameBoy_Closed: ; 0x2453a
 	db $01
-	dw TileData_24556
+	dw GateTileData_MeowthBonus_GameBoy_Closed_1
 
-TileData_2453D: ; 0x2453D
+GateTileData_MeowthBonus_GameBoy_Open_1: ; 0x2453D
 	dw LoadQueuedTileIds
 	db $09 ; total number of tiles
 
@@ -313,7 +313,7 @@ TileData_2453D: ; 0x2453D
 
 	db $00 ; terminator
 
-TileData_24556: ; 0x24556
+GateTileData_MeowthBonus_GameBoy_Closed_1: ; 0x24556
 	dw LoadQueuedTileIds
 	db $09 ; total number of tiles
 
@@ -336,18 +336,18 @@ TileData_24556: ; 0x24556
 	db $00 ; terminator
 
 GateTileDataPointers_MeowthBonus_GameBoyColor: ; 0x2456f
-	dw TileData_24573
-	dw TileData_24576
+	dw GateTileData_MeowthBonus_GameBoyColor_Open
+	dw GateTileData_MeowthBonus_GameBoyColor_Closed
 
-TileData_24573: ; 0x
+GateTileData_MeowthBonus_GameBoyColor_Open: ; 0x
 	db $01
-	dw TileData_24579
+	dw GateTileData_MeowthBonus_GameBoyColor_Open_1
 
-TileData_24576: ; 0x
+GateTileData_MeowthBonus_GameBoyColor_Closed: ; 0x
 	db $01
-	dw TileData_24592
+	dw GateTileData_MeowthBonus_GameBoyColor_Closed_1
 
-TileData_24579: ; 0x24579
+GateTileData_MeowthBonus_GameBoyColor_Open_1: ; 0x24579
 	dw LoadQueuedTileIds
 	db $09 ; total number of tiles
 
@@ -369,7 +369,7 @@ TileData_24579: ; 0x24579
 
 	db $00 ; terminator
 
-TileData_24592: ; 0x24592
+GateTileData_MeowthBonus_GameBoyColor_Closed_1: ; 0x24592
 	dw LoadQueuedTileIds
 	db $09 ; total number of tiles
 
@@ -1901,113 +1901,113 @@ UpdateProgressBar_MeowthBonus: ; 0x24fa3
 	ret
 
 ProgressBarTileDataPointers_MeowthBonus_GameBoy:
-	dw TileData_25031
-	dw TileData_25034
-	dw TileData_25037
-	dw TileData_2503a
-	dw TileData_2503d
-	dw TileData_25040
-	dw TileData_25043
-	dw TileData_25046
-	dw TileData_25049
-	dw TileData_2504c
-	dw TileData_2504f
-	dw TileData_25052
-	dw TileData_25055
-	dw TileData_25058
-	dw TileData_2505b
-	dw TileData_2505e
-	dw TileData_25061
-	dw TileData_25064
-	dw TileData_25067
-	dw TileData_2506a
-	dw TileData_2506d
+	dw ProgressBarTileData_MeowthBonus_GameBoy_0
+	dw ProgressBarTileData_MeowthBonus_GameBoy_1
+	dw ProgressBarTileData_MeowthBonus_GameBoy_2
+	dw ProgressBarTileData_MeowthBonus_GameBoy_3
+	dw ProgressBarTileData_MeowthBonus_GameBoy_4
+	dw ProgressBarTileData_MeowthBonus_GameBoy_5
+	dw ProgressBarTileData_MeowthBonus_GameBoy_6
+	dw ProgressBarTileData_MeowthBonus_GameBoy_7
+	dw ProgressBarTileData_MeowthBonus_GameBoy_8
+	dw ProgressBarTileData_MeowthBonus_GameBoy_9
+	dw ProgressBarTileData_MeowthBonus_GameBoy_10
+	dw ProgressBarTileData_MeowthBonus_GameBoy_11
+	dw ProgressBarTileData_MeowthBonus_GameBoy_12
+	dw ProgressBarTileData_MeowthBonus_GameBoy_13
+	dw ProgressBarTileData_MeowthBonus_GameBoy_14
+	dw ProgressBarTileData_MeowthBonus_GameBoy_15
+	dw ProgressBarTileData_MeowthBonus_GameBoy_16
+	dw ProgressBarTileData_MeowthBonus_GameBoy_17
+	dw ProgressBarTileData_MeowthBonus_GameBoy_18
+	dw ProgressBarTileData_MeowthBonus_GameBoy_19
+	dw ProgressBarTileData_MeowthBonus_GameBoy_20
 
-TileData_25031: ; 0x25031
+ProgressBarTileData_MeowthBonus_GameBoy_0: ; 0x25031
 	db $01
-	dw TileData_25070
+	dw ProgressBarTileData_MeowthBonus_GameBoy_0_1
 
-TileData_25034: ; 0x25034
+ProgressBarTileData_MeowthBonus_GameBoy_1: ; 0x25034
 	db $01
-	dw TileData_2509d
+	dw ProgressBarTileData_MeowthBonus_GameBoy_1_1
 
-TileData_25037: ; 0x25037
+ProgressBarTileData_MeowthBonus_GameBoy_2: ; 0x25037
 	db $01
-	dw TileData_250ca
+	dw ProgressBarTileData_MeowthBonus_GameBoy_2_1
 
-TileData_2503a: ; 0x2503a
+ProgressBarTileData_MeowthBonus_GameBoy_3: ; 0x2503a
 	db $01
-	dw TileData_250f7
+	dw ProgressBarTileData_MeowthBonus_GameBoy_3_1
 
-TileData_2503d: ; 0x2503d
+ProgressBarTileData_MeowthBonus_GameBoy_4: ; 0x2503d
 	db $01
-	dw TileData_25124
+	dw ProgressBarTileData_MeowthBonus_GameBoy_4_1
 
-TileData_25040: ; 0x25040
+ProgressBarTileData_MeowthBonus_GameBoy_5: ; 0x25040
 	db $01
-	dw TileData_25151
+	dw ProgressBarTileData_MeowthBonus_GameBoy_5_1
 
-TileData_25043: ; 0x25043
+ProgressBarTileData_MeowthBonus_GameBoy_6: ; 0x25043
 	db $01
-	dw TileData_2517e
+	dw ProgressBarTileData_MeowthBonus_GameBoy_6_1
 
-TileData_25046: ; 0x25046
+ProgressBarTileData_MeowthBonus_GameBoy_7: ; 0x25046
 	db $01
-	dw TileData_251ab
+	dw ProgressBarTileData_MeowthBonus_GameBoy_7_1
 
-TileData_25049: ; 0x25049
+ProgressBarTileData_MeowthBonus_GameBoy_8: ; 0x25049
 	db $01
-	dw TileData_251d8
+	dw ProgressBarTileData_MeowthBonus_GameBoy_8_1
 
-TileData_2504c: ; 0x2504c
+ProgressBarTileData_MeowthBonus_GameBoy_9: ; 0x2504c
 	db $01
-	dw TileData_25205
+	dw ProgressBarTileData_MeowthBonus_GameBoy_9_1
 
-TileData_2504f: ; 0x2504f
+ProgressBarTileData_MeowthBonus_GameBoy_10: ; 0x2504f
 	db $01
-	dw TileData_25232
+	dw ProgressBarTileData_MeowthBonus_GameBoy_10_1
 
-TileData_25052: ; 0x25052
+ProgressBarTileData_MeowthBonus_GameBoy_11: ; 0x25052
 	db $01
-	dw TileData_2525f
+	dw ProgressBarTileData_MeowthBonus_GameBoy_11_1
 
-TileData_25055: ; 0x25055
+ProgressBarTileData_MeowthBonus_GameBoy_12: ; 0x25055
 	db $01
-	dw TileData_2528c
+	dw ProgressBarTileData_MeowthBonus_GameBoy_12_1
 
-TileData_25058: ; 0x25058
+ProgressBarTileData_MeowthBonus_GameBoy_13: ; 0x25058
 	db $01
-	dw TileData_252b9
+	dw ProgressBarTileData_MeowthBonus_GameBoy_13_1
 
-TileData_2505b: ; 0x2505b
+ProgressBarTileData_MeowthBonus_GameBoy_14: ; 0x2505b
 	db $01
-	dw TileData_252e6
+	dw ProgressBarTileData_MeowthBonus_GameBoy_14_1
 
-TileData_2505e: ; 0x2505e
+ProgressBarTileData_MeowthBonus_GameBoy_15: ; 0x2505e
 	db $01
-	dw TileData_25313
+	dw ProgressBarTileData_MeowthBonus_GameBoy_15_1
 
-TileData_25061: ; 0x25061
+ProgressBarTileData_MeowthBonus_GameBoy_16: ; 0x25061
 	db $01
-	dw TileData_25340
+	dw ProgressBarTileData_MeowthBonus_GameBoy_16_1
 
-TileData_25064: ; 0x25064
+ProgressBarTileData_MeowthBonus_GameBoy_17: ; 0x25064
 	db $01
-	dw TileData_2536d
+	dw ProgressBarTileData_MeowthBonus_GameBoy_17_1
 
-TileData_25067: ; 0x25067
+ProgressBarTileData_MeowthBonus_GameBoy_18: ; 0x25067
 	db $01
-	dw TileData_2539a
+	dw ProgressBarTileData_MeowthBonus_GameBoy_18_1
 
-TileData_2506a: ; 0x2506a
+ProgressBarTileData_MeowthBonus_GameBoy_19: ; 0x2506a
 	db $01
-	dw TileData_253c7
+	dw ProgressBarTileData_MeowthBonus_GameBoy_19_1
 
-TileData_2506d: ; 0x2506d
+ProgressBarTileData_MeowthBonus_GameBoy_20: ; 0x2506d
 	db $01
-	dw TileData_253f4
+	dw ProgressBarTileData_MeowthBonus_GameBoy_20_1
 
-TileData_25070: ; 0x25070
+ProgressBarTileData_MeowthBonus_GameBoy_0_1: ; 0x25070
 	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
@@ -2041,7 +2041,7 @@ TileData_25070: ; 0x25070
 
 	db $00 ; terminator
 
-TileData_2509d: ; 0x2509d
+ProgressBarTileData_MeowthBonus_GameBoy_1_1: ; 0x2509d
 	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
@@ -2075,7 +2075,7 @@ TileData_2509d: ; 0x2509d
 
 	db $00 ; terminator
 
-TileData_250ca: ; 0x250ca
+ProgressBarTileData_MeowthBonus_GameBoy_2_1: ; 0x250ca
 	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
@@ -2109,7 +2109,7 @@ TileData_250ca: ; 0x250ca
 
 	db $00 ; terminator
 
-TileData_250f7: ; 0x250f7
+ProgressBarTileData_MeowthBonus_GameBoy_3_1: ; 0x250f7
 	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
@@ -2143,7 +2143,7 @@ TileData_250f7: ; 0x250f7
 
 	db $00 ; terminator
 
-TileData_25124: ; 0x25124
+ProgressBarTileData_MeowthBonus_GameBoy_4_1: ; 0x25124
 	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
@@ -2177,7 +2177,7 @@ TileData_25124: ; 0x25124
 
 	db $00 ; terminator
 
-TileData_25151: ; 0x25151
+ProgressBarTileData_MeowthBonus_GameBoy_5_1: ; 0x25151
 	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
@@ -2211,7 +2211,7 @@ TileData_25151: ; 0x25151
 
 	db $00 ; terminator
 
-TileData_2517e: ; 0x2517e
+ProgressBarTileData_MeowthBonus_GameBoy_6_1: ; 0x2517e
 	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
@@ -2245,7 +2245,7 @@ TileData_2517e: ; 0x2517e
 
 	db $00 ; terminator
 
-TileData_251ab: ; 0x251ab
+ProgressBarTileData_MeowthBonus_GameBoy_7_1: ; 0x251ab
 	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
@@ -2279,7 +2279,7 @@ TileData_251ab: ; 0x251ab
 
 	db $00 ; terminator
 
-TileData_251d8: ; 0x251d8
+ProgressBarTileData_MeowthBonus_GameBoy_8_1: ; 0x251d8
 	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
@@ -2313,7 +2313,7 @@ TileData_251d8: ; 0x251d8
 
 	db $00 ; terminator
 
-TileData_25205: ; 0x25205
+ProgressBarTileData_MeowthBonus_GameBoy_9_1: ; 0x25205
 	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
@@ -2347,7 +2347,7 @@ TileData_25205: ; 0x25205
 
 	db $00 ; terminator
 
-TileData_25232: ; 0x25232
+ProgressBarTileData_MeowthBonus_GameBoy_10_1: ; 0x25232
 	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
@@ -2381,7 +2381,7 @@ TileData_25232: ; 0x25232
 
 	db $00 ; terminator
 
-TileData_2525f: ; 0x2525f
+ProgressBarTileData_MeowthBonus_GameBoy_11_1: ; 0x2525f
 	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
@@ -2415,7 +2415,7 @@ TileData_2525f: ; 0x2525f
 
 	db $00 ; terminator
 
-TileData_2528c: ; 0x2528c
+ProgressBarTileData_MeowthBonus_GameBoy_12_1: ; 0x2528c
 	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
@@ -2449,7 +2449,7 @@ TileData_2528c: ; 0x2528c
 
 	db $00 ; terminator
 
-TileData_252b9: ; 0x252b9
+ProgressBarTileData_MeowthBonus_GameBoy_13_1: ; 0x252b9
 	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
@@ -2483,7 +2483,7 @@ TileData_252b9: ; 0x252b9
 
 	db $00 ; terminator
 
-TileData_252e6: ; 0x252e6
+ProgressBarTileData_MeowthBonus_GameBoy_14_1: ; 0x252e6
 	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
@@ -2517,7 +2517,7 @@ TileData_252e6: ; 0x252e6
 
 	db $00 ; terminator
 
-TileData_25313: ; 0x25313
+ProgressBarTileData_MeowthBonus_GameBoy_15_1: ; 0x25313
 	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
@@ -2551,7 +2551,7 @@ TileData_25313: ; 0x25313
 
 	db $00 ; terminator
 
-TileData_25340: ; 0x25340
+ProgressBarTileData_MeowthBonus_GameBoy_16_1: ; 0x25340
 	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
@@ -2585,7 +2585,7 @@ TileData_25340: ; 0x25340
 
 	db $00 ; terminator
 
-TileData_2536d: ; 0x2536d
+ProgressBarTileData_MeowthBonus_GameBoy_17_1: ; 0x2536d
 	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
@@ -2619,7 +2619,7 @@ TileData_2536d: ; 0x2536d
 
 	db $00 ; terminator
 
-TileData_2539a: ; 0x2539a
+ProgressBarTileData_MeowthBonus_GameBoy_18_1: ; 0x2539a
 	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
@@ -2653,7 +2653,7 @@ TileData_2539a: ; 0x2539a
 
 	db $00 ; terminator
 
-TileData_253c7: ; 0x253c7
+ProgressBarTileData_MeowthBonus_GameBoy_19_1: ; 0x253c7
 	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
@@ -2687,7 +2687,7 @@ TileData_253c7: ; 0x253c7
 
 	db $00 ; terminator
 
-TileData_253f4: ; 0x253f4
+ProgressBarTileData_MeowthBonus_GameBoy_20_1: ; 0x253f4
 	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
@@ -2722,113 +2722,113 @@ TileData_253f4: ; 0x253f4
 	db $00 ; terminator
 
 ProgressBarTileDataPointers_MeowthBonus_GameBoyColor: ; 0x25421
-	dw TileData_2544b
-	dw TileData_2544e
-	dw TileData_25451
-	dw TileData_25454
-	dw TileData_25457
-	dw TileData_2545a
-	dw TileData_2545d
-	dw TileData_25460
-	dw TileData_25463
-	dw TileData_25466
-	dw TileData_25469
-	dw TileData_2546c
-	dw TileData_2546f
-	dw TileData_25472
-	dw TileData_25475
-	dw TileData_25478
-	dw TileData_2547b
-	dw TileData_2547e
-	dw TileData_25481
-	dw TileData_25484
-	dw TileData_25487
+	dw ProgressBarTileData_MeowthBonus_GameBoyColor_0
+	dw ProgressBarTileData_MeowthBonus_GameBoyColor_1
+	dw ProgressBarTileData_MeowthBonus_GameBoyColor_2
+	dw ProgressBarTileData_MeowthBonus_GameBoyColor_3
+	dw ProgressBarTileData_MeowthBonus_GameBoyColor_4
+	dw ProgressBarTileData_MeowthBonus_GameBoyColor_5
+	dw ProgressBarTileData_MeowthBonus_GameBoyColor_6
+	dw ProgressBarTileData_MeowthBonus_GameBoyColor_7
+	dw ProgressBarTileData_MeowthBonus_GameBoyColor_8
+	dw ProgressBarTileData_MeowthBonus_GameBoyColor_9
+	dw ProgressBarTileData_MeowthBonus_GameBoyColor_10
+	dw ProgressBarTileData_MeowthBonus_GameBoyColor_11
+	dw ProgressBarTileData_MeowthBonus_GameBoyColor_12
+	dw ProgressBarTileData_MeowthBonus_GameBoyColor_13
+	dw ProgressBarTileData_MeowthBonus_GameBoyColor_14
+	dw ProgressBarTileData_MeowthBonus_GameBoyColor_15
+	dw ProgressBarTileData_MeowthBonus_GameBoyColor_16
+	dw ProgressBarTileData_MeowthBonus_GameBoyColor_17
+	dw ProgressBarTileData_MeowthBonus_GameBoyColor_18
+	dw ProgressBarTileData_MeowthBonus_GameBoyColor_19
+	dw ProgressBarTileData_MeowthBonus_GameBoyColor_20
 
-TileData_2544b: ; 0x2544b
+ProgressBarTileData_MeowthBonus_GameBoyColor_0: ; 0x2544b
 	db $01
-	dw TileData_2548a
+	dw ProgressBarTileData_MeowthBonus_GameBoyColor_0_1
 
-TileData_2544e: ; 0x2544e
+ProgressBarTileData_MeowthBonus_GameBoyColor_1: ; 0x2544e
 	db $01
-	dw TileData_254b7
+	dw ProgressBarTileData_MeowthBonus_GameBoyColor_1_1
 
-TileData_25451: ; 0x25451
+ProgressBarTileData_MeowthBonus_GameBoyColor_2: ; 0x25451
 	db $01
-	dw TileData_254e4
+	dw ProgressBarTileData_MeowthBonus_GameBoyColor_2_1
 
-TileData_25454: ; 0x25454
+ProgressBarTileData_MeowthBonus_GameBoyColor_3: ; 0x25454
 	db $01
-	dw TileData_25511
+	dw ProgressBarTileData_MeowthBonus_GameBoyColor_3_1
 
-TileData_25457: ; 0x25457
+ProgressBarTileData_MeowthBonus_GameBoyColor_4: ; 0x25457
 	db $01
-	dw TileData_2553e
+	dw ProgressBarTileData_MeowthBonus_GameBoyColor_4_1
 
-TileData_2545a: ; 0x2545a
+ProgressBarTileData_MeowthBonus_GameBoyColor_5: ; 0x2545a
 	db $01
-	dw TileData_2556b
+	dw ProgressBarTileData_MeowthBonus_GameBoyColor_5_1
 
-TileData_2545d: ; 0x2545d
+ProgressBarTileData_MeowthBonus_GameBoyColor_6: ; 0x2545d
 	db $01
-	dw TileData_25598
+	dw ProgressBarTileData_MeowthBonus_GameBoyColor_6_1
 
-TileData_25460: ; 0x25460
+ProgressBarTileData_MeowthBonus_GameBoyColor_7: ; 0x25460
 	db $01
-	dw TileData_255c5
+	dw ProgressBarTileData_MeowthBonus_GameBoyColor_7_1
 
-TileData_25463: ; 0x25463
+ProgressBarTileData_MeowthBonus_GameBoyColor_8: ; 0x25463
 	db $01
-	dw TileData_255f2
+	dw ProgressBarTileData_MeowthBonus_GameBoyColor_8_1
 
-TileData_25466: ; 0x25466
+ProgressBarTileData_MeowthBonus_GameBoyColor_9: ; 0x25466
 	db $01
-	dw TileData_2561f
+	dw ProgressBarTileData_MeowthBonus_GameBoyColor_9_1
 
-TileData_25469: ; 0x25469
+ProgressBarTileData_MeowthBonus_GameBoyColor_10: ; 0x25469
 	db $01
-	dw TileData_2564c
+	dw ProgressBarTileData_MeowthBonus_GameBoyColor_10_1
 
-TileData_2546c: ; 0x2546c
+ProgressBarTileData_MeowthBonus_GameBoyColor_11: ; 0x2546c
 	db $01
-	dw TileData_25679
+	dw ProgressBarTileData_MeowthBonus_GameBoyColor_11_1
 
-TileData_2546f: ; 0x2546f
+ProgressBarTileData_MeowthBonus_GameBoyColor_12: ; 0x2546f
 	db $01
-	dw TileData_256a6
+	dw ProgressBarTileData_MeowthBonus_GameBoyColor_12_1
 
-TileData_25472: ; 0x25472
+ProgressBarTileData_MeowthBonus_GameBoyColor_13: ; 0x25472
 	db $01
-	dw TileData_256d3
+	dw ProgressBarTileData_MeowthBonus_GameBoyColor_13_1
 
-TileData_25475: ; 0x25475
+ProgressBarTileData_MeowthBonus_GameBoyColor_14: ; 0x25475
 	db $01
-	dw TileData_25700
+	dw ProgressBarTileData_MeowthBonus_GameBoyColor_14_1
 
-TileData_25478: ; 0x25478
+ProgressBarTileData_MeowthBonus_GameBoyColor_15: ; 0x25478
 	db $01
-	dw TileData_2572d
+	dw ProgressBarTileData_MeowthBonus_GameBoyColor_15_1
 
-TileData_2547b: ; 0x2547b
+ProgressBarTileData_MeowthBonus_GameBoyColor_16: ; 0x2547b
 	db $01
-	dw TileData_2575a
+	dw ProgressBarTileData_MeowthBonus_GameBoyColor_16_1
 
-TileData_2547e: ; 0x2547e
+ProgressBarTileData_MeowthBonus_GameBoyColor_17: ; 0x2547e
 	db $01
-	dw TileData_25787
+	dw ProgressBarTileData_MeowthBonus_GameBoyColor_17_1
 
-TileData_25481: ; 0x25481
+ProgressBarTileData_MeowthBonus_GameBoyColor_18: ; 0x25481
 	db $01
-	dw TileData_257b4
+	dw ProgressBarTileData_MeowthBonus_GameBoyColor_18_1
 
-TileData_25484: ; 0x25484
+ProgressBarTileData_MeowthBonus_GameBoyColor_19: ; 0x25484
 	db $01
-	dw TileData_257e1
+	dw ProgressBarTileData_MeowthBonus_GameBoyColor_19_1
 
-TileData_25487: ; 0x25487
+ProgressBarTileData_MeowthBonus_GameBoyColor_20: ; 0x25487
 	db $01
-	dw TileData_2580e
+	dw ProgressBarTileData_MeowthBonus_GameBoyColor_20_1
 
-TileData_2548a: ; 0x2548a
+ProgressBarTileData_MeowthBonus_GameBoyColor_0_1: ; 0x2548a
 	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
@@ -2862,7 +2862,7 @@ TileData_2548a: ; 0x2548a
 
 	db $00 ; terminator
 
-TileData_254b7: ; 0x254b7
+ProgressBarTileData_MeowthBonus_GameBoyColor_1_1: ; 0x254b7
 	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
@@ -2896,7 +2896,7 @@ TileData_254b7: ; 0x254b7
 
 	db $00 ; terminator
 
-TileData_254e4: ; 0x254e4
+ProgressBarTileData_MeowthBonus_GameBoyColor_2_1: ; 0x254e4
 	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
@@ -2930,7 +2930,7 @@ TileData_254e4: ; 0x254e4
 
 	db $00 ; terminator
 
-TileData_25511: ; 0x25511
+ProgressBarTileData_MeowthBonus_GameBoyColor_3_1: ; 0x25511
 	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
@@ -2964,7 +2964,7 @@ TileData_25511: ; 0x25511
 
 	db $00 ; terminator
 
-TileData_2553e: ; 0x2553e
+ProgressBarTileData_MeowthBonus_GameBoyColor_4_1: ; 0x2553e
 	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
@@ -2998,7 +2998,7 @@ TileData_2553e: ; 0x2553e
 
 	db $00 ; terminator
 
-TileData_2556b: ; 0x2556b
+ProgressBarTileData_MeowthBonus_GameBoyColor_5_1: ; 0x2556b
 	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
@@ -3032,7 +3032,7 @@ TileData_2556b: ; 0x2556b
 
 	db $00 ; terminator
 
-TileData_25598: ; 0x25598
+ProgressBarTileData_MeowthBonus_GameBoyColor_6_1: ; 0x25598
 	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
@@ -3066,7 +3066,7 @@ TileData_25598: ; 0x25598
 
 	db $00 ; terminator
 
-TileData_255c5: ; 0x255c5
+ProgressBarTileData_MeowthBonus_GameBoyColor_7_1: ; 0x255c5
 	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
@@ -3100,7 +3100,7 @@ TileData_255c5: ; 0x255c5
 
 	db $00 ; terminator
 
-TileData_255f2: ; 0x255f2
+ProgressBarTileData_MeowthBonus_GameBoyColor_8_1: ; 0x255f2
 	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
@@ -3134,7 +3134,7 @@ TileData_255f2: ; 0x255f2
 
 	db $00 ; terminator
 
-TileData_2561f: ; 0x2561f
+ProgressBarTileData_MeowthBonus_GameBoyColor_9_1: ; 0x2561f
 	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
@@ -3168,7 +3168,7 @@ TileData_2561f: ; 0x2561f
 
 	db $00 ; terminator
 
-TileData_2564c: ; 0x2564c
+ProgressBarTileData_MeowthBonus_GameBoyColor_10_1: ; 0x2564c
 	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
@@ -3202,7 +3202,7 @@ TileData_2564c: ; 0x2564c
 
 	db $00 ; terminator
 
-TileData_25679: ; 0x25679
+ProgressBarTileData_MeowthBonus_GameBoyColor_11_1: ; 0x25679
 	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
@@ -3236,7 +3236,7 @@ TileData_25679: ; 0x25679
 
 	db $00 ; terminator
 
-TileData_256a6: ; 0x256a6
+ProgressBarTileData_MeowthBonus_GameBoyColor_12_1: ; 0x256a6
 	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
@@ -3270,7 +3270,7 @@ TileData_256a6: ; 0x256a6
 
 	db $00 ; terminator
 
-TileData_256d3: ; 0x256d3
+ProgressBarTileData_MeowthBonus_GameBoyColor_13_1: ; 0x256d3
 	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
@@ -3304,7 +3304,7 @@ TileData_256d3: ; 0x256d3
 
 	db $00 ; terminator
 
-TileData_25700: ; 0x25700
+ProgressBarTileData_MeowthBonus_GameBoyColor_14_1: ; 0x25700
 	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
@@ -3338,7 +3338,7 @@ TileData_25700: ; 0x25700
 
 	db $00 ; terminator
 
-TileData_2572d: ; 0x2572d
+ProgressBarTileData_MeowthBonus_GameBoyColor_15_1: ; 0x2572d
 	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
@@ -3372,7 +3372,7 @@ TileData_2572d: ; 0x2572d
 
 	db $00 ; terminator
 
-TileData_2575a: ; 0x2575a
+ProgressBarTileData_MeowthBonus_GameBoyColor_16_1: ; 0x2575a
 	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
@@ -3406,7 +3406,7 @@ TileData_2575a: ; 0x2575a
 
 	db $00 ; terminator
 
-TileData_25787: ; 0x25787
+ProgressBarTileData_MeowthBonus_GameBoyColor_17_1: ; 0x25787
 	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
@@ -3440,7 +3440,7 @@ TileData_25787: ; 0x25787
 
 	db $00 ; terminator
 
-TileData_257b4: ; 0x257b4
+ProgressBarTileData_MeowthBonus_GameBoyColor_18_1: ; 0x257b4
 	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
@@ -3474,7 +3474,7 @@ TileData_257b4: ; 0x257b4
 
 	db $00 ; terminator
 
-TileData_257e1: ; 0x257e1
+ProgressBarTileData_MeowthBonus_GameBoyColor_19_1: ; 0x257e1
 	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
@@ -3508,7 +3508,7 @@ TileData_257e1: ; 0x257e1
 
 	db $00 ; terminator
 
-TileData_2580e: ; 0x2580e
+ProgressBarTileData_MeowthBonus_GameBoyColor_20_1: ; 0x2580e
 	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 

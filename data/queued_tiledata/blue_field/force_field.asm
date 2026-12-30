@@ -1,26 +1,26 @@
-TileDataPointers_1f1b5:
-	dw TileData_1f1bd
-	dw TileData_1f1c0
-	dw TileData_1f1c3
-	dw TileData_1f1c6
+ForceFieldTileDataPointers_GameBoy:
+	dw ForceFieldTileData_GameBoy_0
+	dw ForceFieldTileData_GameBoy_1
+	dw ForceFieldTileData_GameBoy_2
+	dw ForceFieldTileData_GameBoy_3
 
-TileData_1f1bd: ; 0x1f1bd
+ForceFieldTileData_GameBoy_0: ; 0x1f1bd
 	db $01
-	dw TileData_1f1c9
+	dw ForceFieldTileData_GameBoy_0_1
 
-TileData_1f1c0: ; 0x1f1c0
+ForceFieldTileData_GameBoy_1: ; 0x1f1c0
 	db $01
-	dw TileData_1f1d7
+	dw ForceFieldTileData_GameBoy_1_1
 
-TileData_1f1c3: ; 0x1f1c3
+ForceFieldTileData_GameBoy_2: ; 0x1f1c3
 	db $01
-	dw TileData_1f1e5
+	dw ForceFieldTileData_GameBoy_2_1
 
-TileData_1f1c6: ; 0x1f1c6
+ForceFieldTileData_GameBoy_3: ; 0x1f1c6
 	db $01
-	dw TileData_1f1f3
+	dw ForceFieldTileData_GameBoy_3_1
 
-TileData_1f1c9: ; 0x1f1c9
+ForceFieldTileData_GameBoy_0_1: ; 0x1f1c9
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
 
@@ -34,7 +34,7 @@ TileData_1f1c9: ; 0x1f1c9
 
 	db $00 ; terminator
 
-TileData_1f1d7: ; 0x1f1d7
+ForceFieldTileData_GameBoy_1_1: ; 0x1f1d7
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
 
@@ -48,7 +48,7 @@ TileData_1f1d7: ; 0x1f1d7
 
 	db $00 ; terminator
 
-TileData_1f1e5: ; 0x1f1e5
+ForceFieldTileData_GameBoy_2_1: ; 0x1f1e5
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
 
@@ -62,7 +62,7 @@ TileData_1f1e5: ; 0x1f1e5
 
 	db $00 ; terminator
 
-TileData_1f1f3: ; 0x1f1f3
+ForceFieldTileData_GameBoy_3_1: ; 0x1f1f3
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
 
@@ -76,29 +76,29 @@ TileData_1f1f3: ; 0x1f1f3
 
 	db $00 ; terminator
 
-TileDataPointers_1f201:
-	dw TileData_1f209
-	dw TileData_1f20c
-	dw TileData_1f20f
-	dw TileData_1f212
+ForceFieldTileDataPointers_GameBoyColor:
+	dw ForceFieldTileData_GameBoyColor_0
+	dw ForceFieldTileData_GameBoyColor_1
+	dw ForceFieldTileData_GameBoyColor_2
+	dw ForceFieldTileData_GameBoyColor_3
 
-TileData_1f209: ; 0x1f209
+ForceFieldTileData_GameBoyColor_0: ; 0x1f209
 	db $01
-	dw TileData_1f215
+	dw ForceFieldTileData_GameBoyColor_0_1
 
-TileData_1f20c: ; 0x1f20c
+ForceFieldTileData_GameBoyColor_1: ; 0x1f20c
 	db $01
-	dw TileData_1f228
+	dw ForceFieldTileData_GameBoyColor_1_1
 
-TileData_1f20f: ; 0x1f20f
+ForceFieldTileData_GameBoyColor_2: ; 0x1f20f
 	db $01
-	dw TileData_1f23b
+	dw ForceFieldTileData_GameBoyColor_2_1
 
-TileData_1f212: ; 0x1f212
+ForceFieldTileData_GameBoyColor_3: ; 0x1f212
 	db $01
-	dw TileData_1f24e
+	dw ForceFieldTileData_GameBoyColor_3_1
 
-TileData_1f215: ; 0x1f215
+ForceFieldTileData_GameBoyColor_0_1: ; 0x1f215
 	dw LoadQueuedTileIds
 	db $06 ; total number of tiles
 
@@ -116,7 +116,7 @@ TileData_1f215: ; 0x1f215
 
 	db $00 ; terminator
 
-TileData_1f228: ; 0x1f228
+ForceFieldTileData_GameBoyColor_1_1: ; 0x1f228
 	dw LoadQueuedTileIds
 	db $06 ; total number of tiles
 
@@ -134,7 +134,7 @@ TileData_1f228: ; 0x1f228
 
 	db $00 ; terminator
 
-TileData_1f23b: ; 0x1f23b
+ForceFieldTileData_GameBoyColor_2_1: ; 0x1f23b
 	dw LoadQueuedTileIds
 	db $06 ; total number of tiles
 
@@ -152,7 +152,7 @@ TileData_1f23b: ; 0x1f23b
 
 	db $00 ; terminator
 
-TileData_1f24e: ; 0x1f24e
+ForceFieldTileData_GameBoyColor_3_1: ; 0x1f24e
 	dw LoadQueuedTileIds
 	db $06 ; total number of tiles
 

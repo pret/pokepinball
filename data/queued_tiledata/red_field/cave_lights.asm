@@ -1,16 +1,16 @@
-TileDataPointers_152dd:
-	dw TileData_152ed
-	dw TileData_152f3
-	dw TileData_152f9
-	dw TileData_152ff
+CAVELightTileDataPointers_RedField_GameBoy_On:
+	dw CAVELightTileData_RedField_GameBoy_On_0
+	dw CAVELightTileData_RedField_GameBoy_On_1
+	dw CAVELightTileData_RedField_GameBoy_On_2
+	dw CAVELightTileData_RedField_GameBoy_On_3
 
-TileDataPointers_152e5:
-	dw TileData_15305
-	dw TileData_1530b
-	dw TileData_15311
-	dw TileData_15317
+CAVELightTileDataPointers_RedField_GameBoy_Off:
+	dw CAVELightTileData_RedField_GameBoy_Off_0
+	dw CAVELightTileData_RedField_GameBoy_Off_1
+	dw CAVELightTileData_RedField_GameBoy_Off_2
+	dw CAVELightTileData_RedField_GameBoy_Off_3
 
-TileData_152ed: ; 0x152ed
+CAVELightTileData_RedField_GameBoy_On_0: ; 0x152ed
 	db $01 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -19,7 +19,7 @@ TileData_152ed: ; 0x152ed
 
 	db $00 ; terminator
 
-TileData_152f3: ; 0x152f3
+CAVELightTileData_RedField_GameBoy_On_1: ; 0x152f3
 	db $01 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -28,7 +28,7 @@ TileData_152f3: ; 0x152f3
 
 	db $00 ; terminator
 
-TileData_152f9: ; 0x152f9
+CAVELightTileData_RedField_GameBoy_On_2: ; 0x152f9
 	db $01 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -37,7 +37,7 @@ TileData_152f9: ; 0x152f9
 
 	db $00 ; terminator
 
-TileData_152ff: ; 0x152ff
+CAVELightTileData_RedField_GameBoy_On_3: ; 0x152ff
 	db $01 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -46,7 +46,7 @@ TileData_152ff: ; 0x152ff
 
 	db $00 ; terminator
 
-TileData_15305: ; 0x15305
+CAVELightTileData_RedField_GameBoy_Off_0: ; 0x15305
 	db $01 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -55,7 +55,7 @@ TileData_15305: ; 0x15305
 
 	db $00 ; terminator
 
-TileData_1530b: ; 0x1530b
+CAVELightTileData_RedField_GameBoy_Off_1: ; 0x1530b
 	db $01 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -64,7 +64,7 @@ TileData_1530b: ; 0x1530b
 
 	db $00 ; terminator
 
-TileData_15311: ; 0x15311
+CAVELightTileData_RedField_GameBoy_Off_2: ; 0x15311
 	db $01 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -73,7 +73,7 @@ TileData_15311: ; 0x15311
 
 	db $00 ; terminator
 
-TileData_15317: ; 0x15317
+CAVELightTileData_RedField_GameBoy_Off_3: ; 0x15317
 	db $01 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -82,19 +82,19 @@ TileData_15317: ; 0x15317
 
 	db $00 ; terminator
 
-TileDataPointers_1531d:
-	dw TileData_1532d
-	dw TileData_15333
-	dw TileData_15339
-	dw TileData_1533f
+CAVELightTileDataPointers_RedField_GameBoyColor_On:
+	dw CAVELightTileData_RedField_GameBoyColor_On_0
+	dw CAVELightTileData_RedField_GameBoyColor_On_1
+	dw CAVELightTileData_RedField_GameBoyColor_On_2
+	dw CAVELightTileData_RedField_GameBoyColor_On_3
 
-TileDataPointers_15325:
-	dw TileData_15345
-	dw TileData_1534b
-	dw TileData_15351
-	dw TileData_15357
+CAVELightTileDataPointers_RedField_GameBoyColor_Off:
+	dw CAVELightTileData_RedField_GameBoyColor_Off_0
+	dw CAVELightTileData_RedField_GameBoyColor_Off_1
+	dw CAVELightTileData_RedField_GameBoyColor_Off_2
+	dw CAVELightTileData_RedField_GameBoyColor_Off_3
 
-TileData_1532d: ; 0x1532d
+CAVELightTileData_RedField_GameBoyColor_On_0: ; 0x1532d
 	db $01 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -103,7 +103,7 @@ TileData_1532d: ; 0x1532d
 
 	db $00 ; terminator
 
-TileData_15333: ; 0x15333
+CAVELightTileData_RedField_GameBoyColor_On_1: ; 0x15333
 	db $01 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -112,7 +112,7 @@ TileData_15333: ; 0x15333
 
 	db $00 ; terminator
 
-TileData_15339: ; 0x15339
+CAVELightTileData_RedField_GameBoyColor_On_2: ; 0x15339
 	db $01 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -121,7 +121,7 @@ TileData_15339: ; 0x15339
 
 	db $00 ; terminator
 
-TileData_1533f: ; 0x1533f
+CAVELightTileData_RedField_GameBoyColor_On_3: ; 0x1533f
 	db $01 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -130,7 +130,7 @@ TileData_1533f: ; 0x1533f
 
 	db $00 ; terminator
 
-TileData_15345: ; 0x15345
+CAVELightTileData_RedField_GameBoyColor_Off_0: ; 0x15345
 	db $01 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -139,7 +139,7 @@ TileData_15345: ; 0x15345
 
 	db $00 ; terminator
 
-TileData_1534b: ; 0x1534b
+CAVELightTileData_RedField_GameBoyColor_Off_1: ; 0x1534b
 	db $01 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -148,7 +148,7 @@ TileData_1534b: ; 0x1534b
 
 	db $00 ; terminator
 
-TileData_15351: ; 0x15351
+CAVELightTileData_RedField_GameBoyColor_Off_2: ; 0x15351
 	db $01 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -157,7 +157,7 @@ TileData_15351: ; 0x15351
 
 	db $00 ; terminator
 
-TileData_15357: ; 0x15357
+CAVELightTileData_RedField_GameBoyColor_Off_3: ; 0x15357
 	db $01 ; total number of tiles
 
 	db $01 ; number of tiles

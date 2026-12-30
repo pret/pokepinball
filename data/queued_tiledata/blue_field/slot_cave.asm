@@ -1,28 +1,28 @@
-TileDataPointers_1e91e:
-	dw TileData_1e926
-	dw TileData_1e929
-	dw TileData_1e92c
-	dw TileData_1e931
+SlotCaveCoverTileDataPointers_BlueField_GameBoy:
+	dw SlotCaveCoverTileData_BlueField_GameBoy_Top_Closed
+	dw SlotCaveCoverTileData_BlueField_GameBoy_Top_Open
+	dw SlotCaveCoverTileData_BlueField_GameBoy_Bottom_Closed
+	dw SlotCaveCoverTileData_BlueField_GameBoy_Bottom_Open
 
-TileData_1e926: ; 0x1e926
+SlotCaveCoverTileData_BlueField_GameBoy_Top_Closed: ; 0x1e926
 	db $01
-	dw TileData_1e936
+	dw SlotCaveCoverTileData_BlueField_GameBoy_Top_Closed_1
 
-TileData_1e929: ; 0x1e929
+SlotCaveCoverTileData_BlueField_GameBoy_Top_Open: ; 0x1e929
 	db $01
-	dw TileData_1e93f
+	dw SlotCaveCoverTileData_BlueField_GameBoy_Top_Open_1
 
-TileData_1e92c: ; 0x1e92c
+SlotCaveCoverTileData_BlueField_GameBoy_Bottom_Closed: ; 0x1e92c
 	db $02
-	dw TileData_1e948
-	dw TileData_1e952
+	dw SlotCaveCoverTileData_BlueField_GameBoy_Bottom_Closed_1
+	dw SlotCaveCoverTileData_BlueField_GameBoy_Bottom_Closed_2
 
-TileData_1e931: ; 0x1e931
+SlotCaveCoverTileData_BlueField_GameBoy_Bottom_Open: ; 0x1e931
 	db $02
-	dw TileData_1e95c
-	dw TileData_1e966
+	dw SlotCaveCoverTileData_BlueField_GameBoy_Bottom_Open_1
+	dw SlotCaveCoverTileData_BlueField_GameBoy_Bottom_Open_2
 
-TileData_1e936: ; 0x1e936
+SlotCaveCoverTileData_BlueField_GameBoy_Top_Closed_1: ; 0x1e936
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -32,7 +32,7 @@ TileData_1e936: ; 0x1e936
 
 	db $00 ; terminator
 
-TileData_1e93f: ; 0x1e93f
+SlotCaveCoverTileData_BlueField_GameBoy_Top_Open_1: ; 0x1e93f
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -42,7 +42,7 @@ TileData_1e93f: ; 0x1e93f
 
 	db $00 ; terminator
 
-TileData_1e948: ; 0x1e948
+SlotCaveCoverTileData_BlueField_GameBoy_Bottom_Closed_1: ; 0x1e948
 	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesBG tile $1F
@@ -50,7 +50,7 @@ TileData_1e948: ; 0x1e948
 	db Bank(StageBlueFieldBottomBaseGameBoyGfx)
 	db $00
 
-TileData_1e952: ; 0x1e952
+SlotCaveCoverTileData_BlueField_GameBoy_Bottom_Closed_2: ; 0x1e952
 	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesBG tile $21
@@ -58,7 +58,7 @@ TileData_1e952: ; 0x1e952
 	db Bank(StageBlueFieldBottomBaseGameBoyGfx)
 	db $00
 
-TileData_1e95c: ; 0x1e95c
+SlotCaveCoverTileData_BlueField_GameBoy_Bottom_Open_1: ; 0x1e95c
 	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesBG tile $1F
@@ -66,7 +66,7 @@ TileData_1e95c: ; 0x1e95c
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileData_1e966: ; 0x1e966
+SlotCaveCoverTileData_BlueField_GameBoy_Bottom_Open_2: ; 0x1e966
 	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesBG tile $21
@@ -74,30 +74,30 @@ TileData_1e966: ; 0x1e966
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-TileDataPointers_1e970:
-	dw TileData_1e978
-	dw TileData_1e97d
-	dw TileData_1e980
-	dw TileData_1e983
+SlotCaveCoverTileDataPointers_BlueField_GameBoyColor:
+	dw SlotCaveCoverTileData_BlueField_GameBoyColor_Top_Closed
+	dw SlotCaveCoverTileData_BlueField_GameBoyColor_Top_Open
+	dw SlotCaveCoverTileData_BlueField_GameBoyColor_Bottom_Closed
+	dw SlotCaveCoverTileData_BlueField_GameBoyColor_Bottom_Open
 
-TileData_1e978: ; 0x1e978
+SlotCaveCoverTileData_BlueField_GameBoyColor_Top_Closed: ; 0x1e978
 	db $02
-	dw TileData_1e986
-	dw TileData_1e98F
+	dw SlotCaveCoverTileData_BlueField_GameBoyColor_Top_Closed_1
+	dw SlotCaveCoverTileData_BlueField_GameBoyColor_Top_Closed_2
 
-TileData_1e97d: ; 0x1e97d
+SlotCaveCoverTileData_BlueField_GameBoyColor_Top_Open: ; 0x1e97d
 	db $01
-	dw TileData_1e99b
+	dw SlotCaveCoverTileData_BlueField_GameBoyColor_Top_Open_1
 
-TileData_1e980: ; 0x1e980
+SlotCaveCoverTileData_BlueField_GameBoyColor_Bottom_Closed: ; 0x1e980
 	db $01
-	dw TileData_1e9a4
+	dw SlotCaveCoverTileData_BlueField_GameBoyColor_Bottom_Closed_1
 
-TileData_1e983: ; 0x1e983
+SlotCaveCoverTileData_BlueField_GameBoyColor_Bottom_Open: ; 0x1e983
 	db $01
-	dw TileData_1e9b2
+	dw SlotCaveCoverTileData_BlueField_GameBoyColor_Bottom_Open_1
 
-TileData_1e986: ; 0x1e986
+SlotCaveCoverTileData_BlueField_GameBoyColor_Top_Closed_1: ; 0x1e986
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -107,7 +107,7 @@ TileData_1e986: ; 0x1e986
 
 	db $00 ; terminator
 
-TileData_1e98F: ; 0x1e98F
+SlotCaveCoverTileData_BlueField_GameBoyColor_Top_Closed_2: ; 0x1e98F
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -121,7 +121,7 @@ TileData_1e98F: ; 0x1e98F
 
 	db $00 ; terminator
 
-TileData_1e99b: ; 0x1e99b
+SlotCaveCoverTileData_BlueField_GameBoyColor_Top_Open_1: ; 0x1e99b
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -131,7 +131,7 @@ TileData_1e99b: ; 0x1e99b
 
 	db $00 ; terminator
 
-TileData_1e9a4: ; 0x1e9a4
+SlotCaveCoverTileData_BlueField_GameBoyColor_Bottom_Closed_1: ; 0x1e9a4
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
 
@@ -145,7 +145,7 @@ TileData_1e9a4: ; 0x1e9a4
 
 	db $00 ; terminator
 
-TileData_1e9b2: ; 0x1e9b2
+SlotCaveCoverTileData_BlueField_GameBoyColor_Bottom_Open_1: ; 0x1e9b2
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
 

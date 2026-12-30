@@ -510,17 +510,17 @@ UpdateSpinnerChargeGraphics_BlueField: ; 0x1cb43
 	ld c, a
 	sla c
 	ld b, $0
-	ld hl, TileDataPointers_1cb60
+	ld hl, SpinnerChargeTileDataPointers_BlueField_GameBoy
 	ldh a, [hGameBoyColorFlag]
 	and a
 	jr z, .asm_1cb56
-	ld hl, TileDataPointers_1cd10
+	ld hl, SpinnerChargeTileDataPointers_BlueField_GameBoyColor
 .asm_1cb56
 	add hl, bc
 	ld a, [hli]
 	ld h, [hl]
 	ld l, a
-	ld a, Bank(TileDataPointers_1cb60)
+	ld a, Bank(SpinnerChargeTileDataPointers_BlueField_GameBoy)
 	call QueueGraphicsToLoad
 	ret
 
@@ -566,17 +566,17 @@ QueueBumperGraphics_BlueField: ; 0x1ce7a
 	sla a
 	ld c, a
 	ld b, $0
-	ld hl, TileDataPointers_1ceca
+	ld hl, BumperTileDataPointers_BlueField_GameBoy
 	ldh a, [hGameBoyColorFlag]
 	and a
 	jr z, .asm_1ce8a
-	ld hl, TileDataPointers_1cf3a
+	ld hl, BumperTileDataPointers_BlueField_GameBoyColor
 .asm_1ce8a
 	add hl, bc
 	ld a, [hli]
 	ld h, [hl]
 	ld l, a
-	ld a, Bank(TileDataPointers_1ceca)
+	ld a, Bank(BumperTileDataPointers_BlueField_GameBoy)
 	call QueueGraphicsToLoad
 	ret
 
@@ -1827,11 +1827,11 @@ _QueuePsyduckOrPoliwagGraphics: ; 0x1de4b
 	sla a
 	ld c, a
 	ld b, $0
-	ld hl, TileDataPointers_1df66
+	ld hl, PsyduckOrPoliwagTileDataPointers_GameBoy
 	ldh a, [hGameBoyColorFlag]
 	and a
 	jr z, .gameboyColor
-	ld hl, TileDataPointers_1e00f
+	ld hl, PsyduckOrPoliwagTileDataPointers_GameBoyColor
 .gameboyColor
 	add hl, bc
 	ld a, [hli]
@@ -1839,7 +1839,7 @@ _QueuePsyduckOrPoliwagGraphics: ; 0x1de4b
 	ld l, a
 	or h
 	ret z
-	ld a, Bank(TileDataPointers_1df66)
+	ld a, Bank(PsyduckOrPoliwagTileDataPointers_GameBoy)
 	call QueueGraphicsToLoad
 	ret
 
@@ -1853,11 +1853,11 @@ QueuePsyduckOrPoliwagNumberGraphics: ; 0x1de6f
 	sla a
 	ld c, a
 	ld b, $0
-	ld hl, TileDataPointers_1e0a4
+	ld hl, PsyduckOrPoliwagNumberTileDataPointers_GameBoy
 	ldh a, [hGameBoyColorFlag]
 	and a
 	jr z, .asm_1de87
-	ld hl, TileDataPointers_1e1d6
+	ld hl, PsyduckOrPoliwagNumberTileDataPointers_GameBoyColor
 .asm_1de87
 	add hl, bc
 	ld a, [hli]
@@ -1865,7 +1865,7 @@ QueuePsyduckOrPoliwagNumberGraphics: ; 0x1de6f
 	ld l, a
 	or h
 	ret z
-	ld a, Bank(TileDataPointers_1e0a4)
+	ld a, Bank(PsyduckOrPoliwagNumberTileDataPointers_GameBoy)
 	call QueueGraphicsToLoad
 	ret
 
@@ -2149,22 +2149,22 @@ QueuePinballUpgradeTriggerGraphics_BlueField: ; 0x1e484
 	ldh a, [hGameBoyColorFlag]
 	and a
 	jr nz, .toggledOnGameboy
-	ld hl, TileDataPointers_1e520
+	ld hl, PinballUpgradeTriggerTileDataPointers_BlueField_GameBoy_On
 	jr .load
 
 .toggledOnGameboy
-	ld hl, TileDataPointers_1e556
+	ld hl, PinballUpgradeTriggerTileDataPointers_BlueField_GameBoyColor_On
 	jr .load
 
 .toggledOff
 	ldh a, [hGameBoyColorFlag]
 	and a
 	jr nz, .toggledOffGameboy
-	ld hl, TileDataPointers_1e526
+	ld hl, PinballUpgradeTriggerTileDataPointers_BlueField_GameBoy_Off
 	jr .load
 
 .toggledOffGameboy
-	ld hl, TileDataPointers_1e55c
+	ld hl, PinballUpgradeTriggerTileDataPointers_BlueField_GameBoyColor_Off
 .load
 	push bc
 	dec b
@@ -2175,7 +2175,7 @@ QueuePinballUpgradeTriggerGraphics_BlueField: ; 0x1e484
 	ld c, [hl]
 	inc hl
 	ld b, [hl]
-	ld a, Bank(TileDataPointers_1e520)
+	ld a, Bank(PinballUpgradeTriggerTileDataPointers_BlueField_GameBoy_On)
 	ld de, LoadQueuedTileIds
 	call QueueGraphicsToLoadWithFunc
 	pop bc
@@ -2376,22 +2376,22 @@ QueueCAVELightGraphics_BlueField: ; 0x1e636
 	ldh a, [hGameBoyColorFlag]
 	and a
 	jr nz, .toggledOnGameboy
-	ld hl, TileDataPointers_1e6d7
+	ld hl, CAVELightTileDataPointers_BlueField_GameBoy_On
 	jr .load
 
 .toggledOnGameboy
-	ld hl, TileDataPointers_1e717
+	ld hl, CAVELightTileDataPointers_BlueField_GameBoyColor_On
 	jr .load
 
 .toggledOff
 	ldh a, [hGameBoyColorFlag]
 	and a
 	jr nz, .toggledOffGameboy
-	ld hl, TileDataPointers_1e6df
+	ld hl, CAVELightTileDataPointers_BlueField_GameBoy_Off
 	jr .load
 
 .toggledOffGameboy
-	ld hl, TileDataPointers_1e71f
+	ld hl, CAVELightTileDataPointers_BlueField_GameBoyColor_Off
 .load
 	push bc
 	dec b
@@ -2402,7 +2402,7 @@ QueueCAVELightGraphics_BlueField: ; 0x1e636
 	ld c, [hl]
 	inc hl
 	ld b, [hl]
-	ld a, Bank(TileDataPointers_1e6d7)
+	ld a, Bank(CAVELightTileDataPointers_BlueField_GameBoy_On)
 	ld de, LoadQueuedTileIds
 	call QueueGraphicsToLoadWithFunc
 	pop bc
@@ -2695,11 +2695,11 @@ QueueSlotCaveCoverGraphics_BlueField: ; 0x1e8f6
 	sla a
 	ld c, a
 	ld b, $0
-	ld hl, TileDataPointers_1e91e
+	ld hl, SlotCaveCoverTileDataPointers_BlueField_GameBoy
 	ldh a, [hGameBoyColorFlag]
 	and a
 	jr z, .asm_1e912
-	ld hl, TileDataPointers_1e970
+	ld hl, SlotCaveCoverTileDataPointers_BlueField_GameBoyColor
 .asm_1e912
 	add hl, bc
 	ld a, [hli]
@@ -2707,7 +2707,7 @@ QueueSlotCaveCoverGraphics_BlueField: ; 0x1e8f6
 	ld l, a
 	or h
 	ret z
-	ld a, Bank(TileDataPointers_1e91e)
+	ld a, Bank(SlotCaveCoverTileDataPointers_BlueField_GameBoy)
 	call QueueGraphicsToLoad
 	ret
 
@@ -2968,11 +2968,11 @@ UpdateArrowIndicators_BlueField: ; 0x1ead4
 QueueArrowIndicatorGraphics_BlueStage: ; 0x1eb41
 	push af
 	sla c
-	ld hl, TileDataPointers_1eb61
+	ld hl, ArrowIndicatorTileDataPointers_BlueField_GameBoy
 	ldh a, [hGameBoyColorFlag]
 	and a
 	jr z, .gameboy
-	ld hl, TileDataPointers_1ed51
+	ld hl, ArrowIndicatorTileDataPointers_BlueField_GameBoyColor
 .gameboy
 	add hl, bc
 	ld a, [hli]
@@ -2985,7 +2985,7 @@ QueueArrowIndicatorGraphics_BlueStage: ; 0x1eb41
 	ld a, [hli]
 	ld h, [hl]
 	ld l, a
-	ld a, Bank(TileDataPointers_1eb61)
+	ld a, Bank(ArrowIndicatorTileDataPointers_BlueField_GameBoy)
 	call QueueGraphicsToLoad
 	ret
 
@@ -3441,11 +3441,11 @@ UpdateForceFieldGraphics: ; 0x1f18a
 	sla a
 	ld c, a
 	ld b, $0
-	ld hl, TileDataPointers_1f1b5
+	ld hl, ForceFieldTileDataPointers_GameBoy
 	ldh a, [hGameBoyColorFlag]
 	and a
 	jr z, .gameboy
-	ld hl, TileDataPointers_1f201
+	ld hl, ForceFieldTileDataPointers_GameBoyColor
 .gameboy
 	add hl, bc
 	ld a, [hli]
@@ -3453,7 +3453,7 @@ UpdateForceFieldGraphics: ; 0x1f18a
 	ld l, a
 	or h
 	ret z
-	ld a, Bank(TileDataPointers_1f1b5)
+	ld a, Bank(ForceFieldTileDataPointers_GameBoy)
 	call QueueGraphicsToLoad
 	ld a, $0
 	ld [wBlueStageForceFieldGfxNeedsLoading], a
@@ -3473,13 +3473,13 @@ QueuePokeballsGraphics_BlueField: ; 0x1f265
 	sla a
 	ld c, a
 	ld b, $0
-	ld hl, TileDataPointers_1f2b9
+	ld hl, PokeballsTileDataPointers_BlueField
 	add hl, bc
 	ld a, [hli]
 	ld c, a
 	ld a, [hli]
 	ld b, a
-	ld a, Bank(TileDataPointers_1f2b9)
+	ld a, Bank(PokeballsTileDataPointers_BlueField)
 	ld de, LoadQueuedTileIds
 	call QueueGraphicsToLoadWithFunc
 	ret

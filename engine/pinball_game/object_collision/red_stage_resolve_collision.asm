@@ -515,11 +515,11 @@ _QueueDiglettGraphics: ; 0x149d9
 	sla a
 	ld c, a
 	ld b, $0
-	ld hl, TileListDataPointers_14a11
+	ld hl, DiglettTileDataPointers_RedField_GameBoy
 	ldh a, [hGameBoyColorFlag]
 	and a
 	jr z, .asm_149e9
-	ld hl, TileListDataPointers_14a83
+	ld hl, DiglettTileDataPointers_RedField_GameBoyColor
 .asm_149e9
 	add hl, bc
 	ld a, [hli]
@@ -527,7 +527,7 @@ _QueueDiglettGraphics: ; 0x149d9
 	ld l, a
 	or h
 	ret z
-	ld a, BANK(TileListDataPointers_14a11)
+	ld a, BANK(DiglettTileDataPointers_RedField_GameBoy)
 	call QueueGraphicsToLoad
 	ret
 
@@ -535,11 +535,11 @@ QueueDiglettNumberGraphics: ; 0x149f5
 	sla a
 	ld c, a
 	ld b, $0
-	ld hl, Data_14af5
+	ld hl, DiglettNumberTileDataPointers_RedField_GameBoy
 	ldh a, [hGameBoyColorFlag]
 	and a
 	jr z, .asm_14a05
-	ld hl, TileListDataPointers_14c8d
+	ld hl, DiglettNumberTileDataPointers_RedField_GameBoyColor
 .asm_14a05
 	add hl, bc
 	ld a, [hli]
@@ -547,7 +547,7 @@ QueueDiglettNumberGraphics: ; 0x149f5
 	ld l, a
 	or h
 	ret z
-	ld a, BANK(Data_14af5)
+	ld a, BANK(DiglettNumberTileDataPointers_RedField_GameBoy)
 	call QueueGraphicsToLoad
 	ret
 
@@ -725,17 +725,17 @@ UpdateSpinnerChargeGraphics_RedField: ; 0x14ece
 	ld c, a
 	sla c
 	ld b, $0
-	ld hl, TileDataPointers_14eeb
+	ld hl, SpinnerChargeTileDataPointers_RedField_GameBoy
 	ldh a, [hGameBoyColorFlag]
 	and a
 	jr z, .asm_14ee1
-	ld hl, TileDataPointers_1509b
+	ld hl, SpinnerChargeTileDataPointers_RedField_GameBoyColor
 .asm_14ee1
 	add hl, bc
 	ld a, [hli]
 	ld h, [hl]
 	ld l, a
-	ld a, BANK(TileDataPointers_14eeb)
+	ld a, BANK(SpinnerChargeTileDataPointers_RedField_GameBoy)
 	call QueueGraphicsToLoad
 	ret
 
@@ -808,22 +808,22 @@ QueueCAVELightGraphics_RedField: ; 0x1523c
 	ldh a, [hGameBoyColorFlag]
 	and a
 	jr nz, .toggledOnGameboy
-	ld hl, TileDataPointers_152dd
+	ld hl, CAVELightTileDataPointers_RedField_GameBoy_On
 	jr .load
 
 .toggledOnGameboy
-	ld hl, TileDataPointers_1531d
+	ld hl, CAVELightTileDataPointers_RedField_GameBoyColor_On
 	jr .load
 
 .toggledOff
 	ldh a, [hGameBoyColorFlag]
 	and a
 	jr nz, .toggledOffGameboy
-	ld hl, TileDataPointers_152e5
+	ld hl, CAVELightTileDataPointers_RedField_GameBoy_Off
 	jr .load
 
 .toggledOffGameboy
-	ld hl, TileDataPointers_15325
+	ld hl, CAVELightTileDataPointers_RedField_GameBoyColor_Off
 .load
 	push bc
 	dec b
@@ -834,7 +834,7 @@ QueueCAVELightGraphics_RedField: ; 0x1523c
 	ld c, [hl]
 	inc hl
 	ld b, [hl]
-	ld a, Bank(TileDataPointers_152dd)
+	ld a, Bank(CAVELightTileDataPointers_RedField_GameBoy_On)
 	ld de, LoadQueuedTileIds
 	call QueueGraphicsToLoadWithFunc
 	pop bc
@@ -1044,22 +1044,22 @@ QueuePinballUpgradeTriggerGraphics_RedField: ; 0x15465
 	ldh a, [hGameBoyColorFlag]
 	and a
 	jr nz, .toggledOnGameboy
-	ld hl, TileDataPointers_15511
+	ld hl, PinballUpgradeTriggerTileDataPointers_RedField_GameBoy_On
 	jr .load
 
 .toggledOnGameboy
-	ld hl, TileDataPointers_15543
+	ld hl, PinballUpgradeTriggerTileDataPointers_RedField_GameBoyColor_On
 	jr .load
 
 .toggledOff
 	ldh a, [hGameBoyColorFlag]
 	and a
 	jr nz, .toggledOffGameboy
-	ld hl, TileDataPointers_15517
+	ld hl, PinballUpgradeTriggerTileDataPointers_RedField_GameBoy_Off
 	jr .load
 
 .toggledOffGameboy
-	ld hl, TileDataPointers_15549
+	ld hl, PinballUpgradeTriggerTileDataPointers_RedField_GameBoyColor_Off
 .load
 	push bc
 	dec b
@@ -1070,7 +1070,7 @@ QueuePinballUpgradeTriggerGraphics_RedField: ; 0x15465
 	ld c, [hl]
 	inc hl
 	ld b, [hl]
-	ld a, Bank(TileDataPointers_15511)
+	ld a, Bank(PinballUpgradeTriggerTileDataPointers_RedField_GameBoy_On)
 	ld de, LoadQueuedTileIds
 	call QueueGraphicsToLoadWithFunc
 	pop bc
@@ -1500,11 +1500,11 @@ QueueFieldStructureGraphics_RedField: ; 0x159f4
 	or c
 	ld c, a
 	ld b, $0
-	ld hl, TileDataPointers_15a3f
+	ld hl, FieldStructureTileDataPointers_RedField_GameBoy
 	ldh a, [hGameBoyColorFlag]
 	and a
 	jr z, .asm_15a2d
-	ld hl, TileDataPointers_15d05
+	ld hl, FieldStructureTileDataPointers_RedField_GameBoyColor
 .asm_15a2d
 	add hl, bc
 	ld a, [hli]
@@ -1512,7 +1512,7 @@ QueueFieldStructureGraphics_RedField: ; 0x159f4
 	ld l, a
 	or h
 	ret z
-	ld a, Bank(TileDataPointers_15a3f)
+	ld a, Bank(FieldStructureTileDataPointers_RedField_GameBoy)
 	call QueueGraphicsToLoad
 	ld a, [wStageCollisionState]
 	ld [wd7f2], a
@@ -1668,17 +1668,17 @@ QueueBumperGraphics_RedField: ; 0x15fc0
 	sla a
 	ld c, a
 	ld b, $0
-	ld hl, TileDataPointers_16010
+	ld hl, BumperTileDataPointers_RedField_GameBoy
 	ldh a, [hGameBoyColorFlag]
 	and a
 	jr z, .asm_15fd0
-	ld hl, TileData_16080
+	ld hl, BumperTileDataPointers_RedField_GameBoyColor
 .asm_15fd0
 	add hl, bc
 	ld a, [hli]
 	ld h, [hl]
 	ld l, a
-	ld a, Bank(TileDataPointers_16010)
+	ld a, Bank(BumperTileDataPointers_RedField_GameBoy)
 	call QueueGraphicsToLoad
 	ret
 
@@ -2148,11 +2148,11 @@ QueueSlotCaveCoverGraphics_RedField: ; 0x16425
 	sla a
 	ld c, a
 	ld b, $0
-	ld hl, TileDataPointers_1644d
+	ld hl, SlotCaveCoverTileDataPointers_RedField_GameBoy
 	ldh a, [hGameBoyColorFlag]
 	and a
 	jr z, .asm_16441
-	ld hl, TileDataPointers_164a1
+	ld hl, SlotCaveCoverTileDataPointers_RedField_GameBoyColor
 .asm_16441
 	add hl, bc
 	ld a, [hli]
@@ -2160,7 +2160,7 @@ QueueSlotCaveCoverGraphics_RedField: ; 0x16425
 	ld l, a
 	or h
 	ret z
-	ld a, Bank(TileDataPointers_1644d)
+	ld a, Bank(SlotCaveCoverTileDataPointers_RedField_GameBoy)
 	call QueueGraphicsToLoad
 	ret
 
@@ -2590,11 +2590,11 @@ QueueStaryuGraphics_Top: ; 0x16859
 	sla a
 	ld c, a
 	ld b, $0
-	ld hl, TileDataPointers_16899
+	ld hl, StaryuTileDataPointers_Top_GameBoy
 	ldh a, [hGameBoyColorFlag]
 	and a
 	jr z, .asm_1686c
-	ld hl, TileDataPointers_16910
+	ld hl, StaryuTileDataPointers_Top_GameBoyColor
 .asm_1686c
 	add hl, bc
 	ld a, [hli]
@@ -2602,7 +2602,7 @@ QueueStaryuGraphics_Top: ; 0x16859
 	ld l, a
 	or h
 	ret z
-	ld a, Bank(TileDataPointers_16899)
+	ld a, Bank(StaryuTileDataPointers_Top_GameBoy)
 	call QueueGraphicsToLoad
 	ret
 
@@ -2612,11 +2612,11 @@ QueueStaryuGraphics_Bottom: ; 0x16878
 	sla a
 	ld c, a
 	ld b, $0
-	ld hl, TileDataPointers_1695a
+	ld hl, StaryuTileDataPointers_Bottom_GameBoy
 	ldh a, [hGameBoyColorFlag]
 	and a
 	jr z, .asm_1688d
-	ld hl, TileDataPointers_16980
+	ld hl, StaryuTileDataPointers_Bottom_GameBoyColor
 .asm_1688d
 	add hl, bc
 	ld a, [hli]
@@ -2624,7 +2624,7 @@ QueueStaryuGraphics_Bottom: ; 0x16878
 	ld l, a
 	or h
 	ret z
-	ld a, Bank(TileDataPointers_1695a)
+	ld a, Bank(StaryuTileDataPointers_Bottom_GameBoy)
 	call QueueGraphicsToLoad
 	ret
 
@@ -2661,11 +2661,11 @@ UpdateArrowIndicators_RedField: ; 0x169a6
 QueueArrowIndicatorGraphics_RedField: ; 0x169cd
 	push af
 	sla c ;double offset
-	ld hl, TileDataPointers_169ed
+	ld hl, ArrowIndicatorTileDataPointers_RedField_GameBoy
 	ldh a, [hGameBoyColorFlag]
 	and a
 	jr z, .asm_169db
-	ld hl, TileDataPointers_16bef
+	ld hl, ArrowIndicatorTileDataPointers_RedField_GameBoyColor
 .asm_169db
 	add hl, bc ;add offset, load pointer into HL
 	ld a, [hli]
@@ -2678,7 +2678,7 @@ QueueArrowIndicatorGraphics_RedField: ; 0x169cd
 	ld a, [hli]
 	ld h, [hl]
 	ld l, a
-	ld a, Bank(TileDataPointers_169ed)
+	ld a, Bank(ArrowIndicatorTileDataPointers_RedField_GameBoy)
 	call QueueGraphicsToLoad
 	ret
 
@@ -2997,13 +2997,13 @@ QueuePokeballsGraphics_RedField: ; 0x174d4
 	sla a
 	ld c, a
 	ld b, $0
-	ld hl, TileDataPointers_17528
+	ld hl, PokeballsTileDataPointers_RedField
 	add hl, bc
 	ld a, [hli]
 	ld c, a
 	ld a, [hli]
 	ld b, a
-	ld a, Bank(TileDataPointers_17528)
+	ld a, Bank(PokeballsTileDataPointers_RedField)
 	ld de, LoadQueuedTileIds
 	call QueueGraphicsToLoadWithFunc
 	ret

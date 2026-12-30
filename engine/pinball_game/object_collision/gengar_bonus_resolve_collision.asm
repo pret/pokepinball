@@ -58,18 +58,18 @@ QueueGateGraphics_GengarBonus: ; 0x183db
 	ret
 
 GateTileDataPointers_GengarBonus_GameBoy:
-	dw TileData_183fc
-	dw TileData_183ff
+	dw GateTileData_GengarBonus_GameBoy_Open
+	dw GateTileData_GengarBonus_GameBoy_Closed
 
-TileData_183fc: ; 0x183fc
+GateTileData_GengarBonus_GameBoy_Open: ; 0x183fc
 	db $01
-	dw TileData_18402
+	dw GateTileData_GengarBonus_GameBoy_Open_1
 
-TileData_183ff: ; 0x183ff
+GateTileData_GengarBonus_GameBoy_Closed: ; 0x183ff
 	db $01
-	dw TileData_18418
+	dw GateTileData_GengarBonus_GameBoy_Closed_1
 
-TileData_18402: ; 0x18402
+GateTileData_GengarBonus_GameBoy_Open_1: ; 0x18402
 	dw LoadQueuedTileIds
 	db $06 ; total number of tiles
 
@@ -91,7 +91,7 @@ TileData_18402: ; 0x18402
 
 	db $00 ; terminator
 
-TileData_18418: ; 0x18418
+GateTileData_GengarBonus_GameBoy_Closed_1: ; 0x18418
 	dw LoadQueuedTileIds
 	db $06 ; total number of tiles
 
@@ -114,18 +114,18 @@ TileData_18418: ; 0x18418
 	db $00 ; terminator
 
 GateTileDataPointers_GengarBonus_GameBoyColor:
-	dw TileData_18432
-	dw TileData_18435
+	dw GateTileData_GengarBonus_GameBoyColor_Open
+	dw GateTileData_GengarBonus_GameBoyColor_Closed
 
-TileData_18432: ; 0x18432
+GateTileData_GengarBonus_GameBoyColor_Open: ; 0x18432
 	db $01
-	dw TileData_18438
+	dw GateTileData_GengarBonus_GameBoyColor_Open_1
 
-TileData_18435: ; 0x18435
+GateTileData_GengarBonus_GameBoyColor_Closed: ; 0x18435
 	db $01
-	dw TileData_1844e
+	dw GateTileData_GengarBonus_GameBoyColor_Closed_1
 
-TileData_18438: ; 0x18438
+GateTileData_GengarBonus_GameBoyColor_Open_1: ; 0x18438
 	dw LoadQueuedTileIds
 	db $06 ; total number of tiles
 
@@ -147,7 +147,7 @@ TileData_18438: ; 0x18438
 
 	db $00 ; terminator
 
-TileData_1844e: ; 0x1844e
+GateTileData_GengarBonus_GameBoyColor_Closed_1: ; 0x1844e
 	dw LoadQueuedTileIds
 	db $06 ; total number of tiles
 
@@ -1521,36 +1521,36 @@ GravestoneRemovedCollisionTiles:
 	db $00, $00, $00
 
 GravestoneTileDataPointers_GengarBonus_GameBoy:
-	dw TileData_18ddf
-	dw TileData_18df4
+	dw GravestoneTileData_GengarBonus_GameBoy_Shown
+	dw GravestoneTileData_GengarBonus_GameBoy_Removed
 
-TileData_18ddf: ; 0x18ddf
+GravestoneTileData_GengarBonus_GameBoy_Shown: ; 0x18ddf
 	db $0A
-	dw TileData_18e09
-	dw TileData_18e13
-	dw TileData_18e1d
-	dw TileData_18e27
-	dw TileData_18e31
-	dw TileData_18e3b
-	dw TileData_18e45
-	dw TileData_18e4f
-	dw TileData_18e59
-	dw TileData_18e63
+	dw GravestoneTileData_GengarBonus_GameBoy_Shown_1
+	dw GravestoneTileData_GengarBonus_GameBoy_Shown_2
+	dw GravestoneTileData_GengarBonus_GameBoy_Shown_3
+	dw GravestoneTileData_GengarBonus_GameBoy_Shown_4
+	dw GravestoneTileData_GengarBonus_GameBoy_Shown_5
+	dw GravestoneTileData_GengarBonus_GameBoy_Shown_6
+	dw GravestoneTileData_GengarBonus_GameBoy_Shown_7
+	dw GravestoneTileData_GengarBonus_GameBoy_Shown_8
+	dw GravestoneTileData_GengarBonus_GameBoy_Shown_9
+	dw GravestoneTileData_GengarBonus_GameBoy_Shown_10
 
-TileData_18df4: ; 0x18df4
+GravestoneTileData_GengarBonus_GameBoy_Removed: ; 0x18df4
 	db $0A
-	dw TileData_18e6d
-	dw TileData_18e77
-	dw TileData_18e81
-	dw TileData_18e8b
-	dw TileData_18e95
-	dw TileData_18e9f
-	dw TileData_18ea9
-	dw TileData_18eb3
-	dw TileData_18ebd
-	dw TileData_18ec7
+	dw GravestoneTileData_GengarBonus_GameBoy_Removed_1
+	dw GravestoneTileData_GengarBonus_GameBoy_Removed_2
+	dw GravestoneTileData_GengarBonus_GameBoy_Removed_3
+	dw GravestoneTileData_GengarBonus_GameBoy_Removed_4
+	dw GravestoneTileData_GengarBonus_GameBoy_Removed_5
+	dw GravestoneTileData_GengarBonus_GameBoy_Removed_6
+	dw GravestoneTileData_GengarBonus_GameBoy_Removed_7
+	dw GravestoneTileData_GengarBonus_GameBoy_Removed_8
+	dw GravestoneTileData_GengarBonus_GameBoy_Removed_9
+	dw GravestoneTileData_GengarBonus_GameBoy_Removed_10
 
-TileData_18e09: ; 0x18e09
+GravestoneTileData_GengarBonus_GameBoy_Shown_1: ; 0x18e09
 	dw LoadQueuedTiles
 	db $30, $03
 	dw $9640
@@ -1558,7 +1558,7 @@ TileData_18e09: ; 0x18e09
 	db Bank(GengarBonusBaseGameBoyGfx)
 	db $00
 
-TileData_18e13: ; 0x18e13
+GravestoneTileData_GengarBonus_GameBoy_Shown_2: ; 0x18e13
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $67
@@ -1566,7 +1566,7 @@ TileData_18e13: ; 0x18e13
 	db Bank(GengarBonusBaseGameBoyGfx)
 	db $00
 
-TileData_18e1d: ; 0x18e1d
+GravestoneTileData_GengarBonus_GameBoy_Shown_3: ; 0x18e1d
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $6A
@@ -1574,7 +1574,7 @@ TileData_18e1d: ; 0x18e1d
 	db Bank(GengarBonusBaseGameBoyGfx)
 	db $00
 
-TileData_18e27: ; 0x18e27
+GravestoneTileData_GengarBonus_GameBoy_Shown_4: ; 0x18e27
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $6D
@@ -1582,7 +1582,7 @@ TileData_18e27: ; 0x18e27
 	db Bank(GengarBonusBaseGameBoyGfx)
 	db $00
 
-TileData_18e31: ; 0x18e31
+GravestoneTileData_GengarBonus_GameBoy_Shown_5: ; 0x18e31
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $70
@@ -1590,7 +1590,7 @@ TileData_18e31: ; 0x18e31
 	db Bank(GengarBonusBaseGameBoyGfx)
 	db $00
 
-TileData_18e3b: ; 0x18e3b
+GravestoneTileData_GengarBonus_GameBoy_Shown_6: ; 0x18e3b
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $73
@@ -1598,7 +1598,7 @@ TileData_18e3b: ; 0x18e3b
 	db Bank(GengarBonusBaseGameBoyGfx)
 	db $00
 
-TileData_18e45: ; 0x18e45
+GravestoneTileData_GengarBonus_GameBoy_Shown_7: ; 0x18e45
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $76
@@ -1606,7 +1606,7 @@ TileData_18e45: ; 0x18e45
 	db Bank(GengarBonusBaseGameBoyGfx)
 	db $00
 
-TileData_18e4f: ; 0x18e4f
+GravestoneTileData_GengarBonus_GameBoy_Shown_8: ; 0x18e4f
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $79
@@ -1614,7 +1614,7 @@ TileData_18e4f: ; 0x18e4f
 	db Bank(GengarBonusBaseGameBoyGfx)
 	db $00
 
-TileData_18e59: ; 0x18e59
+GravestoneTileData_GengarBonus_GameBoy_Shown_9: ; 0x18e59
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $7C
@@ -1622,7 +1622,7 @@ TileData_18e59: ; 0x18e59
 	db Bank(GengarBonusBaseGameBoyGfx)
 	db $00
 
-TileData_18e63: ; 0x18e63
+GravestoneTileData_GengarBonus_GameBoy_Shown_10: ; 0x18e63
 	dw LoadQueuedTiles
 	db $10, $01
 	dw vTilesBG tile $7F
@@ -1630,7 +1630,7 @@ TileData_18e63: ; 0x18e63
 	db Bank(GengarBonusBaseGameBoyGfx)
 	db $00
 
-TileData_18e6d: ; 0x18e6d
+GravestoneTileData_GengarBonus_GameBoy_Removed_1: ; 0x18e6d
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $64
@@ -1638,7 +1638,7 @@ TileData_18e6d: ; 0x18e6d
 	db Bank(GengarBonusGroundGfx)
 	db $00
 
-TileData_18e77: ; 0x18e77
+GravestoneTileData_GengarBonus_GameBoy_Removed_2: ; 0x18e77
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $67
@@ -1646,7 +1646,7 @@ TileData_18e77: ; 0x18e77
 	db Bank(GengarBonusGroundGfx)
 	db $00
 
-TileData_18e81: ; 0x18e81
+GravestoneTileData_GengarBonus_GameBoy_Removed_3: ; 0x18e81
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $6A
@@ -1654,7 +1654,7 @@ TileData_18e81: ; 0x18e81
 	db Bank(GengarBonusGroundGfx)
 	db $00
 
-TileData_18e8b: ; 0x18e8b
+GravestoneTileData_GengarBonus_GameBoy_Removed_4: ; 0x18e8b
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $6D
@@ -1662,7 +1662,7 @@ TileData_18e8b: ; 0x18e8b
 	db Bank(GengarBonusGroundGfx)
 	db $00
 
-TileData_18e95: ; 0x18e95
+GravestoneTileData_GengarBonus_GameBoy_Removed_5: ; 0x18e95
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $70
@@ -1670,7 +1670,7 @@ TileData_18e95: ; 0x18e95
 	db Bank(GengarBonusGroundGfx)
 	db $00
 
-TileData_18e9f: ; 0x18e9f
+GravestoneTileData_GengarBonus_GameBoy_Removed_6: ; 0x18e9f
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $73
@@ -1678,7 +1678,7 @@ TileData_18e9f: ; 0x18e9f
 	db Bank(GengarBonusGroundGfx)
 	db $00
 
-TileData_18ea9: ; 0x18ea9
+GravestoneTileData_GengarBonus_GameBoy_Removed_7: ; 0x18ea9
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $76
@@ -1686,7 +1686,7 @@ TileData_18ea9: ; 0x18ea9
 	db Bank(GengarBonusGroundGfx)
 	db $00
 
-TileData_18eb3: ; 0x18eb3
+GravestoneTileData_GengarBonus_GameBoy_Removed_8: ; 0x18eb3
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $79
@@ -1694,7 +1694,7 @@ TileData_18eb3: ; 0x18eb3
 	db Bank(GengarBonusGroundGfx)
 	db $00
 
-TileData_18ebd: ; 0x18ebd
+GravestoneTileData_GengarBonus_GameBoy_Removed_9: ; 0x18ebd
 	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesBG tile $7C
@@ -1702,7 +1702,7 @@ TileData_18ebd: ; 0x18ebd
 	db Bank(GengarBonusGroundGfx)
 	db $00
 
-TileData_18ec7: ; 0x18ec7
+GravestoneTileData_GengarBonus_GameBoy_Removed_10: ; 0x18ec7
 	dw LoadQueuedTiles
 	db $10, $01
 	dw vTilesBG tile $7F
@@ -1711,24 +1711,24 @@ TileData_18ec7: ; 0x18ec7
 	db $00
 
 GravestoneTileDataPointers_GengarBonus_GameBoyColor:
-	dw TileData_18ed5
-	dw TileData_18ede
+	dw GravestoneTileData_GengarBonus_GameBoyColor_Shown
+	dw GravestoneTileData_GengarBonus_GameBoyColor_Removed
 
-TileData_18ed5: ; 0x18ed5
+GravestoneTileData_GengarBonus_GameBoyColor_Shown: ; 0x18ed5
 	db $04
-	dw TileData_18ee7
-	dw TileData_18f03
-	dw TileData_18f19
-	dw TileData_18f2f
+	dw GravestoneTileData_GengarBonus_GameBoyColor_Shown_1
+	dw GravestoneTileData_GengarBonus_GameBoyColor_Shown_2
+	dw GravestoneTileData_GengarBonus_GameBoyColor_Shown_3
+	dw GravestoneTileData_GengarBonus_GameBoyColor_Shown_4
 
-TileData_18ede: ; 0x18ede
+GravestoneTileData_GengarBonus_GameBoyColor_Removed: ; 0x18ede
 	db $04
-	dw TileData_18f4b
-	dw TileData_18f67
-	dw TileData_18f7d
-	dw TileData_18f93
+	dw GravestoneTileData_GengarBonus_GameBoyColor_Removed_1
+	dw GravestoneTileData_GengarBonus_GameBoyColor_Removed_2
+	dw GravestoneTileData_GengarBonus_GameBoyColor_Removed_3
+	dw GravestoneTileData_GengarBonus_GameBoyColor_Removed_4
 
-TileData_18ee7: ; 0x18ee7
+GravestoneTileData_GengarBonus_GameBoyColor_Shown_1: ; 0x18ee7
 	dw LoadQueuedTileIds
 	db $0C ; total number of tiles
 
@@ -1750,7 +1750,7 @@ TileData_18ee7: ; 0x18ee7
 
 	db $00 ; terminator
 
-TileData_18f03: ; 0x18f03
+GravestoneTileData_GengarBonus_GameBoyColor_Shown_2: ; 0x18f03
 	dw LoadQueuedTileIds
 	db $09 ; total number of tiles
 
@@ -1768,7 +1768,7 @@ TileData_18f03: ; 0x18f03
 
 	db $00 ; terminator ; number of tiles
 
-TileData_18f19: ; 0x18f19
+GravestoneTileData_GengarBonus_GameBoyColor_Shown_3: ; 0x18f19
 	dw LoadQueuedTileIds
 	db $09 ; total number of tiles
 
@@ -1786,7 +1786,7 @@ TileData_18f19: ; 0x18f19
 
 	db $00 ; terminator ; number of tiles
 
-TileData_18f2f: ; 0x18f2f
+GravestoneTileData_GengarBonus_GameBoyColor_Shown_4: ; 0x18f2f
 	dw LoadQueuedTileIds
 	db $0C ; total number of tiles
 
@@ -1808,7 +1808,7 @@ TileData_18f2f: ; 0x18f2f
 
 	db $00 ; terminator
 
-TileData_18f4b: ; 0x18f4b
+GravestoneTileData_GengarBonus_GameBoyColor_Removed_1: ; 0x18f4b
 	dw LoadQueuedTileIds
 	db $0C ; total number of tiles
 
@@ -1830,7 +1830,7 @@ TileData_18f4b: ; 0x18f4b
 
 	db $00 ; terminator
 
-TileData_18f67: ; 0x18f67
+GravestoneTileData_GengarBonus_GameBoyColor_Removed_2: ; 0x18f67
 	dw LoadQueuedTileIds
 	db $09 ; total number of tiles
 
@@ -1848,7 +1848,7 @@ TileData_18f67: ; 0x18f67
 
 	db $00 ; terminator ; number of tiles
 
-TileData_18f7d: ; 0x18f7d
+GravestoneTileData_GengarBonus_GameBoyColor_Removed_3: ; 0x18f7d
 	dw LoadQueuedTileIds
 	db $09 ; total number of tiles
 
@@ -1866,7 +1866,7 @@ TileData_18f7d: ; 0x18f7d
 
 	db $00 ; terminator ; number of tiles
 
-TileData_18f93: ; 0x18f93
+GravestoneTileData_GengarBonus_GameBoyColor_Removed_4: ; 0x18f93
 	dw LoadQueuedTileIds
 	db $0C ; total number of tiles
 

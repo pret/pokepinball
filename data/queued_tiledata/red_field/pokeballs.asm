@@ -1,10 +1,10 @@
-TileDataPointers_17528:
-	dw TileData_17530
-	dw TileData_1753B
-	dw TileData_17546
-	dw TileData_17551
+PokeballsTileDataPointers_RedField:
+	dw PokeballsTileData_RedField_0
+	dw PokeballsTileData_RedField_1
+	dw PokeballsTileData_RedField_2
+	dw PokeballsTileData_RedField_3
 
-TileData_17530: ; 0x17530
+PokeballsTileData_RedField_0: ; 0x17530
 	db $06 ; total number of tiles
 
 	db $06 ; number of tiles
@@ -12,7 +12,7 @@ TileData_17530: ; 0x17530
 	db $B0, $B1, $B0, $B1, $B0, $B1
 	db $00
 
-TileData_1753B: ; 0x1753B
+PokeballsTileData_RedField_1: ; 0x1753B
 	db $06 ; total number of tiles
 
 	db $06 ; number of tiles
@@ -20,7 +20,7 @@ TileData_1753B: ; 0x1753B
 	db $AE, $AF, $B0, $B1, $B0, $B1
 	db $00
 
-TileData_17546: ; 0x17546
+PokeballsTileData_RedField_2: ; 0x17546
 	db $06 ; total number of tiles
 
 	db $06 ; number of tiles
@@ -28,7 +28,7 @@ TileData_17546: ; 0x17546
 	db $AE, $AF, $AE, $AF, $B0, $B1
 	db $00
 
-TileData_17551: ; 0x17551
+PokeballsTileData_RedField_3: ; 0x17551
 	db $06 ; total number of tiles
 
 	db $06 ; number of tiles

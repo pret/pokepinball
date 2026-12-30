@@ -1,14 +1,14 @@
-TileDataPointers_15511:
-	dw TileData_1551d
-	dw TileData_15523
-	dw TileData_1552a
+PinballUpgradeTriggerTileDataPointers_RedField_GameBoy_On:
+	dw PinballUpgradeTriggerTileData_RedField_GameBoy_On_0
+	dw PinballUpgradeTriggerTileData_RedField_GameBoy_On_1
+	dw PinballUpgradeTriggerTileData_RedField_GameBoy_On_2
 
-TileDataPointers_15517:
-	dw TileData_15530
-	dw TileData_15536
-	dw TileData_1553d
+PinballUpgradeTriggerTileDataPointers_RedField_GameBoy_Off:
+	dw PinballUpgradeTriggerTileData_RedField_GameBoy_Off_0
+	dw PinballUpgradeTriggerTileData_RedField_GameBoy_Off_1
+	dw PinballUpgradeTriggerTileData_RedField_GameBoy_Off_2
 
-TileData_1551d: ; 0x1551d
+PinballUpgradeTriggerTileData_RedField_GameBoy_On_0: ; 0x1551d
 	db $01 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -17,7 +17,7 @@ TileData_1551d: ; 0x1551d
 
 	db $00 ; terminator
 
-TileData_15523: ; 0x15523
+PinballUpgradeTriggerTileData_RedField_GameBoy_On_1: ; 0x15523
 	db $02 ; total number of tiles
 
 	db $02 ; number of tiles
@@ -26,7 +26,7 @@ TileData_15523: ; 0x15523
 
 	db $00 ; terminator
 
-TileData_1552a: ; 0x1552a
+PinballUpgradeTriggerTileData_RedField_GameBoy_On_2: ; 0x1552a
 	db $01 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -35,7 +35,7 @@ TileData_1552a: ; 0x1552a
 
 	db $00 ; terminator
 
-TileData_15530: ; 0x15530
+PinballUpgradeTriggerTileData_RedField_GameBoy_Off_0: ; 0x15530
 	db $01 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -44,7 +44,7 @@ TileData_15530: ; 0x15530
 
 	db $00 ; terminator
 
-TileData_15536: ; 0x15536
+PinballUpgradeTriggerTileData_RedField_GameBoy_Off_1: ; 0x15536
 	db $02 ; total number of tiles
 
 	db $02 ; number of tiles
@@ -53,7 +53,7 @@ TileData_15536: ; 0x15536
 
 	db $00 ; terminator
 
-TileData_1553d: ; 0x1553d
+PinballUpgradeTriggerTileData_RedField_GameBoy_Off_2: ; 0x1553d
 	db $01 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -62,17 +62,17 @@ TileData_1553d: ; 0x1553d
 
 	db $00 ; terminator
 
-TileDataPointers_15543:
-	dw TileData_1554f
-	dw TileData_15555
-	dw TileData_1555c
+PinballUpgradeTriggerTileDataPointers_RedField_GameBoyColor_On:
+	dw PinballUpgradeTriggerTileData_RedField_GameBoyColor_On_0
+	dw PinballUpgradeTriggerTileData_RedField_GameBoyColor_On_1
+	dw PinballUpgradeTriggerTileData_RedField_GameBoyColor_On_2
 
-TileDataPointers_15549:
-	dw TileData_15562
-	dw TileData_15568
-	dw TileData_1556F
+PinballUpgradeTriggerTileDataPointers_RedField_GameBoyColor_Off:
+	dw PinballUpgradeTriggerTileData_RedField_GameBoyColor_Off_0
+	dw PinballUpgradeTriggerTileData_RedField_GameBoyColor_Off_1
+	dw PinballUpgradeTriggerTileData_RedField_GameBoyColor_Off_2
 
-TileData_1554f: ; 0x1554f
+PinballUpgradeTriggerTileData_RedField_GameBoyColor_On_0: ; 0x1554f
 	db $01 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -81,7 +81,7 @@ TileData_1554f: ; 0x1554f
 
 	db $00 ; terminator
 
-TileData_15555: ; 0x15555
+PinballUpgradeTriggerTileData_RedField_GameBoyColor_On_1: ; 0x15555
 	db $02 ; total number of tiles
 
 	db $02 ; number of tiles
@@ -90,7 +90,7 @@ TileData_15555: ; 0x15555
 
 	db $00 ; terminator
 
-TileData_1555c: ; 0x1555c
+PinballUpgradeTriggerTileData_RedField_GameBoyColor_On_2: ; 0x1555c
 	db $01 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -99,7 +99,7 @@ TileData_1555c: ; 0x1555c
 
 	db $00 ; terminator
 
-TileData_15562: ; 0x15562
+PinballUpgradeTriggerTileData_RedField_GameBoyColor_Off_0: ; 0x15562
 	db $01 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -108,7 +108,7 @@ TileData_15562: ; 0x15562
 
 	db $00 ; terminator
 
-TileData_15568: ; 0x15568
+PinballUpgradeTriggerTileData_RedField_GameBoyColor_Off_1: ; 0x15568
 	db $02 ; total number of tiles
 
 	db $02 ; number of tiles
@@ -117,7 +117,7 @@ TileData_15568: ; 0x15568
 
 	db $00 ; terminator
 
-TileData_1556F: ; 0x1556F
+PinballUpgradeTriggerTileData_RedField_GameBoyColor_Off_2: ; 0x1556F
 	db $01 ; total number of tiles
 
 	db $01 ; number of tiles

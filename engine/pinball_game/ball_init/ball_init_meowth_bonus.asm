@@ -67,10 +67,10 @@ InitBallMeowthBonusStage: ; 0x24059
 	ld [wMeowthJewel3AnimationIndex], a
 	ld [wMeowthJewel4AnimationIndex], a
 	ld [wMeowthJewel5AnimationIndex], a
-	ld [wd64e], a
-	ld [wd64f], a
-	ld [wd650], a
-	ld [wd651], a
+	ld [wProgressSparkleVisible], a
+	ld [wProgressSparkleFrameCounter], a
+	ld [wProgressSparkleLoopCounter], a
+	ld [wProgressBarStreakStartSlot], a
 	ld [wd795], a
 	ld [wd796], a
 	ld [wd797], a

@@ -1,6 +1,6 @@
 HandleBallLossMeowthBonus: ; 0xdfe2
 	xor a
-	ld [wd64e], a
+	ld [wProgressSparkleVisible], a
 	ld a, [wFlippersDisabled]
 	and a
 	jr z, .flippersEnabled
@@ -20,7 +20,7 @@ HandleBallLossMeowthBonus: ; 0xdfe2
 	xor a
 .asm_e002
 	ld [wMeowthStageScore], a
-	callba Func_24fa3
+	callba UpdateProgressBar_MeowthBonus
 .asm_e00f
 	ld a, [wCurrentStageBackup]
 	ld hl, wCurrentStage

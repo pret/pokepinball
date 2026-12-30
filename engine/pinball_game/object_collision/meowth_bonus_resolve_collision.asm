@@ -255,29 +255,31 @@ TryCloseGate_MeowthBonus: ; 0x244f5
 	ld [wStageCollisionState], a
 	ld [wMeowthBonusClosedGate], a
 	callba LoadStageCollisionAttributes
-	call Func_24516
+	call QueueGateGraphics_MeowthBonus
 	ret
 
-Func_24516: ; 0x24516
+QueueGateGraphics_MeowthBonus: ; 0x24516
+; Queues the tilemap for the gate that closes off the ball's launch lane.
+; wStageCollisionState: $0 = open gate, $1 = closed gate.
 	ld a, [wStageCollisionState]
 	sla a
 	ld c, a
 	ld b, $0
-	ld hl, TileDataPointers_24533
+	ld hl, GateTileDataPointers_MeowthBonus_GameBoy
 	ldh a, [hGameBoyColorFlag]
 	and a
 	jr z, .asm_24529
-	ld hl, TileDataPointers_2456f
+	ld hl, GateTileDataPointers_MeowthBonus_GameBoyColor
 .asm_24529
 	add hl, bc
 	ld a, [hli]
 	ld h, [hl]
 	ld l, a
-	ld a, Bank(TileDataPointers_24533)
+	ld a, Bank(GateTileDataPointers_MeowthBonus_GameBoy)
 	call QueueGraphicsToLoad
 	ret
 
-TileDataPointers_24533: ; 0x24533
+GateTileDataPointers_MeowthBonus_GameBoy: ; 0x24533
 	dw TileData_24537
 	dw TileData_2453a
 
@@ -333,7 +335,7 @@ TileData_24556: ; 0x24556
 
 	db $00 ; terminator
 
-TileDataPointers_2456f: ; 0x2456f
+GateTileDataPointers_MeowthBonus_GameBoyColor: ; 0x2456f
 	dw TileData_24573
 	dw TileData_24576
 
@@ -1699,8 +1701,8 @@ Func_24e7f: ; 0x24e7f
 	ld [wd795], a
 .asm_24ede
 	ld a, $1
-	ld [wd64e], a
-	call Func_24fa3
+	ld [wProgressSparkleVisible], a
+	call UpdateProgressBar_MeowthBonus
 	ret
 
 Func_24ee7: ; 0x24ee7
@@ -1830,7 +1832,8 @@ MeowthMultiplier6Animation: ; 0x24f8e
 	db $04, MEOWTHMULTIPLIERSPRITE_6_FRAME_0
 	db $00 ; terminator
 
-Func_24fa3: ; 0x24fa3
+UpdateProgressBar_MeowthBonus: ; 0x24fa3
+; Queues the tilemap for the progress bar along the top of the screen.
 	ld a, [wMeowthStageScore]
 	ld c, a
 	ld b, $0
@@ -1851,7 +1854,7 @@ Func_24fa3: ; 0x24fa3
 	jr z, .asm_24fbb
 	sub $8
 .asm_24fbb
-	ld [wd652], a
+	ld [wProgressSparkleXPos], a
 	ld a, [wMeowthStageBonusCounter]
 	and a
 	jr z, .asm_24fca
@@ -1860,9 +1863,9 @@ Func_24fa3: ; 0x24fa3
 	inc a
 	sub b
 .asm_24fca
-	ld [wd651], a
+	ld [wProgressBarStreakStartSlot], a
 	ld a, $0
-	ld [wd64e], a
+	ld [wProgressSparkleVisible], a
 	ld a, [wMeowthStageScore]
 	and a
 	ret z
@@ -1875,29 +1878,29 @@ Func_24fa3: ; 0x24fa3
 .asm_24fe2
 	push af
 	xor a
-	ld [wd650], a
+	ld [wProgressSparkleLoopCounter], a
 	ld a, $1
-	ld [wd64e], a
+	ld [wProgressSparkleVisible], a
 	pop af
 .asm_24fed
 	sla a
 	ld c, a
 	ld b, $0
-	ld hl, TileDataPointers_25007
+	ld hl, ProgressBarTileDataPointers_MeowthBonus_GameBoy
 	ldh a, [hGameBoyColorFlag]
 	and a
 	jr z, .asm_24ffd
-	ld hl, TileDataPointers_25421
+	ld hl, ProgressBarTileDataPointers_MeowthBonus_GameBoyColor
 .asm_24ffd
 	add hl, bc
 	ld a, [hli]
 	ld h, [hl]
 	ld l, a
-	ld a, Bank(TileDataPointers_25007)
+	ld a, Bank(ProgressBarTileDataPointers_MeowthBonus_GameBoy)
 	call QueueGraphicsToLoad
 	ret
 
-TileDataPointers_25007:
+ProgressBarTileDataPointers_MeowthBonus_GameBoy:
 	dw TileData_25031
 	dw TileData_25034
 	dw TileData_25037
@@ -2718,7 +2721,7 @@ TileData_253f4: ; 0x253f4
 
 	db $00 ; terminator
 
-TileDataPointers_25421: ; 0x25421
+ProgressBarTileDataPointers_MeowthBonus_GameBoyColor: ; 0x25421
 	dw TileData_2544b
 	dw TileData_2544e
 	dw TileData_25451

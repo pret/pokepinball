@@ -4,7 +4,7 @@ _LoadStageDataDiglettBonus: ; 0x19a76
 	ld a, [wLoadingSavedGame]
 	and a
 	ret z
-	call Func_19bbd
+	call QueueGateGraphics_DiglettBonus
 	call Func_19a96
 	ld a, [wDugrioState]
 	and a
@@ -21,7 +21,7 @@ Func_19a96: ; 0x19a96
 	push bc
 	push hl
 	push af
-	call Func_19da8
+	call QueueDiglettBonusGraphics
 	pop af
 	cp $6
 	call c, Func_19dcd

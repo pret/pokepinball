@@ -103,7 +103,7 @@ Start: ; 0x150
 	xor a
 	ld [wGraphicsQueueWriteIndex], a
 	ld [wGraphicsQueueReadIndex], a
-	ld [wd7fd], a
+	ld [wGraphicsQueueUnused], a
 	ldh [hStatIntrRoutine], a
 	ldh [hSerialIntrRoutine], a
 	ld [wd8e1], a
@@ -202,7 +202,7 @@ SoftReset:
 	xor a
 	ld [wGraphicsQueueWriteIndex], a
 	ld [wGraphicsQueueReadIndex], a
-	ld [wd7fd], a
+	ld [wGraphicsQueueUnused], a
 	ldh [hStatIntrRoutine], a
 	ldh [hSerialIntrRoutine], a
 	ld [wd8e1], a

@@ -40,7 +40,7 @@ LoadTimerGraphics: ; 0x1404a
 	ret z
 	ld a, $f
 	ld [wd581], a
-	call Func_1762f
+	call GetTimerGraphicsIndices
 	ld hl, wTimerDigits
 	ld a, $ff
 	ld [hli], a

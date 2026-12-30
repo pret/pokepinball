@@ -5,7 +5,7 @@ DrawSpritesSeelBonus: ; 0x26b7e
 	callba DrawFlippers
 	callba DrawPinball
 	call Func_26ba9
-	call Func_26c3c
+	call DrawProgressSparkle_SeelBonus
 	ret
 
 Func_26ba9: ; 0x26ba9
@@ -140,11 +140,12 @@ SeelMultiplierSpriteIds: ; 0x26c23
 	SeelMultiplierSpriteId SPRITE2_SEEL_MULTIPLIER_256_FRAME_2, SEELMULTIPLIERSPRITE_256_FRAME_2
 	SeelMultiplierSpriteId $FF, SEELMULTIPLIERSPRITE_INVISIBLE
 
-Func_26c3c: ; 0x26c3c
-	ld a, [wd64e]
+DrawProgressSparkle_SeelBonus: ; 0x26c3c
+; Draws the sparkle on the most-recently filled slot of the progress bar.
+	ld a, [wProgressSparkleVisible]
 	and a
 	ret z
-	ld a, [wd652]
+	ld a, [wProgressSparkleXPos]
 	ld hl, hSCX
 	sub [hl]
 	ld b, a
@@ -152,7 +153,7 @@ Func_26c3c: ; 0x26c3c
 	ld hl, hSCY
 	sub [hl]
 	ld c, a
-	ld a, [wd64f]
+	ld a, [wProgressSparkleFrameCounter]
 	cp $a
 	jr c, .asm_26c5b
 	ld de, $0000
@@ -165,19 +166,19 @@ Func_26c3c: ; 0x26c3c
 	add hl, de
 	ld a, [hl]
 	call LoadSpriteData2
-	ld hl, wd64f
+	ld hl, wProgressSparkleFrameCounter
 	inc [hl]
 	ld a, [hl]
 	cp $14
 	ret c
 	ld [hl], $0
-	ld hl, wd650
+	ld hl, wProgressSparkleLoopCounter
 	inc [hl]
 	ld a, [hl]
 	cp $a
 	ret nz
 	xor a
-	ld [wd64e], a
+	ld [wProgressSparkleVisible], a
 	ret
 
 SeelProgressSparkleSpriteIds: ; 0x26c7d

@@ -16,7 +16,7 @@ DrawTimer: ; 0x175a4
 	ret
 
 .DrawTimer_GameBoy
-	call Func_1762f
+	call GetTimerGraphicsIndices
 	ld hl, wTimerDigits
 	ld a, [wTimerMinutes]
 	and $f
@@ -72,7 +72,7 @@ DrawTimerDigit: ; 0x17627
 	ld b, a
 	ret
 
-Func_1762f: ; 0x1762f
+GetTimerGraphicsIndices: ; 0x1762f
 ; determines which set of timer sprites to use based on the current board and board state
 ; returns: d : an index into TimerDigitsTileData
 ;          e : an index into TimerSpriteIds
@@ -94,6 +94,11 @@ Func_1762f: ; 0x1762f
 	ret
 
 LoadTimerDigitTiles: ; 0x1764f
+; Queues the tile graphics for a single digit of the timer if the digit has changed.
+; input:  a = digit to display
+;         d = index into TimerDigitsTileData of this digit position's entry for "0"
+;        hl = pointer to the currently-displayed digit
+; output: d and hl are advanced to the next digit
 	push bc
 	push de
 	cp [hl]
@@ -101,7 +106,7 @@ LoadTimerDigitTiles: ; 0x1764f
 	push af
 	push hl
 	add d
-	call Func_17665
+	call QueueTimerDigitTiles
 	pop hl
 	pop af
 	ld [hl], a
@@ -114,7 +119,9 @@ LoadTimerDigitTiles: ; 0x1764f
 	pop bc
 	ret
 
-Func_17665: ; 0x17665
+QueueTimerDigitTiles: ; 0x17665
+; Queues the tile graphics for a single digit of the timer. Only used on Game Boy.
+; input:  a = index into TimerDigitsTileData
 	ld c, a
 	ld b, $0
 	sla c

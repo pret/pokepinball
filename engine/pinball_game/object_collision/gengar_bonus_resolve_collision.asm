@@ -32,30 +32,32 @@ TryCloseGate_GengarBonus: ; 0x183b7
 	ld [wStageCollisionState], a
 	ld [wGengarBonusClosedGate], a
 	callba LoadStageCollisionAttributes
-	call Func_183db
-	call Func_18d91
+	call QueueGateGraphics_GengarBonus
+	call LoadGravestoneCollision
 	ret
 
-Func_183db: ; 0x183db
+QueueGateGraphics_GengarBonus: ; 0x183db
+; Queues the tilemap for the gate that closes off the ball's launch lane.
+; wStageCollisionState: $0 = open gate, $1 = closed gate.
 	ld a, [wStageCollisionState]
 	sla a
 	ld c, a
 	ld b, $0
-	ld hl, TileDataPointers_183f8
+	ld hl, GateTileDataPointers_GengarBonus_GameBoy
 	ldh a, [hGameBoyColorFlag]
 	and a
 	jr z, .asm_183ee
-	ld hl, TileDataPointers_1842e
+	ld hl, GateTileDataPointers_GengarBonus_GameBoyColor
 .asm_183ee
 	add hl, bc
 	ld a, [hli]
 	ld h, [hl]
 	ld l, a
-	ld a, BANK(TileDataPointers_183f8)
+	ld a, BANK(GateTileDataPointers_GengarBonus_GameBoy)
 	call QueueGraphicsToLoad
 	ret
 
-TileDataPointers_183f8:
+GateTileDataPointers_GengarBonus_GameBoy:
 	dw TileData_183fc
 	dw TileData_183ff
 
@@ -111,7 +113,7 @@ TileData_18418: ; 0x18418
 
 	db $00 ; terminator
 
-TileDataPointers_1842e:
+GateTileDataPointers_GengarBonus_GameBoyColor:
 	dw TileData_18432
 	dw TileData_18435
 
@@ -582,9 +584,9 @@ Func_186f7: ; 0x186f7
 	cp 10
 	jr nz, .asm_18740
 	ld a, $1
-	ld [wd656], a
-	call Func_18d72
-	call Func_18d91
+	ld [wGengarBonusGravestonesRemoved], a
+	call QueueGravestoneGraphics
+	call LoadGravestoneCollision
 	ld de, MUSIC_NOTHING
 	call PlaySong
 	ret
@@ -1444,16 +1446,17 @@ Func_18d34: ; 0x18d34
 .asm_18d71
 	ret
 
-Func_18d72: ; 0x18d72
-	ld a, [wd656]
+QueueGravestoneGraphics: ; 0x18d72
+; Queues the graphics that either show or remove the four gravestones.
+	ld a, [wGengarBonusGravestonesRemoved]
 	sla a
 	ld c, a
 	ld b, $0
-	ld hl, TileDataPointers_18ddb
+	ld hl, GravestoneTileDataPointers_GengarBonus_GameBoy
 	ldh a, [hGameBoyColorFlag]
 	and a
 	jr z, .asm_18d85
-	ld hl, TileDataPointers_18ed1
+	ld hl, GravestoneTileDataPointers_GengarBonus_GameBoyColor
 .asm_18d85
 	add hl, bc
 	ld a, [hli]
@@ -1461,27 +1464,30 @@ Func_18d72: ; 0x18d72
 	ld l, a
 	or h
 	ret z
-	ld a, Bank(TileDataPointers_18ddb)
+	ld a, Bank(GravestoneTileDataPointers_GengarBonus_GameBoy)
 	call QueueGraphicsToLoad
 	ret
 
-Func_18d91: ; 0x18d91
-	ld a, [wd656]
+LoadGravestoneCollision: ; 0x18d91
+	ld a, [wGengarBonusGravestonesRemoved]
 	and a
-	ld hl, Data_18dc9
+	ld hl, GravestoneCollisionTiles
 	jr z, .asm_18d9d
-	ld hl, Data_18dd2
+	ld hl, GravestoneRemovedCollisionTiles
 .asm_18d9d
 	ld de, wStageCollisionMap + $c7
-	call Func_18db2
+	call LoadGravestoneCollisionTiles
 	ld de, wStageCollisionMap + $ae
-	call Func_18db2
+	call LoadGravestoneCollisionTiles
 	ld de, wStageCollisionMap + $123
-	call Func_18db2
+	call LoadGravestoneCollisionTiles
 	ld de, wStageCollisionMap + $14d
 	; fall through
 
-Func_18db2: ; 0x18db2
+LoadGravestoneCollisionTiles: ; 0x18db2
+; Copies a 3x3 block of collision tiles.
+; input:  hl = pointer to the 9 collision tiles
+;         de = destination of the top-left tile in wStageCollisionMap
 	push hl
 	ld b, $3
 .asm_18db5
@@ -1504,17 +1510,17 @@ Func_18db2: ; 0x18db2
 	pop hl
 	ret
 
-Data_18dc9:
+GravestoneCollisionTiles:
 	db $19, $1A, $1B
 	db $1C, $27, $1D
 	db $1E, $1F, $20
 
-Data_18dd2:
+GravestoneRemovedCollisionTiles:
 	db $00, $00, $00
 	db $00, $00, $00
 	db $00, $00, $00
 
-TileDataPointers_18ddb:
+GravestoneTileDataPointers_GengarBonus_GameBoy:
 	dw TileData_18ddf
 	dw TileData_18df4
 
@@ -1704,7 +1710,7 @@ TileData_18ec7: ; 0x18ec7
 	db Bank(GengarBonusGroundGfx)
 	db $00
 
-TileDataPointers_18ed1:
+GravestoneTileDataPointers_GengarBonus_GameBoyColor:
 	dw TileData_18ed5
 	dw TileData_18ede
 

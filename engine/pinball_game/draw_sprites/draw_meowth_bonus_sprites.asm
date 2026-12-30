@@ -7,7 +7,7 @@ DrawSpritesMeowthBonus: ; 0x2583b
 	call Func_2595e
 	call Func_2586c
 	callba DrawPinball
-	call Func_25a39
+	call DrawProgressSparkle_MeowthBonus
 	ret
 
 Func_2586c: ; 0x2586c
@@ -326,11 +326,12 @@ MeowthMultiplierSpriteIds:
 	MeowthMultiplierSpriteId SPRITE2_MEOWTH_MULTIPLIER_6_FRAME_2, MEOWTHMULTIPLIERSPRITE_6_FRAME_2
 	MeowthMultiplierSpriteId $FF, MEOWTHMULTIPLIERSPRITE_INVISIBLE
 
-Func_25a39: ; 0x25a39
-	ld a, [wd64e]
+DrawProgressSparkle_MeowthBonus: ; 0x25a39
+; Draws the sparkle on the most-recently filled slot of the progress bar.
+	ld a, [wProgressSparkleVisible]
 	and a
 	ret z
-	ld a, [wd652]
+	ld a, [wProgressSparkleXPos]
 	ld hl, hSCX
 	sub [hl]
 	ld b, a
@@ -338,7 +339,7 @@ Func_25a39: ; 0x25a39
 	ld hl, hSCY
 	sub [hl]
 	ld c, a
-	ld a, [wd64f]
+	ld a, [wProgressSparkleFrameCounter]
 	cp $a
 	jr c, .asm_25a58
 	ld de, $0000
@@ -351,19 +352,19 @@ Func_25a39: ; 0x25a39
 	add hl, de
 	ld a, [hl]
 	call LoadSpriteData2
-	ld hl, wd64f
+	ld hl, wProgressSparkleFrameCounter
 	inc [hl]
 	ld a, [hl]
 	cp $14
 	ret c
 	ld [hl], $0
-	ld hl, wd650
+	ld hl, wProgressSparkleLoopCounter
 	inc [hl]
 	ld a, [hl]
 	cp $a
 	ret nz
 	xor a
-	ld [wd64e], a
+	ld [wProgressSparkleVisible], a
 	ret
 
 MeowthProgressSparkleSpriteIds: ; 0x25a7a

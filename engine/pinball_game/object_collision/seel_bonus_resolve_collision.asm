@@ -68,29 +68,31 @@ TryCloseGate_SeelBonus: ; 0x25ced
 	ld [wStageCollisionState], a
 	ld [wSeelBonusClosedGate], a
 	callba LoadStageCollisionAttributes
-	call Func_25d0e
+	call QueueGateGraphics_SeelBonus
 	ret
 
-Func_25d0e: ; 0x25d0e
+QueueGateGraphics_SeelBonus: ; 0x25d0e
+; Queues the tilemap for the gate that closes off the ball's launch lane.
+; wStageCollisionState: $0 = open gate, $1 = closed gate.
 	ld a, [wStageCollisionState]
 	sla a
 	ld c, a
 	ld b, $0
-	ld hl, TileDataPointers_25d2b
+	ld hl, GateTileDataPointers_SeelBonus_GameBoy
 	ldh a, [hGameBoyColorFlag]
 	and a
 	jr z, .asm_25d21
-	ld hl, TileDataPointers_25d67
+	ld hl, GateTileDataPointers_SeelBonus_GameBoyColor
 .asm_25d21
 	add hl, bc
 	ld a, [hli]
 	ld h, [hl]
 	ld l, a
-	ld a, Bank(TileDataPointers_25d2b)
+	ld a, Bank(GateTileDataPointers_SeelBonus_GameBoy)
 	call QueueGraphicsToLoad
 	ret
 
-TileDataPointers_25d2b:
+GateTileDataPointers_SeelBonus_GameBoy:
 	dw TileData_25d2f
 	dw TileData_25d32
 
@@ -146,7 +148,7 @@ TileData_25d4e: ; 0x25d4e
 
 	db $00 ; terminator
 
-TileDataPointers_25d67:
+GateTileDataPointers_SeelBonus_GameBoyColor:
 	dw TileData_25d6b
 	dw TileData_25d6e
 
@@ -278,8 +280,8 @@ Func_25da3: ; 0x25da3
 	add b
 	ld [hl], a
 	ld a, $1
-	ld [wd64e], a
-	call Func_262f4
+	ld [wProgressSparkleVisible], a
+	call UpdateProgressBar_SeelBonus
 .asm_25e38
 	ld de, wd76c
 	call UpdateSeelAnimation
@@ -1106,7 +1108,8 @@ SeelMultiplierAnimation256:
 	db $04, SEELMULTIPLIERSPRITE_256_FRAME_0
 	db $00 ; terminator
 
-Func_262f4: ; 0x262f4
+UpdateProgressBar_SeelBonus: ; 0x262f4
+; Queues the tilemap for the progress bar along the top of the screen.
 	ld a, [wSeelStageScore]
 	ld c, a
 	ld b, $0
@@ -1127,7 +1130,7 @@ Func_262f4: ; 0x262f4
 	jr z, .asm_2630c
 	sub $8
 .asm_2630c
-	ld [wd652], a
+	ld [wProgressSparkleXPos], a
 	ld a, [wSeelStageStreak]
 	and a
 	jr z, .asm_2631b
@@ -1136,7 +1139,7 @@ Func_262f4: ; 0x262f4
 	inc a
 	sub b
 .asm_2631b
-	ld [wd651], a
+	ld [wProgressBarStreakStartSlot], a
 	ld a, [wSeelStageScore]
 	cp 21
 	jr c, .asm_2632a
@@ -1145,26 +1148,26 @@ Func_262f4: ; 0x262f4
 .asm_2632a
 	push af
 	xor a
-	ld [wd650], a
+	ld [wProgressSparkleLoopCounter], a
 	pop af
 	sla a
 	ld c, a
 	ld b, $0
-	ld hl, TileDataPointers_2634a
+	ld hl, ProgressBarTileDataPointers_SeelBonus_GameBoy
 	ldh a, [hGameBoyColorFlag]
 	and a
 	jr z, .asm_26340
-	ld hl, TileDataPointers_26764
+	ld hl, ProgressBarTileDataPointers_SeelBonus_GameBoyColor
 .asm_26340
 	add hl, bc
 	ld a, [hli]
 	ld h, [hl]
 	ld l, a
-	ld a, Bank(TileDataPointers_2634a)
+	ld a, Bank(ProgressBarTileDataPointers_SeelBonus_GameBoy)
 	call QueueGraphicsToLoad
 	ret
 
-TileDataPointers_2634a:
+ProgressBarTileDataPointers_SeelBonus_GameBoy:
 	dw TileData_26374
 	dw TileData_26377
 	dw TileData_2637a
@@ -1985,7 +1988,7 @@ TileData_26737: ; 0x26737
 
 	db $00 ; terminator
 
-TileDataPointers_26764:
+ProgressBarTileDataPointers_SeelBonus_GameBoyColor:
 	dw TileData_2678e
 	dw TileData_26791
 	dw TileData_26794

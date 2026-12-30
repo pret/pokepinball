@@ -30,29 +30,31 @@ TryCloseGate_MewtwoBonus: ; 0x1948b
 	ld [wStageCollisionState], a
 	ld [wMewtwoBonusClosedGate], a
 	callba LoadStageCollisionAttributes
-	call Func_194ac
+	call QueueGateGraphics_MewtwoBonus
 	ret
 
-Func_194ac: ; 0x194ac
+QueueGateGraphics_MewtwoBonus: ; 0x194ac
+; Queues the tilemap for the gate that closes off the ball's launch lane.
+; wStageCollisionState: $0 = open gate, $1 = closed gate.
 	ld a, [wStageCollisionState]
 	sla a
 	ld c, a
 	ld b, $0
-	ld hl, Data_194c9
+	ld hl, GateTileDataPointers_MewtwoBonus_GameBoy
 	ldh a, [hGameBoyColorFlag]
 	and a
 	jr z, .asm_194bf
-	ld hl, Data_194fd
+	ld hl, GateTileDataPointers_MewtwoBonus_GameBoyColor
 .asm_194bf
 	add hl, bc
 	ld a, [hli]
 	ld h, [hl]
 	ld l, a
-	ld a, Bank(Data_194c9)
+	ld a, Bank(GateTileDataPointers_MewtwoBonus_GameBoy)
 	call QueueGraphicsToLoad
 	ret
 
-Data_194c9:
+GateTileDataPointers_MewtwoBonus_GameBoy:
 	dw Data_194cd
 	dw Data_194d0
 
@@ -108,7 +110,7 @@ Data_194e8: ; 0x194e8
 
 	db $00 ; terminator
 
-Data_194fd:
+GateTileDataPointers_MewtwoBonus_GameBoyColor:
 	dw Data_19501
 	dw Data_19504
 

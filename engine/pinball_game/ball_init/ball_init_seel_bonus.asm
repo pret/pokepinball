@@ -38,10 +38,10 @@ InitBallSeelBonusStage: ; 0x25af1
 	xor a
 	ld [wSeelStageStreak], a
 	ld [wd791], a
-	ld [wd64e], a
-	ld [wd64f], a
-	ld [wd650], a
-	ld [wd651], a
+	ld [wProgressSparkleVisible], a
+	ld [wProgressSparkleFrameCounter], a
+	ld [wProgressSparkleLoopCounter], a
+	ld [wProgressBarStreakStartSlot], a
 	ld [wd795], a
 	ld [wd796], a
 	ld [wd797], a

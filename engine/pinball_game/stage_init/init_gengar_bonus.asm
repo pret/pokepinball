@@ -40,7 +40,7 @@ InitGengarBonusStage: ; 0x18099
 	ld [hli], a
 	ld [hli], a
 	ld [hli], a
-	ld [wd656], a
+	ld [wGengarBonusGravestonesRemoved], a
 	ld bc, $0130  ; 1 minute 30 seconds
 	callba StartTimer
 	ld a, Bank(Music_GastlyInTheGraveyard)

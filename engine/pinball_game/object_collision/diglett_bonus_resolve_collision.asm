@@ -22,29 +22,31 @@ TryCloseGate_DiglettBonus: ; 0x19b92
 	ld [wStageCollisionMap + $172], a
 	ld a, $7
 	ld [wStageCollisionMap + $192], a
-	call Func_19bbd
+	call QueueGateGraphics_DiglettBonus
 	ret
 
-Func_19bbd: ; 0x19bbd
+QueueGateGraphics_DiglettBonus: ; 0x19bbd
+; Queues the tilemap for the gate that closes off the ball's launch lane.
+; wStageCollisionState: $0 = open gate, $1 = closed gate.
 	ld a, [wStageCollisionState]
 	sla a
 	ld c, a
 	ld b, $0
-	ld hl, Data_19bda
+	ld hl, GateTileDataPointers_DiglettBonus_GameBoy
 	ldh a, [hGameBoyColorFlag]
 	and a
 	jr z, .asm_19bd0
-	ld hl, Data_19c16
+	ld hl, GateTileDataPointers_DiglettBonus_GameBoyColor
 .asm_19bd0
 	add hl, bc
 	ld a, [hli]
 	ld h, [hl]
 	ld l, a
-	ld a, Bank(Data_19bda)
+	ld a, Bank(GateTileDataPointers_DiglettBonus_GameBoy)
 	call QueueGraphicsToLoad
 	ret
 
-Data_19bda:
+GateTileDataPointers_DiglettBonus_GameBoy:
 	dw Data_19bde
 	dw Data_19be1
 
@@ -88,7 +90,7 @@ TileListData_19bfd: ; 0x19bfd
 	db $14, $15
 	db $00  ; terminator
 
-Data_19c16:
+GateTileDataPointers_DiglettBonus_GameBoyColor:
 	dw Data_19c1a
 	dw Data_19c1d
 
@@ -160,7 +162,7 @@ Func_19c52: ; 0x19c52
 	jr nc, .asm_19cc8
 	ld a, $8
 	ld [hl], a
-	call Func_19da8
+	call QueueDiglettBonusGraphics
 	call Func_19df0
 	ld hl, wDiglettStates
 	ld bc, NUM_DIGLETTS << 8
@@ -238,7 +240,7 @@ Func_19cdd: ; 0x19cdd
 	and $3
 	add $2
 	ld [hl], a
-	call Func_19da8
+	call QueueDiglettBonusGraphics
 	call Func_19dcd
 	jr .asm_19d29
 
@@ -246,7 +248,7 @@ Func_19cdd: ; 0x19cdd
 	and $3
 	add $2
 	ld [hl], a
-	call Func_19da8
+	call QueueDiglettBonusGraphics
 .asm_19d29
 	pop hl
 	pop bc
@@ -294,7 +296,7 @@ Func_19cdd: ; 0x19cdd
 	and $3
 	add $2
 	ld [hl], a
-	call Func_19da8
+	call QueueDiglettBonusGraphics
 	call Func_19dcd
 	jr .asm_19d8f
 
@@ -306,14 +308,14 @@ Func_19cdd: ; 0x19cdd
 	xor a
 	ld [hl], a
 	ld a, $1
-	call Func_19da8
+	call QueueDiglettBonusGraphics
 	jr .asm_19d8f
 
 .incrementDiglettState
 	and $3
 	add $2
 	ld [hl], a
-	call Func_19da8
+	call QueueDiglettBonusGraphics
 .asm_19d8f
 	pop hl
 	pop bc
@@ -330,7 +332,8 @@ Func_19cdd: ; 0x19cdd
 	ld [wCurrentDiglett], a
 	ret
 
-Func_19da8: ; 0x19da8
+QueueDiglettBonusGraphics: ; 0x19da8
+; Queues the tilemap for a single Diglett in its current state.
 ; input: a = diglett state
 ;        c = diglett index
 	cp $6

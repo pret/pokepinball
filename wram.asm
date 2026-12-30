@@ -1156,19 +1156,17 @@ wBlueFieldForceFieldSecondsCounter:: ; 0xd64d
 ; When it hits 5 seconds, it wraps back to 0.
 	ds $1
 
-wd64e:: ; 0xd64e
+wProgressSparkleVisible:: ; 0xd64e
+; Set to $1 when the sparkle on the Meowth or Seel bonus stage's progress bar should be drawn.
 	ds $1
-
-wd64f:: ; 0xd64f
+wProgressSparkleFrameCounter:: ; 0xd64f
 	ds $1
-
-wd650:: ; 0xd650
+wProgressSparkleLoopCounter:: ; 0xd650
 	ds $1
-
-wd651:: ; 0xd651
+wProgressBarStreakStartSlot:: ; 0xd651
+; unused
 	ds $1
-
-wd652:: ; 0xd652
+wProgressSparkleXPos:: ; 0xd652
 	ds $1
 
 wGengarBonusClosedGate:: ; 0xd653
@@ -1178,7 +1176,8 @@ wWhichGravestone:: ; 0xd654
 ; second byte is unused
 	ds $2
 
-wd656:: ; 0xd656
+wGengarBonusGravestonesRemoved:: ; 0xd656
+; Set to $1 once the last Haunter is defeated, which removes the gravestones for the Gengar phase.
 	ds $1
 
 wd657:: ; 0xd657
@@ -1928,7 +1927,7 @@ wGraphicsQueueWriteIndex:: ; 0xd7fb
 wGraphicsQueueReadIndex:: ; 0xd7fc
 	ds $1
 
-wd7fd:: ; 0xd7fd
+wGraphicsQueueUnused:: ; 0xd7fd
 	ds $1
 
 wd7fe:: ; 0xd7fe

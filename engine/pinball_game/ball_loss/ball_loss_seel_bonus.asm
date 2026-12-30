@@ -1,6 +1,6 @@
 HandleBallLossSeelBonus: ; 0xe08b
 	xor a
-	ld [wd64e], a
+	ld [wProgressSparkleVisible], a
 	ld a, [wFlippersDisabled]
 	and a
 	jr z, .flippersEnabled
@@ -20,7 +20,7 @@ HandleBallLossSeelBonus: ; 0xe08b
 	xor a
 .asm_e0ab
 	ld [wSeelStageScore], a
-	callba Func_262f4
+	callba UpdateProgressBar_SeelBonus
 .asm_e0b8
 	ld a, [wCurrentStageBackup]
 	ld hl, wCurrentStage

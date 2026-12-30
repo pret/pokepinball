@@ -147,13 +147,13 @@ StartCatchEmMode: ; 0x1003f
 	call SetPokemonSeenFlag
 	ld a, [wCurrentStage]
 	rst JumpTable  ; calls JumpToFuncInTable
-CallTable_10124: ; 0x10124
-	dw Func_10871      ; STAGE_RED_FIELD_TOP
-	dw Func_10871      ; STAGE_RED_FIELD_BOTTOM
+StartCatchEmModeCallTable: ; 0x10124
+	dw StartCatchEmMode_RedField      ; STAGE_RED_FIELD_TOP
+	dw StartCatchEmMode_RedField      ; STAGE_RED_FIELD_BOTTOM
 	dw DoNothing_1098a
 	dw DoNothing_1098a
-	dw Func_1098c      ; STAGE_BLUE_FIELD_TOP
-	dw Func_1098c      ; STAGE_BLUE_FIELD_BOTTOM
+	dw StartCatchEmMode_BlueField      ; STAGE_BLUE_FIELD_TOP
+	dw StartCatchEmMode_BlueField      ; STAGE_BLUE_FIELD_BOTTOM
 
 CheckForMew:
 ; Sets the encountered mon to Mew if the following conditions are met:
@@ -197,18 +197,20 @@ ConcludeCatchEmMode: ; 0x10157
 	callba StopTimer
 	ld a, [wCurrentStage]
 	rst JumpTable  ; calls JumpToFuncInTable
-CallTable_10178: ; 0x10178
-	dw Func_108f5      ; STAGE_RED_FIELD_TOP
-	dw Func_108f5      ; STAGE_RED_FIELD_BOTTOM
+ConcludeCatchEmModeCallTable: ; 0x10178
+	dw ConcludeCatchEmMode_RedField      ; STAGE_RED_FIELD_TOP
+	dw ConcludeCatchEmMode_RedField      ; STAGE_RED_FIELD_BOTTOM
 	dw DoNothing_1098b
 	dw DoNothing_1098b
-	dw Func_109fc      ; STAGE_BLUE_FIELD_TOP
-	dw Func_109fc      ; STAGE_BLUE_FIELD_BOTTOM
+	dw ConcludeCatchEmMode_BlueField      ; STAGE_BLUE_FIELD_TOP
+	dw ConcludeCatchEmMode_BlueField      ; STAGE_BLUE_FIELD_BOTTOM
 
-Func_10184: ; 0x10184 called by what looks like the "hit voltorb and shellder" handllers and after all tiles are flipped, as well as some evo mode stuff
+UpdateBillboardPicIllumination: ; 0x10184
+; Queues graphics loads for each of the 24 billboard pic tiles whose illumination state has
+; changed since the last call. The queued chunks are built in RAM.
 	ld a, [wCurrentStage]
 	bit 0, a
-	ret z  ;skip if stage has no flippers
+	ret z  ; skip if this is the top half of the field
 	ld a, [wCurrentCatchEmMon]
 	ld c, a
 	ld b, $0
@@ -218,7 +220,8 @@ Func_10184: ; 0x10184 called by what looks like the "hit voltorb and shellder" h
 	ld c, a
 	jr nc, .NoOverflow
 	inc b
-.NoOverflow ;double current catch em mon
+.NoOverflow
+	; bc = wCurrentCatchEmMon * 3
 	ld hl, MonBillboardPicPointers
 	add hl, bc
 	ld a, [hli]
@@ -241,39 +244,44 @@ Func_10184: ; 0x10184 called by what looks like the "hit voltorb and shellder" h
 .Loop24Times
 	ld a, [hli]
 	cp [hl]
-	ld [hli], a ;load first byte into next and test it gainst the second byte, if it's the same skip
-	jr z, .NextLoop
-	ld b, a ;else store in b
-	call nz, Func_101d9
+	ld [hli], a
+	jr z, .NextLoop ; skip the tile if its illumination state didn't change
+	ld b, a
+	call nz, QueueBillboardPicTile
 	ldh a, [hGameBoyColorFlag]
 	and a
 	jr z, .NextLoop ;skip if DMG
 	ld a, [wCurrentStage]
 	bit 0, a
 	ld a, b
-	call nz, Func_10230 ;if lower stage, run ???
+	call nz, QueueBillboardPicTileAttribute
 .NextLoop
 	inc c
 	ld a, c
-	cp $18 ;run 24 times
+	cp 24
 	jr nz, .Loop24Times
 	ret
 
-Func_101d9: ; 0x101d9
+QueueBillboardPicTile: ; 0x101d9
+; Builds and queues a chunk for a single tile of the billboard pic.
+; input:   a = illumination state of the tile ($1 = lit, $0 = dark)
+;          c = index of the tile in wBillboardTilesIlluminationStates
+;         de = pointer to the RAM buffer to build the chunk in
+; output: de = pointer to the next free byte in the RAM buffer
 	push bc
 	push hl
 	push de
 	push af
 	ld a, $10
-	ld [de], a ;load 16 into de
+	ld [de], a ; cost
 	inc de
 	ld a, $1
-	ld [de], a ;1 into de+1
+	ld [de], a ; number of tiles
 	inc de
 	ld b, $0
-	ld hl, Data_102a4 ;retrieve ???? c
+	ld hl, BillboardPicTileRevealOrder
 	add hl, bc
-	ld c, [hl]
+	ld c, [hl] ; c = position of the tile in the pic
 	sla c
 	rl b
 	sla c
@@ -281,26 +289,27 @@ Func_101d9: ; 0x101d9
 	sla c
 	rl b
 	sla c
-	rl b ;multiply ??? by 16
-	ld hl, vTilesSH tile $10 ;wut
-	add hl, bc ;add ???*16 to wut (8 2 bit pixels?)
+	rl b ; bc = offset of the tile's graphics
+	ld hl, vTilesSH tile $10
+	add hl, bc
 	ld a, l
 	ld [de], a
 	inc de
 	ld a, h
 	ld [de], a
-	inc de ;load result in to de
-	ldh a, [hBillboardPicPointer] ;loaded billboard pointer
+	inc de
+	ldh a, [hBillboardPicPointer]
 	ld l, a
 	ldh a, [hBillboardPicPointer + 1]
 	ld h, a
-	add hl, bc ;add ???*16
+	add hl, bc
 	pop af
 	and a
-	jr nz, .asm_10215 ;if a is 0, add $180 (384)
+	jr nz, .gotSource
+	; the tile is dark, so use the silhouette
 	ld bc, $0180
 	add hl, bc
-.asm_10215
+.gotSource
 	ld a, l
 	ld [de], a
 	inc de
@@ -309,36 +318,42 @@ Func_101d9: ; 0x101d9
 	inc de
 	ldh a, [hBillboardPicBank]
 	ld [de], a
-	inc de ;load adjusted pointer into de, then 0
-	ld a, $0
-	ld [de], a
 	inc de
-	pop bc
+	ld a, $0
+	ld [de], a ; terminator
+	inc de
+	pop bc ; bc = pointer to the start of the chunk
 	push de
 	xor a
-	ld de, Func_11d2 ; queue graphics load from the adjusted pointer bank 0 using this func
+	ld de, LoadQueuedTiles
 	call QueueGraphicsToLoadWithFunc
 	pop de
 	pop hl
 	pop bc
 	ret
 
-Func_10230: ; 0x10230
+QueueBillboardPicTileAttribute: ; 0x10230
+; Builds and queues a chunk for a single tile of the billboard pic.
+; A lit tile uses its attribute from the mon's palette map, and a dark tile uses BG palette 5.
+; input:   a = illumination state of the tile ($1 = lit, $0 = dark)
+;          c = index of the tile in wBillboardTilesIlluminationStates
+;         de = pointer to the RAM buffer to build the chunk in
+; output: de = pointer to the next free byte in the RAM buffer
 	push bc
 	push hl
 	push de
 	push af
 	ld a, $1
-	ld [de], a
+	ld [de], a ; cost
 	inc de
-	ld [de], a
-	inc de ;load 1 into first 2 bytes from DE
+	ld [de], a ; number of attributes
+	inc de
 	ld b, $0
-	ld hl, Data_102a4
-	add hl, bc ;retrieve entry c from ???
-	ld c, [hl]
+	ld hl, BillboardPicTileRevealOrder
+	add hl, bc
+	ld c, [hl] ; c = position of the tile in the pic
 	sla c
-	ld hl, PointerTable_10274 ;grab billboard BG position(?) pointer entry c, place in de
+	ld hl, BillboardPicTilemapAddresses
 	add hl, bc
 	ld a, [hli]
 	ld [de], a
@@ -347,63 +362,69 @@ Func_10230: ; 0x10230
 	ld [de], a
 	inc de
 	srl c
-	ldh a, [hBillboardPaletteMapPointer];load PAL pointer
+	ldh a, [hBillboardPaletteMapPointer]
 	ld l, a
 	ldh a, [hBillboardPaletteMapPointer + 1]
 	ld h, a
-	add hl, bc ;add the value from Data_102a4
+	add hl, bc
 	pop af
 	and a
 	ldh a, [hBillboardPaletteMapBank]
-	call ReadByteFromBank ;fetch pallete data
-	jr nz, .asm_10261 ;
-	ld a, $5
-.asm_10261
-	ld [de], a ;if a's initial place is 0, make it 5 into de, else load the PAL bank
+	call ReadByteFromBank
+	jr nz, .gotAttribute
+	ld a, $5 ; the tile is dark
+.gotAttribute
+	ld [de], a
 	inc de
 	ld a, $0
-	ld [de], a ;then load 0
+	ld [de], a ; terminator
 	inc de
-	pop bc
+	pop bc ; bc = pointer to the start of the chunk
 	push de
 	xor a
-	ld de, LoadTileListsBank1 ;load pal pointer as graphics?
+	ld de, LoadQueuedCgbAttributes
 	call QueueGraphicsToLoadWithFunc
 	pop de
 	pop hl
 	pop bc
 	ret
 
-PointerTable_10274: ; 0x10274 4x6 area? the billboard's position?
-	dw $9887
-	dw $9888
-	dw $9889
-	dw $988A
-	dw $988B
-	dw $988C
-	dw $98A7
-	dw $98A8
-	dw $98A9
-	dw $98AA
-	dw $98AB
-	dw $98AC
-	dw $98C7
-	dw $98C8
-	dw $98C9
-	dw $98CA
-	dw $98CB
-	dw $98CC
-	dw $98E7
-	dw $98E8
-	dw $98E9
-	dw $98EA
-	dw $98EB
-	dw $98EC
+BillboardPicTilemapAddresses: ; 0x10274
+	dw vBGMap + $87
+	dw vBGMap + $88
+	dw vBGMap + $89
+	dw vBGMap + $8a
+	dw vBGMap + $8b
+	dw vBGMap + $8c
+	dw vBGMap + $a7
+	dw vBGMap + $a8
+	dw vBGMap + $a9
+	dw vBGMap + $aa
+	dw vBGMap + $ab
+	dw vBGMap + $ac
+	dw vBGMap + $c7
+	dw vBGMap + $c8
+	dw vBGMap + $c9
+	dw vBGMap + $ca
+	dw vBGMap + $cb
+	dw vBGMap + $cc
+	dw vBGMap + $e7
+	dw vBGMap + $e8
+	dw vBGMap + $e9
+	dw vBGMap + $ea
+	dw vBGMap + $eb
+	dw vBGMap + $ec
 
-Data_102a4: ; 0x102a4
-	db $00, $07, $06, $01, $0E, $15, $14, $0F, $04, $0B, $0A, $05, $0C, $13, $12, $0D, $02, $09, $08, $03, $10, $17, $16, $11
+BillboardPicTileRevealOrder: ; 0x102a4
+; Each row below is a 2x2 block of tiles, which is what a single Voltorb or Shellder hit lights up.
+	db  0,  7,  6,  1
+	db 14, 21, 20, 15
+	db  4, 11, 10,  5
+	db 12, 19, 18, 13
+	db  2,  9,  8,  3
+	db 16, 23, 22, 17
 
-Func_102bc: ; 0x102bc
+QueueMonBillboardPalettes: ; 0x102bc
 	ld a, [wCurrentCatchEmMon]
 	ld c, a
 	ld b, $0
@@ -422,7 +443,7 @@ Func_102bc: ; 0x102bc
 	ldh [hBillboardPicPointer + 1], a
 	ld a, [hl]
 	ldh [hBillboardPicBank], a
-	ld de, wc1b8
+	ld de, wQueuedMonPalettesChunk
 	ld a, $10
 	ld [de], a
 	inc de
@@ -444,12 +465,12 @@ Func_102bc: ; 0x102bc
 	ld a, $0
 	ld [de], a
 	xor a
-	ld bc, wc1b8
-	ld de, LoadPalettes
+	ld bc, wQueuedMonPalettesChunk
+	ld de, LoadQueuedPalettes
 	call QueueGraphicsToLoadWithFunc
 	ret
 
-Func_10301: ; 0x10301
+QueueMonAnimatedPalettes: ; 0x10301
 	ld a, [wCurrentCatchEmMon]
 	ld c, a
 	ld b, $0
@@ -468,7 +489,7 @@ Func_10301: ; 0x10301
 	ldh [hBillboardPicPointer + 1], a
 	ld a, [hl]
 	ldh [hBillboardPicBank], a
-	ld de, wc1b8
+	ld de, wQueuedMonPalettesChunk
 	ld a, $10
 	ld [de], a
 	inc de
@@ -511,12 +532,12 @@ Func_10301: ; 0x10301
 	ld a, $0
 	ld [de], a
 	xor a
-	ld bc, wc1b8
-	ld de, LoadPalettes
+	ld bc, wQueuedMonPalettesChunk
+	ld de, LoadQueuedPalettes
 	call QueueGraphicsToLoadWithFunc
 	ret
 
-Func_10362: ; 0x10362
+QueueMonAnimatedPic: ; 0x10362
 	ld a, [wCurrentCatchEmMon]
 	ld c, a
 	ld b, $0
@@ -535,17 +556,21 @@ Func_10362: ; 0x10362
 	ldh [hBillboardPicPointer + 1], a
 	ld a, [hl]
 	ldh [hBillboardPicBank], a
-	ld de, wc150
+	ld de, wQueuedMonAnimatedPicChunks
 	ld bc, 0
 .loop
-	call Func_1038e
+	call QueueMonAnimatedPicChunk
 	inc c
 	ld a, c
-	cp $d
+	cp 13
 	jr nz, .loop
 	ret
 
-Func_1038e: ; 0x1038e
+QueueMonAnimatedPicChunk: ; 0x1038e
+; Builds and queues a chunk for one piece of the current mon's animated pic.
+; input:   c = index of the entry in MonAnimatedPicChunks
+;         de = pointer to the RAM buffer to build the chunk in
+; output: de = pointer to the next free byte in the RAM buffer
 	push bc
 	push de
 	ld a, c
@@ -553,7 +578,7 @@ Func_1038e: ; 0x1038e
 	add c
 	ld c, a
 	sla c
-	ld hl, Data_103c6
+	ld hl, MonAnimatedPicChunks
 	add hl, bc
 	ld a, [hli]
 	ld [de], a
@@ -585,32 +610,74 @@ Func_1038e: ; 0x1038e
 	pop bc
 	push de
 	xor a
-	ld de, Func_11d2
+	ld de, LoadQueuedTiles
 	call QueueGraphicsToLoadWithFunc
 	pop de
 	pop bc
 	ret
 
-Data_103c6: ; 0x103c6
-; TODO: this might have pointers in it
-	db $40, $04, $00, $89, $00, $00
-	db $40, $04, $40, $89, $40, $00
-	db $40, $04, $80, $89, $80, $00
-	db $40, $04, $C0, $89, $C0, $00
-	db $40, $04, $00, $8A, $00, $01
-	db $40, $04, $40, $8A, $40, $01
-	db $20, $02, $80, $8A, $80, $01
-	db $20, $02, $A0, $81, $A0, $01
-	db $40, $04, $C0, $81, $C0, $01
-	db $40, $04, $00, $82, $00, $02
-	db $40, $04, $40, $82, $40, $02
-	db $40, $04, $80, $82, $80, $02
-	db $40, $04, $C0, $82, $C0, $02
+MonAnimatedPicChunks: ; 0x103c6
+; Templates for the chunks that load a mon's animated pic. See QueueMonAnimatedPicChunk.
+; Each entry is 6 bytes:
+;        db cost, numTiles
+;        dw destination
+;        dw offset into the mon's animated pic
+	db $40, $04
+	dw vTilesSH tile $10
+	dw $0000
+
+	db $40, $04
+	dw vTilesSH tile $14
+	dw $0040
+
+	db $40, $04
+	dw vTilesSH tile $18
+	dw $0080
+
+	db $40, $04
+	dw vTilesSH tile $1c
+	dw $00c0
+
+	db $40, $04
+	dw vTilesSH tile $20
+	dw $0100
+
+	db $40, $04
+	dw vTilesSH tile $24
+	dw $0140
+
+	db $20, $02
+	dw vTilesSH tile $28
+	dw $0180
+
+	db $20, $02
+	dw vTilesOB tile $1a
+	dw $01a0
+
+	db $40, $04
+	dw vTilesOB tile $1c
+	dw $01c0
+
+	db $40, $04
+	dw vTilesOB tile $20
+	dw $0200
+
+	db $40, $04
+	dw vTilesOB tile $24
+	dw $0240
+
+	db $40, $04
+	dw vTilesOB tile $28
+	dw $0280
+
+	db $40, $04
+	dw vTilesOB tile $2c
+	dw $02c0
 
 LoadBillboardClearedTilemap: ; 0x10414
 	ld a, BANK(TileData_Billboard_Cleared)
 	ld bc, TileData_Billboard_Cleared
-	ld de, FillTileLists
+	ld de, FillQueuedTileIds
 	call QueueGraphicsToLoadWithFunc
 	ret
 
@@ -633,7 +700,7 @@ TileData_Billboard_Cleared: ; 0x10420
 LoadBillboardTilemap: ; 0x10432
 	ld a, BANK(TileData_Billboard_Normal)
 	ld bc, TileData_Billboard_Normal
-	ld de, LoadTileLists
+	ld de, LoadQueuedTileIds
 	call QueueGraphicsToLoadWithFunc
 	ret
 
@@ -863,55 +930,58 @@ BallCaptureAnimationData: ; 0x105e4
 	db $01, BALLCAPTURESPRITE_10
 	db $00  ; terminator
 
-Func_10611: ; 0x10611
-	and a ;if a NZ
+QueueCatchTextGfx: ; 0x10611
+; Queues the two tiles of the "CATCH!" text that light up for the given hit on the mon.
+; The first hit loads "CA", the second "TC", and the third "H!".
+; input:  a = number of times the mon has been hit
+	and a
 	ret z
-	dec a ;dec a
+	dec a
 	sla a
 	ld c, a
 	ld b, $0
-	ld hl, Data_1062a
-	add hl, bc ;load that graphics data and qeue it up
+	ld hl, CatchTextTileDataPointers
+	add hl, bc
 	ld a, [hli]
 	ld c, a
 	ld a, [hl]
 	ld b, a
-	ld a, BANK(Data_1062a)
-	ld de, Func_11d2
+	ld a, BANK(CatchTextTileDataPointers)
+	ld de, LoadQueuedTiles
 	call QueueGraphicsToLoadWithFunc
 	ret
 
-Data_1062a:
-	dw Data_10630
-	dw Data_10638
-	dw Data_10640
+CatchTextTileDataPointers:
+	dw CatchTextTileData1
+	dw CatchTextTileData2
+	dw CatchTextTileData3
 
-Data_10630:
+CatchTextTileData1:
 	db $20
 	db $02
-	dw $8ae0
+	dw vTilesSH tile $2e
 	dw CatchTextGfx + $00
 	db BANK(CatchTextGfx)
 	db $00
 
-Data_10638:
+CatchTextTileData2:
 	db $20
 	db $02
-	dw $8b00
+	dw vTilesSH tile $30
 	dw CatchTextGfx + $20
 	db BANK(CatchTextGfx)
 	db $00
 
-Data_10640:
+CatchTextTileData3:
 	db $20
 	db $02
-	dw $8b20
+	dw vTilesSH tile $32
 	dw CatchTextGfx + $40
 	db BANK(CatchTextGfx)
 	db $00
 
 Func_10648: ; 0x10648
-	call Func_10184
+	call UpdateBillboardPicIllumination
 	ld a, [wd54e]
 	dec a
 	ld [wd54e], a
@@ -1213,7 +1283,7 @@ Func_10848: ; 0x10848
 	call MainLoopUntilTextIsClear
 	ret
 
-Func_10871: ; 0x10871
+StartCatchEmMode_RedField: ; 0x10871
 	ld a, [wCurrentCatchEmMon]
 	ld c, a
 	ld b, $0
@@ -1263,13 +1333,13 @@ Func_10871: ; 0x10871
 
 .asm_108d3
 	callba ClearAllRedIndicators
-	callba Func_10184
+	callba UpdateBillboardPicIllumination
 	ldh a, [hGameBoyColorFlag]
 	and a
-	callba nz, Func_102bc
+	callba nz, QueueMonBillboardPalettes
 	ret
 
-Func_108f5: ; 0x108f5
+ConcludeCatchEmMode_RedField: ; 0x108f5
 	call ResetIndicatorStates
 	call OpenSlotCave
 	call SetLeftAndRightAlleyArrowIndicatorStates_RedField
@@ -1307,7 +1377,7 @@ BlankSaverSpaceTileDataRedField:
 	dw BlankSaverSpaceTileDataRedField3
 
 BlankSaverSpaceTileDataRedField1:
-	dw Func_11d2
+	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesSH tile $2e
 	dw StageRedFieldBottomBaseGameBoyColorGfx + $2e0
@@ -1315,7 +1385,7 @@ BlankSaverSpaceTileDataRedField1:
 	db $00
 
 BlankSaverSpaceTileDataRedField2:
-	dw Func_11d2
+	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesSH tile $30
 	dw StageRedFieldBottomBaseGameBoyColorGfx + $300
@@ -1323,7 +1393,7 @@ BlankSaverSpaceTileDataRedField2:
 	db $00
 
 BlankSaverSpaceTileDataRedField3:
-	dw Func_11d2
+	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesSH tile $32
 	dw StageRedFieldBottomBaseGameBoyColorGfx + $320
@@ -1335,7 +1405,7 @@ CaughtPokeballTileDataPointers:
 	dw CaughtPokeballTileData
 
 CaughtPokeballTileData:
-	dw Func_11d2
+	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesSH tile $2e
 	dw CaughtPokeballGfx
@@ -1348,7 +1418,7 @@ DoNothing_1098a: ; 0x1098a
 DoNothing_1098b: ; 0x1098b
 	ret
 
-Func_1098c: ; 0x1098c
+StartCatchEmMode_BlueField: ; 0x1098c
 	ld a, [wCurrentCatchEmMon]
 	ld c, a
 	ld b, $0
@@ -1391,13 +1461,13 @@ Func_1098c: ; 0x1098c
 	bit 0, a
 	ret z
 	callba Func_1c2cb
-	callba Func_10184
+	callba UpdateBillboardPicIllumination
 	ldh a, [hGameBoyColorFlag]
 	and a
-	callba nz, Func_102bc
+	callba nz, QueueMonBillboardPalettes
 	ret
 
-Func_109fc: ; 0x109fc
+ConcludeCatchEmMode_BlueField: ; 0x109fc
 	call ResetIndicatorStates
 	call OpenSlotCave
 	callba SetLeftAndRightAlleyArrowIndicatorStates_BlueField
@@ -1422,8 +1492,8 @@ Func_109fc: ; 0x109fc
 	call QueueGraphicsToLoad
 	ld a, [wPreviousNumPokeballs]
 	callba LoadPokeballsGraphics_RedField
-	ld hl, Data_10a88
-	ld a, BANK(Data_10a88)
+	ld hl, CaughtPokeballTileDataPointersBlueField
+	ld a, BANK(CaughtPokeballTileDataPointersBlueField)
 	call QueueGraphicsToLoad
 	ret
 
@@ -1434,7 +1504,7 @@ BlankSaverSpaceTileDataBlueField:
 	dw BlankSaverSpaceTileDataBlueField3
 
 BlankSaverSpaceTileDataBlueField1:
-	dw Func_11d2
+	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesSH tile $2e
 	dw StageBlueFieldBottomBaseGameBoyColorGfx + $2e0
@@ -1442,7 +1512,7 @@ BlankSaverSpaceTileDataBlueField1:
 	db $00
 
 BlankSaverSpaceTileDataBlueField2:
-	dw Func_11d2
+	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesSH tile $30
 	dw StageBlueFieldBottomBaseGameBoyColorGfx + $300
@@ -1450,19 +1520,19 @@ BlankSaverSpaceTileDataBlueField2:
 	db $00
 
 BlankSaverSpaceTileDataBlueField3:
-	dw Func_11d2
+	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesSH tile $32
 	dw StageBlueFieldBottomBaseGameBoyColorGfx + $320
 	db Bank(StageBlueFieldBottomBaseGameBoyColorGfx)
 	db $00
 
-Data_10a88:
+CaughtPokeballTileDataPointersBlueField:
 	db 1
-	dw Data_10a8b
+	dw CaughtPokeballTileDataBlueField
 
-Data_10a8b:
-	dw Func_11d2
+CaughtPokeballTileDataBlueField:
+	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesSH tile $2e
 	dw CaughtPokeballGfx

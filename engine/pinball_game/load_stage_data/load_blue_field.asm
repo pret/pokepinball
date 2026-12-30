@@ -223,10 +223,10 @@ Func_1c305: ; 0x1c305
 
 .asm_1c31f
 	callba Func_1c3ac
-	callba Func_10362
+	callba QueueMonAnimatedPic
 	ldh a, [hGameBoyColorFlag]
 	and a
-	callba nz, Func_10301
+	callba nz, QueueMonAnimatedPalettes
 	ld a, [wCapturingMon]
 	and a
 	ret z
@@ -307,10 +307,10 @@ Func_1c3ca: ; 0x1c3ca
 	ld [hli], a
 	dec b
 	jr nz, .asm_1c3cf
-	callba Func_10184
+	callba UpdateBillboardPicIllumination
 	ldh a, [hGameBoyColorFlag]
 	and a
-	callba nz, Func_102bc
+	callba nz, QueueMonBillboardPalettes
 	ret
 
 LoadEvolutionTrinketGraphics_BlueField: ; 0x1c3ee
@@ -383,7 +383,7 @@ LoadBillboardStatusBarGraphics_BlueField: ; 0x1c43c
 
 Func_1c46d: ; 0x1c46d
 	push af
-	callba Func_10611
+	callba QueueCatchTextGfx
 	pop af
 	dec a
 	jr nz, Func_1c46d

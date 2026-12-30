@@ -178,7 +178,7 @@ AgainTextOnTileData:
 	dw AgainTextOnTileData2
 
 AgainTextOffTileData1:
-	dw Func_11d2
+	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesSH tile $38
 	dw AgainTextOffGfx
@@ -186,7 +186,7 @@ AgainTextOffTileData1:
 	db $00
 
 AgainTextOffTileData2:
-	dw Func_11d2
+	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesSH tile $3a
 	dw AgainTextOffGfx + $20
@@ -194,7 +194,7 @@ AgainTextOffTileData2:
 	db $00
 
 AgainTextOnTileData1:
-	dw Func_11d2
+	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesSH tile $38
 	dw StageRedFieldBottomBaseGameBoyGfx + $380
@@ -202,7 +202,7 @@ AgainTextOnTileData1:
 	db $00
 
 AgainTextOnTileData2:
-	dw Func_11d2
+	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesSH tile $3a
 	dw StageRedFieldBottomBaseGameBoyGfx + $3a0
@@ -482,7 +482,7 @@ UpdateDiglettAnimations: ; 0x14990
 	jr .asm_149b6
 
 .asm_149a2
-	call Func_1130
+	call IsGraphicsQueueEmpty
 	ret nz
 	ld a, $14
 	ld [wLeftMapMoveDiglettAnimationCounter], a
@@ -502,7 +502,7 @@ UpdateDiglettAnimations: ; 0x14990
 	ret
 
 .asm_149c6
-	call Func_1130
+	call IsGraphicsQueueEmpty
 	ret nz
 	ld a, $14
 	ld [wRightMapMoveDiglettAnimationCounter], a
@@ -835,7 +835,7 @@ LoadCAVELightGraphics_RedField: ; 0x1523c
 	inc hl
 	ld b, [hl]
 	ld a, Bank(TileDataPointers_152dd)
-	ld de, LoadTileLists
+	ld de, LoadQueuedTileIds
 	call QueueGraphicsToLoadWithFunc
 	pop bc
 	ret
@@ -1071,7 +1071,7 @@ LoadPinballUpgradeTriggerGraphics_RedField: ; 0x15465
 	inc hl
 	ld b, [hl]
 	ld a, Bank(TileDataPointers_15511)
-	ld de, LoadTileLists
+	ld de, LoadQueuedTileIds
 	call QueueGraphicsToLoadWithFunc
 	pop bc
 	ret
@@ -1242,7 +1242,7 @@ TransitionPinballUpgradePalette: ; 0x155bb
 	inc hl
 	ld b, [hl]
 	ld a, BANK(PinballUpgradeTransitionPalettes)
-	ld de, LoadPalettes
+	ld de, LoadQueuedPalettes
 	call QueueGraphicsToLoadWithFunc
 	ret
 
@@ -3004,7 +3004,7 @@ LoadPokeballsGraphics_RedField: ; 0x174d4
 	ld a, [hli]
 	ld b, a
 	ld a, Bank(TileDataPointers_17528)
-	ld de, LoadTileLists
+	ld de, LoadQueuedTileIds
 	call QueueGraphicsToLoadWithFunc
 	ret
 

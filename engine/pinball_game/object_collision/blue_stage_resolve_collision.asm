@@ -1621,7 +1621,7 @@ UpdatePoliwag: ; 0x1dc95
 	ld a, [wPoliwagState]
 	cp $2
 	ret nz
-	call Func_1130
+	call IsGraphicsQueueEmpty
 	ret nz
 	ldh a, [hGameBoyColorFlag]
 	and a
@@ -2176,7 +2176,7 @@ LoadPinballUpgradeTriggerGraphics_BlueField: ; 0x1e484
 	inc hl
 	ld b, [hl]
 	ld a, Bank(TileDataPointers_1e520)
-	ld de, LoadTileLists
+	ld de, LoadQueuedTileIds
 	call QueueGraphicsToLoadWithFunc
 	pop bc
 	ret
@@ -2403,7 +2403,7 @@ LoadCAVELightGraphics_BlueField: ; 0x1e636
 	inc hl
 	ld b, [hl]
 	ld a, Bank(TileDataPointers_1e6d7)
-	ld de, LoadTileLists
+	ld de, LoadQueuedTileIds
 	call QueueGraphicsToLoadWithFunc
 	pop bc
 	ret
@@ -3480,7 +3480,7 @@ LoadPokeballsGraphics_BlueField: ; 0x1f265
 	ld a, [hli]
 	ld b, a
 	ld a, Bank(TileDataPointers_1f2b9)
-	ld de, LoadTileLists
+	ld de, LoadQueuedTileIds
 	call QueueGraphicsToLoadWithFunc
 	ret
 

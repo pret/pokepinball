@@ -23,7 +23,7 @@ TileData_168af: ; 0x168af
 	dw TileData_16906
 
 TileData_168b6: ; 0x168b6
-	dw Func_11d2
+	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesSH tile $50
 	dw StageRedFieldTopBaseGameBoyGfx + $260
@@ -31,7 +31,7 @@ TileData_168b6: ; 0x168b6
 	db $00
 
 TileData_168c0: ; 0x168c0
-	dw Func_11d2
+	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesSH tile $53
 	dw StageRedFieldTopBaseGameBoyGfx + $290
@@ -39,7 +39,7 @@ TileData_168c0: ; 0x168c0
 	db $00
 
 TileData_168ca: ; 0x168ca
-	dw Func_11d2
+	dw LoadQueuedTiles
 	db $10, $01
 	dw vTilesSH tile $56
 	dw StageRedFieldTopBaseGameBoyGfx + $2c0
@@ -47,7 +47,7 @@ TileData_168ca: ; 0x168ca
 	db $00
 
 TileData_168d4: ; 0x168d4
-	dw Func_11d2
+	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesSH tile $52
 	dw StageRedFieldTopBaseGameBoyGfx + $280
@@ -55,7 +55,7 @@ TileData_168d4: ; 0x168d4
 	db $00
 
 TileData_168de: ; 0x168de
-	dw Func_11d2
+	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesSH tile $55
 	dw StageRedFieldTopBaseGameBoyGfx + $2b0
@@ -63,7 +63,7 @@ TileData_168de: ; 0x168de
 	db $00
 
 TileData_168e8: ; 0x168e8
-	dw Func_11d2
+	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesSH tile $50
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $EA0
@@ -71,7 +71,7 @@ TileData_168e8: ; 0x168e8
 	db $00
 
 TileData_168f2: ; 0x168f2
-	dw Func_11d2
+	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesSH tile $51
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $10E0
@@ -79,7 +79,7 @@ TileData_168f2: ; 0x168f2
 	db $00
 
 TileData_168fc: ; 0x168fc
-	dw Func_11d2
+	dw LoadQueuedTiles
 	db $30, $03
 	dw vTilesSH tile $54
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $1110
@@ -87,7 +87,7 @@ TileData_168fc: ; 0x168fc
 	db $00
 
 TileData_16906: ; 0x16906
-	dw Func_11d2
+	dw LoadQueuedTiles
 	db $10, $01
 	dw vTilesSH tile $50
 	dw StageRedFieldTopBaseGameBoyGfx + $260
@@ -113,7 +113,7 @@ TileData_1691e: ;0x1691e
 	dw TileData_16947
 
 TileData_16921: ; 0x16921
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $06
 
 	db $03
@@ -131,7 +131,7 @@ TileData_16921: ; 0x16921
 	db $00
 
 TileData_16934: ; 0x16934
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $06
 
 	db $03
@@ -149,7 +149,7 @@ TileData_16934: ; 0x16934
 	db $00
 
 TileData_16947: ; 0x16947
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $06
 
 	db $03
@@ -179,7 +179,7 @@ TileData_16961: ; 0x16961
 	dw TileData_16972
 
 TileData_16964: ; 0x16964
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 
 	db $02
@@ -193,7 +193,7 @@ TileData_16964: ; 0x16964
 	db $00
 
 TileData_16972: ; 0x16972
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 
 	db $02
@@ -219,7 +219,7 @@ TileData_16987: ; 0x16987
 	dw TileData_16998
 
 TileData_1698a: ; 0x1698a
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 
 	db $02
@@ -233,7 +233,7 @@ TileData_1698a: ; 0x1698a
 	db $00
 
 TileData_16998: ; 0x16998
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 
 	db $02

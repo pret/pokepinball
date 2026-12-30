@@ -51,13 +51,13 @@ Func_2006b: ; 0x2006b
 	ld a, [wCurrentStage]
 	bit 0, a
 	jr z, .asm_20098
-	call Func_1130
+	call IsGraphicsQueueEmpty
 	jr nz, .asm_200a1
 	callba LoadBillboardClearedTilemap
-	callba Func_10362
+	callba QueueMonAnimatedPic
 	ldh a, [hGameBoyColorFlag]
 	and a
-	callba nz, Func_10301
+	callba nz, QueueMonAnimatedPalettes
 .asm_20098
 	ld a, $1
 	ld [wd5c6], a
@@ -71,7 +71,7 @@ ShowAnimatedCatchemPokemon_RedField: ; 0x200a3
 	ld a, [wCurrentStage]
 	bit 0, a
 	jr z, .asm_200af
-	call Func_1130
+	call IsGraphicsQueueEmpty
 	jr nz, .asm_200d1
 .asm_200af
 	callba ShowAnimatedWildMon
@@ -134,7 +134,7 @@ UpdateMonState_CatchemMode_RedField: ; 0x200d3
 	ld de, HitText
 	call LoadStationaryTextAndHeader
 	ld a, [wNumMonHits]
-	callba Func_10611 ;queue up a graphic based on number of mon hits
+	callba QueueCatchTextGfx ;queue up a graphic based on number of mon hits
 	ld c, $2
 	jr .UpdateMonAnimation
 
@@ -260,7 +260,7 @@ HandleVoltorbCollision_CatchemMode: ; 0x20230 resolve hitting a voltorb in catch
 	xor a
 	ld [wIndicatorStates + 9], a ;if 24, unmark voltorb arrow indicator
 .NotDoneFlipping
-	callba Func_10184 ;load billboard graphics?
+	callba UpdateBillboardPicIllumination
 	ld bc, OneHundredThousandPoints
 	callba AddBigBCD6FromQueue
 	ld bc, $0010

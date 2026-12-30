@@ -654,10 +654,10 @@ StartEvolutionMode_RedField: ; 0x10ebb
 	ld bc, $00e0
 	call LoadOrCopyVRAMData
 	callba ClearAllRedIndicators
-	callba Func_10184
+	callba UpdateBillboardPicIllumination
 	ldh a, [hGameBoyColorFlag]
 	and a
-	callba nz, Func_102bc
+	callba nz, QueueMonBillboardPalettes
 	ret
 
 InitialIndicatorStates_RedField: ; 0x10f3b
@@ -790,10 +790,10 @@ StartEvolutionMode_BlueField: ; 0x11061
 	ld bc, $00e0
 	call LoadOrCopyVRAMData
 	callba Func_1c2cb
-	callba Func_10184
+	callba UpdateBillboardPicIllumination
 	ldh a, [hGameBoyColorFlag]
 	and a
-	callba nz, Func_102bc
+	callba nz, QueueMonBillboardPalettes
 	ret
 
 InitialIndicatorStates_BlueField: ; 0x110ed
@@ -861,8 +861,8 @@ ConcludeEvolutionMode_BlueField: ; 0x11195
 	call QueueGraphicsToLoad
 	ld a, [wPreviousNumPokeballs]
 	callba LoadPokeballsGraphics_RedField
-	ld hl, Data_10a88
-	ld a, BANK(Data_10a88)
+	ld hl, CaughtPokeballTileDataPointersBlueField
+	ld a, BANK(CaughtPokeballTileDataPointersBlueField)
 	call QueueGraphicsToLoad
 	ret
 

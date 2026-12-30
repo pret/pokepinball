@@ -65,7 +65,7 @@ Data_194d0: ; 0x194d0
 	dw Data_194e8
 
 Data_194d3: ; 0x194d3
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $05 ; total number of tiles to load
 
 	db $01 ; number of tiles
@@ -87,7 +87,7 @@ Data_194d3: ; 0x194d3
 	db $00 ; terminator
 
 Data_194e8: ; 0x194e8
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $05 ; total number of tiles to load
 
 	db $01 ; number of tiles
@@ -121,7 +121,7 @@ Data_19504: ; 0x19504
 	dw Data_1951c
 
 Data_19507: ; 0x19507
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $05 ; total number of tiles to load
 
 	db $01 ; number of tiles
@@ -143,7 +143,7 @@ Data_19507: ; 0x19507
 	db $00 ; terminator
 
 Data_1951c: ; 0x1951c
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $05 ; total number of tiles to load
 
 	db $01 ; number of tiles

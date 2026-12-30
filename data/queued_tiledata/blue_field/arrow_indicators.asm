@@ -134,7 +134,7 @@ TileData_1ebe4: ; 0x1ebe4
 	dw TileData_1ed1f
 
 TileData_1ebe9: ; 0x1ebe9
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $03 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -152,7 +152,7 @@ TileData_1ebe9: ; 0x1ebe9
 	db $00 ; terminator
 
 TileData_1ebf9: ; 0x1ebf9
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $03 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -170,7 +170,7 @@ TileData_1ebf9: ; 0x1ebf9
 	db $00 ; terminator
 
 TileData_1ec09: ; 0x1ec09
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $03 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -188,7 +188,7 @@ TileData_1ec09: ; 0x1ec09
 	db $00 ; terminator
 
 TileData_1ec19: ; 0x1ec19
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $03 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -206,7 +206,7 @@ TileData_1ec19: ; 0x1ec19
 	db $00 ; terminator
 
 TileData_1ec29: ; 0x1ec29
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $03 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -224,7 +224,7 @@ TileData_1ec29: ; 0x1ec29
 	db $00 ; terminator
 
 TileData_1ec39: ; 0x1ec39
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $03 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -242,7 +242,7 @@ TileData_1ec39: ; 0x1ec39
 	db $00 ; terminator
 
 TileData_1ec49: ; 0x1ec49
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $03 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -260,7 +260,7 @@ TileData_1ec49: ; 0x1ec49
 	db $00 ; terminator
 
 TileData_1ec59: ; 0x1ec59
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $03 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -278,7 +278,7 @@ TileData_1ec59: ; 0x1ec59
 	db $00 ; terminator
 
 TileData_1ec69: ; 0x1ec69
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $03 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -296,7 +296,7 @@ TileData_1ec69: ; 0x1ec69
 	db $00 ; terminator
 
 TileData_1ec79: ; 0x1ec79
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $03 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -314,7 +314,7 @@ TileData_1ec79: ; 0x1ec79
 	db $00 ; terminator
 
 TileData_1ec89: ; 0x1ec89
-	dw Func_11d2
+	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesBG tile $15
 	dw StageBlueFieldBottomBaseGameBoyGfx + $950
@@ -322,7 +322,7 @@ TileData_1ec89: ; 0x1ec89
 	db $00
 
 TileData_1ec93: ; 0x1ec93
-	dw Func_11d2
+	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesBG tile $15
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $1F40
@@ -330,7 +330,7 @@ TileData_1ec93: ; 0x1ec93
 	db $00
 
 TileData_1ec9d: ; 0x1ec9d
-	dw Func_11d2
+	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesBG tile $15
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $1F60
@@ -338,7 +338,7 @@ TileData_1ec9d: ; 0x1ec9d
 	db $00
 
 TileData_1eca7: ; 0x1eca7
-	dw Func_11d2
+	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesBG tile $15
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $1F80
@@ -346,7 +346,7 @@ TileData_1eca7: ; 0x1eca7
 	db $00
 
 TileData_1ecb1: ; 0x1ecb1
-	dw Func_11d2
+	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesBG tile $19
 	dw StageBlueFieldBottomBaseGameBoyGfx + $990
@@ -354,7 +354,7 @@ TileData_1ecb1: ; 0x1ecb1
 	db $00
 
 TileData_1ecbb: ; 0x1ecbb
-	dw Func_11d2
+	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesBG tile $1B
 	dw StageBlueFieldBottomBaseGameBoyGfx + $9B0
@@ -362,7 +362,7 @@ TileData_1ecbb: ; 0x1ecbb
 	db $00
 
 TileData_1ecc5: ; 0x1ecc5
-	dw Func_11d2
+	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesBG tile $19
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $2270
@@ -370,7 +370,7 @@ TileData_1ecc5: ; 0x1ecc5
 	db $00
 
 TileData_1eccf: ; 0x1eccf
-	dw Func_11d2
+	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesBG tile $1B
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $2290
@@ -378,7 +378,7 @@ TileData_1eccf: ; 0x1eccf
 	db $00
 
 TileData_1ecd9: ; 0x1ecd9
-	dw Func_11d2
+	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesBG tile $19
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $22B0
@@ -386,7 +386,7 @@ TileData_1ecd9: ; 0x1ecd9
 	db $00
 
 TileData_1ece3: ; 0x1ece3
-	dw Func_11d2
+	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesBG tile $1B
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $22D0
@@ -394,7 +394,7 @@ TileData_1ece3: ; 0x1ece3
 	db $00
 
 TileData_1eced: ; 0x1eced
-	dw Func_11d2
+	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesBG tile $19
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $22F0
@@ -402,7 +402,7 @@ TileData_1eced: ; 0x1eced
 	db $00
 
 TileData_1ecf7: ; 0x1ecf7
-	dw Func_11d2
+	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesBG tile $1B
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $2310
@@ -410,7 +410,7 @@ TileData_1ecf7: ; 0x1ecf7
 	db $00
 
 TileData_1ed01: ; 0x1ed01
-	dw Func_11d2
+	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesBG tile $23
 	dw StageBlueFieldBottomBaseGameBoyGfx + $A30
@@ -418,7 +418,7 @@ TileData_1ed01: ; 0x1ed01
 	db $00
 
 TileData_1ed0b: ; 0x1ed0b
-	dw Func_11d2
+	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesBG tile $25
 	dw StageBlueFieldBottomBaseGameBoyGfx + $A50
@@ -426,7 +426,7 @@ TileData_1ed0b: ; 0x1ed0b
 	db $00
 
 TileData_1ed15: ; 0x1ed15
-	dw Func_11d2
+	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesBG tile $23
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $1C00
@@ -434,7 +434,7 @@ TileData_1ed15: ; 0x1ed15
 	db $00
 
 TileData_1ed1f: ; 0x1ed1f
-	dw Func_11d2
+	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesBG tile $25
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $1C20
@@ -442,7 +442,7 @@ TileData_1ed1f: ; 0x1ed1f
 	db $00
 
 TileData_1ed29: ; 0x1ed29
-	dw Func_11d2
+	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesBG tile $23
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $1C40
@@ -450,7 +450,7 @@ TileData_1ed29: ; 0x1ed29
 	db $00
 
 TileData_1ed33: ; 0x1ed33
-	dw Func_11d2
+	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesBG tile $25
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $1C60
@@ -458,7 +458,7 @@ TileData_1ed33: ; 0x1ed33
 	db $00
 
 TileData_1e3d: ; 0x1e3d
-	dw Func_11d2
+	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesBG tile $23
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $1C80
@@ -466,7 +466,7 @@ TileData_1e3d: ; 0x1e3d
 	db $00
 
 TileData_1ed47: ; 0x1ed47
-	dw Func_11d2
+	dw LoadQueuedTiles
 	db $20, $02
 	dw vTilesBG tile $25
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $1CA0
@@ -601,7 +601,7 @@ TileData_1edc6: ; 0x1edc6
 	dw TileData_1eefb
 
 TileData_1edc9: ; 0x1edc9
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $03 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -619,7 +619,7 @@ TileData_1edc9: ; 0x1edc9
 	db $00 ; terminator
 
 TileData_1edd9: ; 0x1edd9
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $03 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -637,7 +637,7 @@ TileData_1edd9: ; 0x1edd9
 	db $00 ; terminator
 
 TileData_1ede9: ; 0x1ede9
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $03 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -655,7 +655,7 @@ TileData_1ede9: ; 0x1ede9
 	db $00 ; terminator
 
 TileData_1edf9: ; 0x1edf9
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $03 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -673,7 +673,7 @@ TileData_1edf9: ; 0x1edf9
 	db $00 ; terminator
 
 TileData_1ee09: ; 0x1ee09
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $03 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -691,7 +691,7 @@ TileData_1ee09: ; 0x1ee09
 	db $00 ; terminator
 
 TileData_1ee19: ; 0x1ee19
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $03 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -709,7 +709,7 @@ TileData_1ee19: ; 0x1ee19
 	db $00 ; terminator
 
 TileData_1ee29: ; 0x1ee29
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $03 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -727,7 +727,7 @@ TileData_1ee29: ; 0x1ee29
 	db $00 ; terminator
 
 TileData_1ee39: ; 0x1ee39
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $03 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -745,7 +745,7 @@ TileData_1ee39: ; 0x1ee39
 	db $00 ; terminator
 
 TileData_1ee49: ; 0x1ee49
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $03 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -763,7 +763,7 @@ TileData_1ee49: ; 0x1ee49
 	db $00 ; terminator
 
 TileData_1ee59: ; 0x1ee59
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $03 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -781,7 +781,7 @@ TileData_1ee59: ; 0x1ee59
 	db $00 ; terminator
 
 TileData_1ee69: ; 0x1ee69
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -795,7 +795,7 @@ TileData_1ee69: ; 0x1ee69
 	db $00 ; terminator
 
 TileData_1ee75: ; 0x1ee75
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -809,7 +809,7 @@ TileData_1ee75: ; 0x1ee75
 	db $00 ; terminator
 
 TileData_1ee81: ; 0x1ee81
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -823,7 +823,7 @@ TileData_1ee81: ; 0x1ee81
 	db $00 ; terminator
 
 TileData_1ee8d: ; 0x1ee8d
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
 	db $01 ; number of tiles
@@ -837,7 +837,7 @@ TileData_1ee8d: ; 0x1ee8d
 	db $00 ; terminator
 
 TileData_1ee99: ; 0x1ee99
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
 
 	db $02 ; number of tiles
@@ -851,7 +851,7 @@ TileData_1ee99: ; 0x1ee99
 	db $00 ; terminator
 
 TileData_1eea7: ; 0x1eea7
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
 
 	db $02 ; number of tiles
@@ -865,7 +865,7 @@ TileData_1eea7: ; 0x1eea7
 	db $00 ; terminator
 
 TileData_1eeb5: ; 0x1eeb5
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
 
 	db $02 ; number of tiles
@@ -879,7 +879,7 @@ TileData_1eeb5: ; 0x1eeb5
 	db $00 ; terminator
 
 TileData_1eec3: ; 0x1eec3
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
 
 	db $02 ; number of tiles
@@ -893,7 +893,7 @@ TileData_1eec3: ; 0x1eec3
 	db $00 ; terminator
 
 TileData_1eed1: ; 0x1eed1
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
 
 	db $02 ; number of tiles
@@ -907,7 +907,7 @@ TileData_1eed1: ; 0x1eed1
 	db $00 ; terminator
 
 TileData_1eedf: ; 0x1eedf
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
 
 	db $02 ; number of tiles
@@ -921,7 +921,7 @@ TileData_1eedf: ; 0x1eedf
 	db $00 ; terminator
 
 TileData_1eeed: ; 0x1eeed
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
 
 	db $02 ; number of tiles
@@ -935,7 +935,7 @@ TileData_1eeed: ; 0x1eeed
 	db $00 ; terminator
 
 TileData_1eefb: ; 0x1eefb
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
 
 	db $02 ; number of tiles

@@ -101,8 +101,8 @@ Start: ; 0x150
 	call WriteDMACodeToHRAM
 	call ClearSpriteBuffer
 	xor a
-	ld [wd7fb], a
-	ld [wd7fc], a
+	ld [wGraphicsQueueWriteIndex], a
+	ld [wGraphicsQueueReadIndex], a
 	ld [wd7fd], a
 	ldh [hStatIntrRoutine], a
 	ldh [hSerialIntrRoutine], a
@@ -200,8 +200,8 @@ SoftReset:
 	call WriteDMACodeToHRAM
 	call ClearSpriteBuffer
 	xor a
-	ld [wd7fb], a
-	ld [wd7fc], a
+	ld [wGraphicsQueueWriteIndex], a
+	ld [wGraphicsQueueReadIndex], a
 	ld [wd7fd], a
 	ldh [hStatIntrRoutine], a
 	ldh [hSerialIntrRoutine], a
@@ -255,7 +255,7 @@ VBlank: ; 0x2f2
 	call hPushSprite ; sprite DMA transfer
 	ldh a, [hLCDC]
 	ldh [rLCDC], a
-	call Func_113a
+	call ProcessQueuedGraphics
 	ei
 	ldh a, [rLY]
 	cp $90
@@ -1191,14 +1191,16 @@ StatIntrNothing5: ; 0x10a7
 QueueGraphicsToLoad: ; 0x10aa
 ; Queues graphics data to be loaded into VRAM at the next available time.
 ; See the data/queued_tiledata/ directory to view the data that is loaded by this function.
-; Input: hl = pointer to async tile data header
-;			  	byte 1 = number of chunks to load
-;				2*(byte 1) = list of pointers to chunks
-;		  a = bank of async tile data
+; Input: hl = pointer to chunk table with the following format
+;             db numChunks
+;             dw pointer to each chunk
+;         a = bank of the chunk table and its chunks
+; Each chunk starts with a pointer to its worker function, followed by the "cost" byte
+; and list expected by QueueGraphicsToLoadWithFunc.
 	ld c, a
 	ld a, [hli]
 	ld b, a
-.loop
+.foreachChunk
 	push bc
 	ld a, c
 	ld c, [hl]
@@ -1218,15 +1220,21 @@ QueueGraphicsToLoad: ; 0x10aa
 	pop hl
 	pop bc
 	dec b
-	jr nz, .loop
+	jr nz, .foreachChunk
 	ret
 
 QueueGraphicsToLoadWithFunc: ; 0x10c5
-; Queues graphics data to be loaded into VRAM with the given function at the next available time.
-; See the data/queued_tiledata/ directory to view the data that is loaded by this function.
-; Input: de: function that is responsible for loading the chunk of VRAM data
-;		 hl: pointer to data
-;		  a: bank of data
+; Queues a chunk of graphics data to be loaded into VRAM by the given worker function.
+; If the LCD is on, the chunk is loaded during an upcoming VBlank. If the LCD is off,
+; the entire queue is processed immediately. See the data/queued_tiledata/ directory to
+; view the data that is loaded by this function.
+; Input: de = worker function that is responsible for loading the chunk of VRAM data
+;        bc = pointer to the chunk's "cost" byte, followed by the list consumed by the worker function.
+;             The cost is the total number of bytes the worker function will write.
+;         a = bank of the chunk (0 if the chunk is in RAM)
+; Chunks are grouped into batches, and one batch is loaded per VBlank. A chunk joins
+; the current batch if its cost plus the batch's cost is less than $30. Otherwise, it starts
+; a new batch. Each chunk adds its cost + 4 to the current batch's cost.
 	push af
 	ldh a, [rLCDC]
 	bit 7, a
@@ -1237,9 +1245,9 @@ QueueGraphicsToLoadWithFunc: ; 0x10c5
 	jr nc, .wait_ly
 .skip_wait_ly
 	pop af
-	ld hl, wd7fb
+	ld hl, wGraphicsQueueWriteIndex
 	ld l, [hl]
-	ld h, wcb00 / $100
+	ld h, wGraphicsQueueListPointersLo / $100
 	inc bc
 	ld [hl], c
 	inc h
@@ -1259,26 +1267,26 @@ QueueGraphicsToLoadWithFunc: ; 0x10c5
 	ld [MBC5RomBank], a
 	dec bc
 	ld a, [bc]
-	ld hl, wd7fa
+	ld hl, wGraphicsQueueBatchCost
 	add [hl]
 	cp $30
-	jr c, .size_okay
+	jr c, .gotBatchCost
 	ld a, [bc]
 	ld e, $0
-.size_okay
+.gotBatchCost
 	add $4
 	ld [hl], a
 	pop af
 	ldh [hLoadedROMBank], a
 	ld [MBC5RomBank], a
-	ld hl, wd7fb
+	ld hl, wGraphicsQueueWriteIndex
 	ld l, [hl]
-	ld h, wca00 / $100
+	ld h, wGraphicsQueueBatchFlags / $100
 	inc l
 	ld [hl], $0
 	dec l
 	ld [hl], e
-	ld hl, wd7fb
+	ld hl, wGraphicsQueueWriteIndex
 	inc [hl]
 	ldh a, [rLCDC]
 	bit 7, a
@@ -1287,33 +1295,36 @@ QueueGraphicsToLoadWithFunc: ; 0x10c5
 	push af
 	res 0, a
 	ldh [rIE], a
-	call Func_113a
+	call ProcessQueuedGraphics
 	pop af
 	ldh [rIE], a
 	ret
 
-Func_1129: ; 0x1129
-	ld a, [wd7fb]
-	ld [wd7fc], a
+ClearQueuedGraphics: ; 0x1129
+	ld a, [wGraphicsQueueWriteIndex]
+	ld [wGraphicsQueueReadIndex], a
 	ret
 
-Func_1130: ; 0x1130
+IsGraphicsQueueEmpty: ; 0x1130
+; Checks whether all queued graphics have been loaded.
+; output: z flag is set if the queue is empty
 	push hl
-	ld a, [wd7fb]
-	ld hl, wd7fc
+	ld a, [wGraphicsQueueWriteIndex]
+	ld hl, wGraphicsQueueReadIndex
 	cp [hl]
 	pop hl
 	ret
 
-Func_113a: ; 0x113a
-	ld hl, wd7fc
-	ld a, [wd7fb]
+ProcessQueuedGraphics: ; 0x113a
+; Called every VBlank. Runs one batch of queued chunks.
+	ld hl, wGraphicsQueueReadIndex
+	ld a, [wGraphicsQueueWriteIndex]
 	cp [hl]
 	ret z
 	ld l, [hl]
 	ld h, $ca
 	ld [hl], $ff
-.loop
+.foreachChunk
 	ld a, [hl]
 	and a
 	jr z, .done
@@ -1339,29 +1350,32 @@ Func_113a: ; 0x113a
 	ld [MBC5RomBank], a
 	pop hl
 	inc l
-	jr .loop
+	jr .foreachChunk
 
 .done
 	ld a, l
-	ld [wd7fc], a
-	ld hl, wd7fb
+	ld [wGraphicsQueueReadIndex], a
+	ld hl, wGraphicsQueueWriteIndex
 	cp [hl]
 	ret nz
 	xor a
-	ld [wd7fa], a
+	ld [wGraphicsQueueBatchCost], a
 	ret
 
 JumpToHL: ; 0x117a
 	jp hl
 
-LoadTileLists: ; 0x117b
-; Loads a series of defined tile ids into VRAM
+LoadQueuedTileIds: ; 0x117b
+; Part of the queued graphics system. Loads a series of defined tile ids into VRAM
 ; input:  de = pointer to data structure
-; data structure:  list of VRAM tile data with the following format
-;        [num tiles][destination pointer][list of tile ids]
+; data structure:  list of entries with the following format
+;        db numTiles
+;        dw destination
+;        db tileIds...  ; numTiles bytes
+;        terminated with db $00
 	ld h, d
 	ld l, e
-.loadTileSequence
+.foreachListEntry
 	ld a, [hli]
 	and a
 	ret z
@@ -1370,26 +1384,41 @@ LoadTileLists: ; 0x117b
 	ld e, a
 	ld a, [hli]
 	ld d, a  ; de = destination for tile data
-.loadTileData
+.foreachTileId
 	ld a, [hli]
 	ld [de], a
 	inc de
 	dec b
-	jr nz, .loadTileData
-	jr .loadTileSequence
+	jr nz, .foreachTileId
+	jr .foreachListEntry
 
-LoadTileListsBank1: ; 0x118d
+LoadQueuedCgbAttributes: ; 0x118d
+; Part of the queued graphics system. Loads a series of defined CGB attributes into VRAM bank 1.
+; input:  de = pointer to data structure
+; data structure:  list of entries with the following format
+;        db numAttributes
+;        dw destination
+;        db attributes...  ; numAttributes bytes
+;        terminated with db $00
 	ld a, $1
 	ldh [rVBK], a
-	call LoadTileLists
+	call LoadQueuedTileIds
 	xor a
 	ldh [rVBK], a
 	ret
 
-Func_1198:
+FillQueuedSequentialTileIds:
+; Part of the queued graphics system. Loads runs of consecutive incrementing tile ids into VRAM.
+; input:  de = pointer to data structure
+; data structure:  list of entries with the following format
+;        db (numTiles << 1) | hasStartTileId
+;        dw destination
+;        db startTileId  ; only present if hasStartTileId is $1
+;        terminated with db $00
+; The first run in a list must always supply a startTileId.
 	ld h, d
 	ld l, e
-.asm_119a
+.foreachListEntry
 	ld a, [hli]
 	and a
 	ret z
@@ -1399,29 +1428,31 @@ Func_1198:
 	ld a, [hli]
 	ld d, a
 	srl b
-	jr nc, .asm_11a8
+	jr nc, .gotStartTileId
 	ld a, [hli]
 	ld c, a
-.asm_11a8
+.gotStartTileId
 	push hl
 	ld h, d
 	ld l, e
 	ld a, c
-.asm_11ac
+.foreachTileId
 	ld [hli], a
 	inc a
 	dec b
-	jr nz, .asm_11ac
+	jr nz, .foreachTileId
 	ld c, a
 	pop hl
-	jr .asm_119a
+	jr .foreachListEntry
 
-FillTileLists: ; 11b5 (0:11b5)
-; Loads a series of defined tile ids into VRAM
+FillQueuedTileIds: ; 11b5 (0:11b5)
+; Part of the queued graphics system. Fills runs of VRAM with a single repeated tile id.
 ; input:  de = pointer to data structure
-; data structure: list of VRAM tile data with the following format
-;        [num tiles][destination pointer][tile id]
-;        with num tiles == 0 as the terminal value
+; data structure:  list of entries with the following format
+;        db numTiles
+;        dw destination
+;        db tileId
+;        terminated with db $00
 	ld h, d
 	ld l, e
 .foreachListEntry
@@ -1441,20 +1472,36 @@ FillTileLists: ; 11b5 (0:11b5)
 	jr nz, .foreachTile
 	jr .foreachListEntry
 
-FillTileListsBank1: ; 0x11c7
+FillQueuedCgbAttributes: ; 0x11c7
+; Part of the queued graphics system. Fills runs of VRAM bank 1 with a single repeated CGB attribute.
+; input:  de = pointer to data structure
+; data structure:  list of entries with the following format
+;        db numAttributes
+;        dw destination
+;        db attribute
+;        terminated with db $00
 	ld a, $1
 	ldh [rVBK], a
-	call FillTileLists
+	call FillQueuedTileIds
 	xor a
 	ldh [rVBK], a
 	ret
 
-Func_11d2:
+LoadQueuedTiles:
+; Part of the queued graphics system. During VBlank, copies a sequential set
+; of tiles to VRAM from an arbitrary ROM bank.
+; input: de = pointer to data structure
+; data structure:  list of entries with the following format
+;        db numTiles
+;        dw destination
+;        dw source
+;        db sourceBank
+;        terminated with db $00
 	ld h, d
 	ld l, e
 	ldh a, [hLoadedROMBank]
 	ldh [hFF94], a
-.asm_11d8
+.foreachListEntry
 	ld a, [hli]
 	and a
 	ret z
@@ -1475,7 +1522,7 @@ Func_11d2:
 	ld l, c
 	ldh a, [hFF95]
 	ld b, a
-.asm_11f1
+.foreachTile
 	ld a, [hli]
 	ld [de], a
 	inc e
@@ -1525,29 +1572,38 @@ Func_11d2:
 	ld [de], a
 	inc de
 	dec b
-	jr nz, .asm_11f1
+	jr nz, .foreachTile
 	pop hl
 	ldh a, [hFF94]
 	ldh [hLoadedROMBank], a
 	ld [MBC5RomBank], a
-	jr .asm_11d8
+	jr .foreachListEntry
 
-Func_122e:
+LoadQueuedCgbAttributesFar:
+; Part of the queued graphics system. During VBlank, copies bytes from an arbitrary
+; ROM bank into VRAM bank 1. Used to load CGB background attributes (e.g. palette maps).
+; input:  de = pointer to data structure
+; data structure:  list of entries with the following format
+;        db numBytes
+;        dw destination
+;        dw source
+;        db sourceBank
+;        terminated with db $00
 	ld a, $1
 	ldh [rVBK], a
 	ld h, d
 	ld l, e
 	ldh a, [hLoadedROMBank]
 	ldh [hFF94], a
-.asm_1238
+.foreachListEntry
 	ld a, [hli]
 	and a
-	jr nz, .asm_1240
+	jr nz, .loadEntry
 	xor a
 	ldh [rVBK], a
 	ret
 
-.asm_1240
+.loadEntry
 	ldh [hFF95], a
 	ld a, [hli]
 	ld e, a
@@ -1565,29 +1621,32 @@ Func_122e:
 	ld l, c
 	ldh a, [hFF95]
 	ld b, a
-.asm_1256
+.foreachByte
 	ld a, [hli]
 	ld [de], a
 	inc de
 	dec b
-	jr nz, .asm_1256
+	jr nz, .foreachByte
 	pop hl
 	ldh a, [hFF94]
 	ldh [hLoadedROMBank], a
 	ld [MBC5RomBank], a
-	jr .asm_1238
+	jr .foreachListEntry
 
-LoadPalettes:
-; Loads either BG or OAM palette data
-; de = pointer to palette data
-;      first byte is number of colors to load
-;      second byte determines BG or OAM palette data
-;      third and fourth byte are a pointer to actual color data
-;      fifth byte is Bank of actual color data
-;      $00 marks the end of the list
+LoadQueuedPalettes:
+; Part of the queued graphics system. During VBlank, copies colors from an arbitrary
+; ROM bank into CGB palette memory.
+; input:  de = pointer to data structure
+; data structure:  list of entries with the following format
+;        db numColors      ; 2 bytes per color
+;        db paletteOffset  ; byte offset into palette memory: (palette * 8) + (color * 2)
+;                          ; bit 6 clear = BG palettes, bit 6 set = OBJ palettes
+;        dw source
+;        db sourceBank
+;        terminated with db $00
 	ld h, d
 	ld l, e
-.loop
+.foreachListEntry
 	ld a, [hli]
 	and a
 	ret z
@@ -1595,10 +1654,10 @@ LoadPalettes:
 	ld a, [hli]
 	bit 6, a
 	ld de, rBGPI
-	jr z, .asm_127a
+	jr z, .gotPaletteRegister
 	res 6, a
 	ld de, rOBPI
-.asm_127a
+.gotPaletteRegister
 	set 7, a
 	ld [de], a
 	inc de
@@ -1616,18 +1675,18 @@ LoadPalettes:
 	ld l, c
 	ldh a, [hFF94]
 	ld b, a
-.loadColor
+.foreachColor
 	ld a, [hli]
 	ld [de], a
 	ld a, [hli]
 	ld [de], a
 	dec b
-	jr nz, .loadColor
+	jr nz, .foreachColor
 	pop hl
 	pop af
 	ldh [hLoadedROMBank], a
 	ld [MBC5RomBank], a
-	jr .loop
+	jr .foreachListEntry
 
 INCLUDE "home/sgb.asm"
 INCLUDE "home/serial.asm"

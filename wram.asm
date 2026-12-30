@@ -56,10 +56,10 @@ wPokedexFontBuffer:: ; 0xc010
 ; This buffer is copied directly to VRAM tile data. There is room for 10 characters worth of the widest text character.
 	ds 10 * $20
 
-wc150:: ; 0xc150
+wQueuedMonAnimatedPicChunks:: ; 0xc150
 	ds $68
 
-wc1b8:: ; 0xc1b8
+wQueuedMonPalettesChunk:: ; 0xc1b8
 	ds $c8
 
 wSendHighScoresTopBarTilemap:: ; 0xc280
@@ -91,11 +91,19 @@ wBottomMessageBuffer:: ; 0xc600
 wStageCollisionMap:: ; 0xc700
 	ds $300
 
-wca00::
+wGraphicsQueueBatchFlags::
 	ds $100
 
-wcb00:: ; 0xcb00
-	ds $500
+wGraphicsQueueListPointersLo:: ; 0xcb00
+	ds $100
+wGraphicsQueueListPointersHi:: ; 0xcc00
+	ds $100
+wGraphicsQueueBanks:: ; 0xcd00
+	ds $100
+wGraphicsQueueWorkerFuncsLo:: ; 0xce00
+	ds $100
+wGraphicsQueueWorkerFuncsHi:: ; 0xcf00
+	ds $100
 
 SECTION "WRAM Bank 1", WRAMX
 
@@ -1911,13 +1919,13 @@ wNoCollisionApplied:: ; 0xd7f8
 wInGameMenuIndex:: ; 0xd7f9
 	ds $1
 
-wd7fa:: ; 0xd7fa
+wGraphicsQueueBatchCost:: ; 0xd7fa
 	ds $1
 
-wd7fb:: ; 0xd7fb
+wGraphicsQueueWriteIndex:: ; 0xd7fb
 	ds $1
 
-wd7fc:: ; 0xd7fc
+wGraphicsQueueReadIndex:: ; 0xd7fc
 	ds $1
 
 wd7fd:: ; 0xd7fd

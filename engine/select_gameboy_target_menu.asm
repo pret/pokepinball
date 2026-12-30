@@ -72,7 +72,7 @@ LoadGameboyTargetMenuGfx: ; 0x8049
 	call LoadVideoData
 	ld a, Bank(SelectGameboyTarget_TileData)
 	ld bc, SelectGameboyTarget_TileData
-	ld de, LoadTileLists
+	ld de, LoadQueuedTileIds
 	call QueueGraphicsToLoadWithFunc
 	ret
 
@@ -188,14 +188,14 @@ SelectCGBOrDMG: ; 0x8104
 	jr nz, .cgb
 	ld a, Bank(DMGSelected_TileData)
 	ld bc, DMGSelected_TileData
-	ld de, LoadTileLists
+	ld de, LoadQueuedTileIds
 	call QueueGraphicsToLoadWithFunc
 	ret
 
 .cgb
 	ld a, Bank(CGBSelected_TileData)
 	ld bc, CGBSelected_TileData
-	ld de, LoadTileLists
+	ld de, LoadQueuedTileIds
 	call QueueGraphicsToLoadWithFunc
 	ret
 

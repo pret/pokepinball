@@ -55,7 +55,7 @@ Data_19be1: ; 0x19be1
 	dbw $1, TileListData_19bfd
 
 TileListData_19be4: ; 0x19be4
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $09
 	db $02
 	dw vBGMap + $113
@@ -72,7 +72,7 @@ TileListData_19be4: ; 0x19be4
 	db $00 ; terminator
 
 TileListData_19bfd: ; 0x19bfd
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $09
 	db $02
 	dw vBGMap + $113
@@ -99,7 +99,7 @@ Data_19c1d: ; 0x19c1d
 	dbw $1, Data_19c39
 
 Data_19c20: ; 0x19c20
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $09
 	db $02
 	dw vBGMap + $113
@@ -116,7 +116,7 @@ Data_19c20: ; 0x19c20
 	db $00  ; terminator
 
 Data_19c39: ; 0x19c39
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $09
 	db $02
 	dw vBGMap + $113

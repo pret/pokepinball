@@ -498,7 +498,7 @@ DiglettTileDataPointer_1a257: ; 0x1a257
 	dbw $01, DiglettTileData_1aac6
 
 DiglettTileData_1a25a: ; 0x1a25a
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9861
@@ -509,7 +509,7 @@ DiglettTileData_1a25a: ; 0x1a25a
 	db $00  ; terminator
 
 DiglettTileData_1a268: ; 0x1a268
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9861
@@ -520,7 +520,7 @@ DiglettTileData_1a268: ; 0x1a268
 	db $00  ; terminator
 
 DiglettTileData_1a276: ; 0x1a276
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9861
@@ -531,7 +531,7 @@ DiglettTileData_1a276: ; 0x1a276
 	db $00  ; terminator
 
 DiglettTileData_1a284: ; 0x1a284
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9861
@@ -542,7 +542,7 @@ DiglettTileData_1a284: ; 0x1a284
 	db $00  ; terminator
 
 DiglettTileData_1a292: ; 0x1a292
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9861
@@ -553,7 +553,7 @@ DiglettTileData_1a292: ; 0x1a292
 	db $00  ; terminator
 
 DiglettTileData_1a2a0: ; 0x1a2a0
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98A1
@@ -564,7 +564,7 @@ DiglettTileData_1a2a0: ; 0x1a2a0
 	db $00  ; terminator
 
 DiglettTileData_1a2ae: ; 0x1a2ae
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98A1
@@ -575,7 +575,7 @@ DiglettTileData_1a2ae: ; 0x1a2ae
 	db $00  ; terminator
 
 DiglettTileData_1a2bc: ; 0x1a2bc
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98A1
@@ -586,7 +586,7 @@ DiglettTileData_1a2bc: ; 0x1a2bc
 	db $00  ; terminator
 
 DiglettTileData_1a2ca: ; 0x1a2ca
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98A1
@@ -597,7 +597,7 @@ DiglettTileData_1a2ca: ; 0x1a2ca
 	db $00  ; terminator
 
 DiglettTileData_1a2d8: ; 0x1a2d8
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98A1
@@ -608,7 +608,7 @@ DiglettTileData_1a2d8: ; 0x1a2d8
 	db $00  ; terminator
 
 DiglettTileData_1a2e6: ; 0x1a2e6
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98E1
@@ -619,7 +619,7 @@ DiglettTileData_1a2e6: ; 0x1a2e6
 	db $00  ; terminator
 
 DiglettTileData_1a2f4: ; 0x1a2f4
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98E1
@@ -630,7 +630,7 @@ DiglettTileData_1a2f4: ; 0x1a2f4
 	db $00  ; terminator
 
 DiglettTileData_1a302: ; 0x1a302
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98E1
@@ -641,7 +641,7 @@ DiglettTileData_1a302: ; 0x1a302
 	db $00  ; terminator
 
 DiglettTileData_1a310: ; 0x1a310
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98E1
@@ -652,7 +652,7 @@ DiglettTileData_1a310: ; 0x1a310
 	db $00  ; terminator
 
 DiglettTileData_1a31e: ; 0x1a31e
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98E1
@@ -663,7 +663,7 @@ DiglettTileData_1a31e: ; 0x1a31e
 	db $00  ; terminator
 
 DiglettTileData_1a32c: ; 0x1a32c
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9883
@@ -674,7 +674,7 @@ DiglettTileData_1a32c: ; 0x1a32c
 	db $00  ; terminator
 
 DiglettTileData_1a33a: ; 0x1a33a
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9883
@@ -685,7 +685,7 @@ DiglettTileData_1a33a: ; 0x1a33a
 	db $00  ; terminator
 
 DiglettTileData_1a348: ; 0x1a348
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9883
@@ -696,7 +696,7 @@ DiglettTileData_1a348: ; 0x1a348
 	db $00  ; terminator
 
 DiglettTileData_1a356: ; 0x1a356
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9883
@@ -707,7 +707,7 @@ DiglettTileData_1a356: ; 0x1a356
 	db $00  ; terminator
 
 DiglettTileData_1a364: ; 0x1a364
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9883
@@ -718,7 +718,7 @@ DiglettTileData_1a364: ; 0x1a364
 	db $00  ; terminator
 
 DiglettTileData_1a372: ; 0x1a372
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98C3
@@ -729,7 +729,7 @@ DiglettTileData_1a372: ; 0x1a372
 	db $00  ; terminator
 
 DiglettTileData_1a380: ; 0x1a380
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98C3
@@ -740,7 +740,7 @@ DiglettTileData_1a380: ; 0x1a380
 	db $00  ; terminator
 
 DiglettTileData_1a38e: ; 0x1a38e
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98C3
@@ -751,7 +751,7 @@ DiglettTileData_1a38e: ; 0x1a38e
 	db $00  ; terminator
 
 DiglettTileData_1a39c: ; 0x1a39c
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98C3
@@ -762,7 +762,7 @@ DiglettTileData_1a39c: ; 0x1a39c
 	db $00  ; terminator
 
 DiglettTileData_1a3aa: ; 0x1a3aa
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98C3
@@ -773,7 +773,7 @@ DiglettTileData_1a3aa: ; 0x1a3aa
 	db $00  ; terminator
 
 DiglettTileData_1a3b8: ; 0x1a3b8
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9903
@@ -784,7 +784,7 @@ DiglettTileData_1a3b8: ; 0x1a3b8
 	db $00  ; terminator
 
 DiglettTileData_1a3c6: ; 0x1a3c6
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9903
@@ -795,7 +795,7 @@ DiglettTileData_1a3c6: ; 0x1a3c6
 	db $00  ; terminator
 
 DiglettTileData_1a3d4: ; 0x1a3d4
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9903
@@ -806,7 +806,7 @@ DiglettTileData_1a3d4: ; 0x1a3d4
 	db $00  ; terminator
 
 DiglettTileData_1a3e2: ; 0x1a3e2
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9903
@@ -817,7 +817,7 @@ DiglettTileData_1a3e2: ; 0x1a3e2
 	db $00  ; terminator
 
 DiglettTileData_1a3f0: ; 0x1a3f0
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9903
@@ -828,7 +828,7 @@ DiglettTileData_1a3f0: ; 0x1a3f0
 	db $00  ; terminator
 
 DiglettTileData_1a3fe: ; 0x1a3fe
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9865
@@ -839,7 +839,7 @@ DiglettTileData_1a3fe: ; 0x1a3fe
 	db $00  ; terminator
 
 DiglettTileData_1a40c: ; 0x1a40c
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9865
@@ -850,7 +850,7 @@ DiglettTileData_1a40c: ; 0x1a40c
 	db $00  ; terminator
 
 DiglettTileData_1a41a: ; 0x1a41a
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9865
@@ -861,7 +861,7 @@ DiglettTileData_1a41a: ; 0x1a41a
 	db $00  ; terminator
 
 DiglettTileData_1a428: ; 0x1a428
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9865
@@ -872,7 +872,7 @@ DiglettTileData_1a428: ; 0x1a428
 	db $00  ; terminator
 
 DiglettTileData_1a436: ; 0x1a436
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9865
@@ -883,7 +883,7 @@ DiglettTileData_1a436: ; 0x1a436
 	db $00  ; terminator
 
 DiglettTileData_1a444: ; 0x1a444
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98A5
@@ -894,7 +894,7 @@ DiglettTileData_1a444: ; 0x1a444
 	db $00  ; terminator
 
 DiglettTileData_1a452: ; 0x1a452
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98A5
@@ -905,7 +905,7 @@ DiglettTileData_1a452: ; 0x1a452
 	db $00  ; terminator
 
 DiglettTileData_1a460: ; 0x1a460
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98A5
@@ -916,7 +916,7 @@ DiglettTileData_1a460: ; 0x1a460
 	db $00  ; terminator
 
 DiglettTileData_1a46e: ; 0x1a46e
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98A5
@@ -927,7 +927,7 @@ DiglettTileData_1a46e: ; 0x1a46e
 	db $00  ; terminator
 
 DiglettTileData_1a47c: ; 0x1a47c
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98A5
@@ -938,7 +938,7 @@ DiglettTileData_1a47c: ; 0x1a47c
 	db $00  ; terminator
 
 DiglettTileData_1a48a: ; 0x1a48a
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98E5
@@ -949,7 +949,7 @@ DiglettTileData_1a48a: ; 0x1a48a
 	db $00  ; terminator
 
 DiglettTileData_1a498: ; 0x1a498
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98E5
@@ -960,7 +960,7 @@ DiglettTileData_1a498: ; 0x1a498
 	db $00  ; terminator
 
 DiglettTileData_1a4a6: ; 0x1a4a6
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98E5
@@ -971,7 +971,7 @@ DiglettTileData_1a4a6: ; 0x1a4a6
 	db $00  ; terminator
 
 DiglettTileData_1a4b4: ; 0x1a4b4
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98E5
@@ -982,7 +982,7 @@ DiglettTileData_1a4b4: ; 0x1a4b4
 	db $00  ; terminator
 
 DiglettTileData_1a4c2: ; 0x1a4c2
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98E5
@@ -993,7 +993,7 @@ DiglettTileData_1a4c2: ; 0x1a4c2
 	db $00  ; terminator
 
 DiglettTileData_1a4d0: ; 0x1a4d0
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9925
@@ -1004,7 +1004,7 @@ DiglettTileData_1a4d0: ; 0x1a4d0
 	db $00  ; terminator
 
 DiglettTileData_1a4de: ; 0x1a4de
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9925
@@ -1015,7 +1015,7 @@ DiglettTileData_1a4de: ; 0x1a4de
 	db $00  ; terminator
 
 DiglettTileData_1a4ec: ; 0x1a4ec
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9925
@@ -1026,7 +1026,7 @@ DiglettTileData_1a4ec: ; 0x1a4ec
 	db $00  ; terminator
 
 DiglettTileData_1a4fa: ; 0x1a4fa
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9925
@@ -1037,7 +1037,7 @@ DiglettTileData_1a4fa: ; 0x1a4fa
 	db $00  ; terminator
 
 DiglettTileData_1a508: ; 0x1a508
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9925
@@ -1048,7 +1048,7 @@ DiglettTileData_1a508: ; 0x1a508
 	db $00  ; terminator
 
 DiglettTileData_1a516: ; 0x1a516
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9887
@@ -1059,7 +1059,7 @@ DiglettTileData_1a516: ; 0x1a516
 	db $00  ; terminator
 
 DiglettTileData_1a524: ; 0x1a524
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9887
@@ -1070,7 +1070,7 @@ DiglettTileData_1a524: ; 0x1a524
 	db $00  ; terminator
 
 DiglettTileData_1a532: ; 0x1a532
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9887
@@ -1081,7 +1081,7 @@ DiglettTileData_1a532: ; 0x1a532
 	db $00  ; terminator
 
 DiglettTileData_1a540: ; 0x1a540
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9887
@@ -1092,7 +1092,7 @@ DiglettTileData_1a540: ; 0x1a540
 	db $00  ; terminator
 
 DiglettTileData_1a54e: ; 0x1a54e
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9887
@@ -1103,7 +1103,7 @@ DiglettTileData_1a54e: ; 0x1a54e
 	db $00  ; terminator
 
 DiglettTileData_1a55c: ; 0x1a55c
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98C7
@@ -1114,7 +1114,7 @@ DiglettTileData_1a55c: ; 0x1a55c
 	db $00  ; terminator
 
 DiglettTileData_1a56a: ; 0x1a56a
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98C7
@@ -1125,7 +1125,7 @@ DiglettTileData_1a56a: ; 0x1a56a
 	db $00  ; terminator
 
 DiglettTileData_1a578: ; 0x1a578
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98C7
@@ -1136,7 +1136,7 @@ DiglettTileData_1a578: ; 0x1a578
 	db $00  ; terminator
 
 DiglettTileData_1a586: ; 0x1a586
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98C7
@@ -1147,7 +1147,7 @@ DiglettTileData_1a586: ; 0x1a586
 	db $00  ; terminator
 
 DiglettTileData_1a594: ; 0x1a594
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98C7
@@ -1158,7 +1158,7 @@ DiglettTileData_1a594: ; 0x1a594
 	db $00  ; terminator
 
 DiglettTileData_1a5a2: ; 0x1a5a2
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9907
@@ -1169,7 +1169,7 @@ DiglettTileData_1a5a2: ; 0x1a5a2
 	db $00  ; terminator
 
 DiglettTileData_1a5b0: ; 0x1a5b0
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9907
@@ -1180,7 +1180,7 @@ DiglettTileData_1a5b0: ; 0x1a5b0
 	db $00  ; terminator
 
 DiglettTileData_1a5be: ; 0x1a5be
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9907
@@ -1191,7 +1191,7 @@ DiglettTileData_1a5be: ; 0x1a5be
 	db $00  ; terminator
 
 DiglettTileData_1a5cc: ; 0x1a5cc
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9907
@@ -1202,7 +1202,7 @@ DiglettTileData_1a5cc: ; 0x1a5cc
 	db $00  ; terminator
 
 DiglettTileData_1a5da: ; 0x1a5da
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9907
@@ -1213,7 +1213,7 @@ DiglettTileData_1a5da: ; 0x1a5da
 	db $00  ; terminator
 
 DiglettTileData_1a5e8: ; 0x1a5e8
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9947
@@ -1224,7 +1224,7 @@ DiglettTileData_1a5e8: ; 0x1a5e8
 	db $00  ; terminator
 
 DiglettTileData_1a5f6: ; 0x1a5f6
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9947
@@ -1235,7 +1235,7 @@ DiglettTileData_1a5f6: ; 0x1a5f6
 	db $00  ; terminator
 
 DiglettTileData_1a604: ; 0x1a604
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9947
@@ -1246,7 +1246,7 @@ DiglettTileData_1a604: ; 0x1a604
 	db $00  ; terminator
 
 DiglettTileData_1a612: ; 0x1a612
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9947
@@ -1257,7 +1257,7 @@ DiglettTileData_1a612: ; 0x1a612
 	db $00  ; terminator
 
 DiglettTileData_1a620: ; 0x1a620
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9947
@@ -1268,7 +1268,7 @@ DiglettTileData_1a620: ; 0x1a620
 	db $00  ; terminator
 
 DiglettTileData_1a62e: ; 0x1a62e
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98A9
@@ -1279,7 +1279,7 @@ DiglettTileData_1a62e: ; 0x1a62e
 	db $00  ; terminator
 
 DiglettTileData_1a63c: ; 0x1a63c
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98A9
@@ -1290,7 +1290,7 @@ DiglettTileData_1a63c: ; 0x1a63c
 	db $00  ; terminator
 
 DiglettTileData_1a64a: ; 0x1a64a
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98A9
@@ -1301,7 +1301,7 @@ DiglettTileData_1a64a: ; 0x1a64a
 	db $00  ; terminator
 
 DiglettTileData_1a658: ; 0x1a658
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98A9
@@ -1312,7 +1312,7 @@ DiglettTileData_1a658: ; 0x1a658
 	db $00  ; terminator
 
 DiglettTileData_1a666: ; 0x1a666
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98A9
@@ -1323,7 +1323,7 @@ DiglettTileData_1a666: ; 0x1a666
 	db $00  ; terminator
 
 DiglettTileData_1a674: ; 0x1a674
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98E9
@@ -1334,7 +1334,7 @@ DiglettTileData_1a674: ; 0x1a674
 	db $00  ; terminator
 
 DiglettTileData_1a682: ; 0x1a682
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98E9
@@ -1345,7 +1345,7 @@ DiglettTileData_1a682: ; 0x1a682
 	db $00  ; terminator
 
 DiglettTileData_1a690: ; 0x1a690
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98E9
@@ -1356,7 +1356,7 @@ DiglettTileData_1a690: ; 0x1a690
 	db $00  ; terminator
 
 DiglettTileData_1a69e: ; 0x1a69e
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98E9
@@ -1367,7 +1367,7 @@ DiglettTileData_1a69e: ; 0x1a69e
 	db $00  ; terminator
 
 DiglettTileData_1a6ac: ; 0x1a6ac
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98E9
@@ -1378,7 +1378,7 @@ DiglettTileData_1a6ac: ; 0x1a6ac
 	db $00  ; terminator
 
 DiglettTileData_1a6ba: ; 0x1a6ba
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9929
@@ -1389,7 +1389,7 @@ DiglettTileData_1a6ba: ; 0x1a6ba
 	db $00  ; terminator
 
 DiglettTileData_1a6c8: ; 0x1a6c8
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9929
@@ -1400,7 +1400,7 @@ DiglettTileData_1a6c8: ; 0x1a6c8
 	db $00  ; terminator
 
 DiglettTileData_1a6d6: ; 0x1a6d6
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9929
@@ -1411,7 +1411,7 @@ DiglettTileData_1a6d6: ; 0x1a6d6
 	db $00  ; terminator
 
 DiglettTileData_1a6e4: ; 0x1a6e4
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9929
@@ -1422,7 +1422,7 @@ DiglettTileData_1a6e4: ; 0x1a6e4
 	db $00  ; terminator
 
 DiglettTileData_1a6f2: ; 0x1a6f2
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9929
@@ -1433,7 +1433,7 @@ DiglettTileData_1a6f2: ; 0x1a6f2
 	db $00  ; terminator
 
 DiglettTileData_1a700: ; 0x1a700
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $988B
@@ -1444,7 +1444,7 @@ DiglettTileData_1a700: ; 0x1a700
 	db $00  ; terminator
 
 DiglettTileData_1a70e: ; 0x1a70e
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $988B
@@ -1455,7 +1455,7 @@ DiglettTileData_1a70e: ; 0x1a70e
 	db $00  ; terminator
 
 DiglettTileData_1a71c: ; 0x1a71c
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $988B
@@ -1466,7 +1466,7 @@ DiglettTileData_1a71c: ; 0x1a71c
 	db $00  ; terminator
 
 DiglettTileData_1a72a: ; 0x1a72a
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $988B
@@ -1477,7 +1477,7 @@ DiglettTileData_1a72a: ; 0x1a72a
 	db $00  ; terminator
 
 DiglettTileData_1a738: ; 0x1a738
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $988B
@@ -1488,7 +1488,7 @@ DiglettTileData_1a738: ; 0x1a738
 	db $00  ; terminator
 
 DiglettTileData_1a746: ; 0x1a746
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98CB
@@ -1499,7 +1499,7 @@ DiglettTileData_1a746: ; 0x1a746
 	db $00  ; terminator
 
 DiglettTileData_1a754: ; 0x1a754
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98CB
@@ -1510,7 +1510,7 @@ DiglettTileData_1a754: ; 0x1a754
 	db $00  ; terminator
 
 DiglettTileData_1a762: ; 0x1a762
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98CB
@@ -1521,7 +1521,7 @@ DiglettTileData_1a762: ; 0x1a762
 	db $00  ; terminator
 
 DiglettTileData_1a770: ; 0x1a770
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98CB
@@ -1532,7 +1532,7 @@ DiglettTileData_1a770: ; 0x1a770
 	db $00  ; terminator
 
 DiglettTileData_1a77e: ; 0x1a77e
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98CB
@@ -1543,7 +1543,7 @@ DiglettTileData_1a77e: ; 0x1a77e
 	db $00  ; terminator
 
 DiglettTileData_1a78c: ; 0x1a78c
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $990B
@@ -1554,7 +1554,7 @@ DiglettTileData_1a78c: ; 0x1a78c
 	db $00  ; terminator
 
 DiglettTileData_1a79a: ; 0x1a79a
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $990B
@@ -1565,7 +1565,7 @@ DiglettTileData_1a79a: ; 0x1a79a
 	db $00  ; terminator
 
 DiglettTileData_1a7a8: ; 0x1a7a8
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $990B
@@ -1576,7 +1576,7 @@ DiglettTileData_1a7a8: ; 0x1a7a8
 	db $00  ; terminator
 
 DiglettTileData_1a7b6: ; 0x1a7b6
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $990B
@@ -1587,7 +1587,7 @@ DiglettTileData_1a7b6: ; 0x1a7b6
 	db $00  ; terminator
 
 DiglettTileData_1a7c4: ; 0x1a7c4
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $990B
@@ -1598,7 +1598,7 @@ DiglettTileData_1a7c4: ; 0x1a7c4
 	db $00  ; terminator
 
 DiglettTileData_1a7d2: ; 0x1a7d2
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $994B
@@ -1609,7 +1609,7 @@ DiglettTileData_1a7d2: ; 0x1a7d2
 	db $00  ; terminator
 
 DiglettTileData_1a7e0: ; 0x1a7e0
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $994B
@@ -1620,7 +1620,7 @@ DiglettTileData_1a7e0: ; 0x1a7e0
 	db $00  ; terminator
 
 DiglettTileData_1a7ee: ; 0x1a7ee
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $994B
@@ -1631,7 +1631,7 @@ DiglettTileData_1a7ee: ; 0x1a7ee
 	db $00  ; terminator
 
 DiglettTileData_1a7fc: ; 0x1a7fc
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $994B
@@ -1642,7 +1642,7 @@ DiglettTileData_1a7fc: ; 0x1a7fc
 	db $00  ; terminator
 
 DiglettTileData_1a80a: ; 0x1a80a
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $994B
@@ -1653,7 +1653,7 @@ DiglettTileData_1a80a: ; 0x1a80a
 	db $00  ; terminator
 
 DiglettTileData_1a818: ; 0x1a818
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $986D
@@ -1664,7 +1664,7 @@ DiglettTileData_1a818: ; 0x1a818
 	db $00  ; terminator
 
 DiglettTileData_1a826: ; 0x1a826
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $986D
@@ -1675,7 +1675,7 @@ DiglettTileData_1a826: ; 0x1a826
 	db $00  ; terminator
 
 DiglettTileData_1a834: ; 0x1a834
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $986D
@@ -1686,7 +1686,7 @@ DiglettTileData_1a834: ; 0x1a834
 	db $00  ; terminator
 
 DiglettTileData_1a842: ; 0x1a842
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $986D
@@ -1697,7 +1697,7 @@ DiglettTileData_1a842: ; 0x1a842
 	db $00  ; terminator
 
 DiglettTileData_1a850: ; 0x1a850
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $986D
@@ -1708,7 +1708,7 @@ DiglettTileData_1a850: ; 0x1a850
 	db $00  ; terminator
 
 DiglettTileData_1a85e: ; 0x1a85e
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98AD
@@ -1719,7 +1719,7 @@ DiglettTileData_1a85e: ; 0x1a85e
 	db $00  ; terminator
 
 DiglettTileData_1a86c: ; 0x1a86c
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98AD
@@ -1730,7 +1730,7 @@ DiglettTileData_1a86c: ; 0x1a86c
 	db $00  ; terminator
 
 DiglettTileData_1a87a: ; 0x1a87a
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98AD
@@ -1741,7 +1741,7 @@ DiglettTileData_1a87a: ; 0x1a87a
 	db $00  ; terminator
 
 DiglettTileData_1a888: ; 0x1a888
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98AD
@@ -1752,7 +1752,7 @@ DiglettTileData_1a888: ; 0x1a888
 	db $00  ; terminator
 
 DiglettTileData_1a896: ; 0x1a896
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98AD
@@ -1763,7 +1763,7 @@ DiglettTileData_1a896: ; 0x1a896
 	db $00  ; terminator
 
 DiglettTileData_1a8a4: ; 0x1a8a4
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98ED
@@ -1774,7 +1774,7 @@ DiglettTileData_1a8a4: ; 0x1a8a4
 	db $00  ; terminator
 
 DiglettTileData_1a8b2: ; 0x1a8b2
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98ED
@@ -1785,7 +1785,7 @@ DiglettTileData_1a8b2: ; 0x1a8b2
 	db $00  ; terminator
 
 DiglettTileData_1a8c0: ; 0x1a8c0
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98ED
@@ -1796,7 +1796,7 @@ DiglettTileData_1a8c0: ; 0x1a8c0
 	db $00  ; terminator
 
 DiglettTileData_1a8ce: ; 0x1a8ce
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98ED
@@ -1807,7 +1807,7 @@ DiglettTileData_1a8ce: ; 0x1a8ce
 	db $00  ; terminator
 
 DiglettTileData_1a8dc: ; 0x1a8dc
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98ED
@@ -1818,7 +1818,7 @@ DiglettTileData_1a8dc: ; 0x1a8dc
 	db $00  ; terminator
 
 DiglettTileData_1a8ea: ; 0x1a8ea
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $992D
@@ -1829,7 +1829,7 @@ DiglettTileData_1a8ea: ; 0x1a8ea
 	db $00  ; terminator
 
 DiglettTileData_1a8f8: ; 0x1a8f8
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $992D
@@ -1840,7 +1840,7 @@ DiglettTileData_1a8f8: ; 0x1a8f8
 	db $00  ; terminator
 
 DiglettTileData_1a906: ; 0x1a906
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $992D
@@ -1851,7 +1851,7 @@ DiglettTileData_1a906: ; 0x1a906
 	db $00  ; terminator
 
 DiglettTileData_1a914: ; 0x1a914
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $992D
@@ -1862,7 +1862,7 @@ DiglettTileData_1a914: ; 0x1a914
 	db $00  ; terminator
 
 DiglettTileData_1a922: ; 0x1a922
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $992D
@@ -1873,7 +1873,7 @@ DiglettTileData_1a922: ; 0x1a922
 	db $00  ; terminator
 
 DiglettTileData_1a930: ; 0x1a930
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $988F
@@ -1884,7 +1884,7 @@ DiglettTileData_1a930: ; 0x1a930
 	db $00  ; terminator
 
 DiglettTileData_1a93e: ; 0x1a93e
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $988F
@@ -1895,7 +1895,7 @@ DiglettTileData_1a93e: ; 0x1a93e
 	db $00  ; terminator
 
 DiglettTileData_1a94c: ; 0x1a94c
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $988F
@@ -1906,7 +1906,7 @@ DiglettTileData_1a94c: ; 0x1a94c
 	db $00  ; terminator
 
 DiglettTileData_1a95a: ; 0x1a95a
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $988F
@@ -1917,7 +1917,7 @@ DiglettTileData_1a95a: ; 0x1a95a
 	db $00  ; terminator
 
 DiglettTileData_1a968: ; 0x1a968
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $988F
@@ -1928,7 +1928,7 @@ DiglettTileData_1a968: ; 0x1a968
 	db $00  ; terminator
 
 DiglettTileData_1a976: ; 0x1a976
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98CF
@@ -1939,7 +1939,7 @@ DiglettTileData_1a976: ; 0x1a976
 	db $00  ; terminator
 
 DiglettTileData_1a984: ; 0x1a984
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98CF
@@ -1950,7 +1950,7 @@ DiglettTileData_1a984: ; 0x1a984
 	db $00  ; terminator
 
 DiglettTileData_1a992: ; 0x1a992
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98CF
@@ -1961,7 +1961,7 @@ DiglettTileData_1a992: ; 0x1a992
 	db $00  ; terminator
 
 DiglettTileData_1a9a0: ; 0x1a9a0
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98CF
@@ -1972,7 +1972,7 @@ DiglettTileData_1a9a0: ; 0x1a9a0
 	db $00  ; terminator
 
 DiglettTileData_1a9ae: ; 0x1a9ae
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98CF
@@ -1983,7 +1983,7 @@ DiglettTileData_1a9ae: ; 0x1a9ae
 	db $00  ; terminator
 
 DiglettTileData_1a9bc: ; 0x1a9bc
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $990F
@@ -1994,7 +1994,7 @@ DiglettTileData_1a9bc: ; 0x1a9bc
 	db $00  ; terminator
 
 DiglettTileData_1a9ca: ; 0x1a9ca
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $990F
@@ -2005,7 +2005,7 @@ DiglettTileData_1a9ca: ; 0x1a9ca
 	db $00  ; terminator
 
 DiglettTileData_1a9d8: ; 0x1a9d8
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $990F
@@ -2016,7 +2016,7 @@ DiglettTileData_1a9d8: ; 0x1a9d8
 	db $00  ; terminator
 
 DiglettTileData_1a9e6: ; 0x1a9e6
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $990F
@@ -2027,7 +2027,7 @@ DiglettTileData_1a9e6: ; 0x1a9e6
 	db $00  ; terminator
 
 DiglettTileData_1a9f4: ; 0x1a9f4
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $990F
@@ -2038,7 +2038,7 @@ DiglettTileData_1a9f4: ; 0x1a9f4
 	db $00  ; terminator
 
 DiglettTileData_1aa02: ; 0x1aa02
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9871
@@ -2049,7 +2049,7 @@ DiglettTileData_1aa02: ; 0x1aa02
 	db $00  ; terminator
 
 DiglettTileData_1aa10: ; 0x1aa10
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9871
@@ -2060,7 +2060,7 @@ DiglettTileData_1aa10: ; 0x1aa10
 	db $00  ; terminator
 
 DiglettTileData_1aa1e: ; 0x1aa1e
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9871
@@ -2071,7 +2071,7 @@ DiglettTileData_1aa1e: ; 0x1aa1e
 	db $00  ; terminator
 
 DiglettTileData_1aa2c: ; 0x1aa2c
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9871
@@ -2082,7 +2082,7 @@ DiglettTileData_1aa2c: ; 0x1aa2c
 	db $00  ; terminator
 
 DiglettTileData_1aa3a: ; 0x1aa3a
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $9871
@@ -2093,7 +2093,7 @@ DiglettTileData_1aa3a: ; 0x1aa3a
 	db $00  ; terminator
 
 DiglettTileData_1aa48: ; 0x1aa48
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98B1
@@ -2104,7 +2104,7 @@ DiglettTileData_1aa48: ; 0x1aa48
 	db $00  ; terminator
 
 DiglettTileData_1aa56: ; 0x1aa56
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98B1
@@ -2115,7 +2115,7 @@ DiglettTileData_1aa56: ; 0x1aa56
 	db $00  ; terminator
 
 DiglettTileData_1aa64: ; 0x1aa64
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98B1
@@ -2126,7 +2126,7 @@ DiglettTileData_1aa64: ; 0x1aa64
 	db $00  ; terminator
 
 DiglettTileData_1aa72: ; 0x1aa72
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98B1
@@ -2137,7 +2137,7 @@ DiglettTileData_1aa72: ; 0x1aa72
 	db $00  ; terminator
 
 DiglettTileData_1aa80: ; 0x1aa80
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98B1
@@ -2148,7 +2148,7 @@ DiglettTileData_1aa80: ; 0x1aa80
 	db $00  ; terminator
 
 DiglettTileData_1aa8e: ; 0x1aa8e
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98F1
@@ -2159,7 +2159,7 @@ DiglettTileData_1aa8e: ; 0x1aa8e
 	db $00  ; terminator
 
 DiglettTileData_1aa9c: ; 0x1aa9c
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98F1
@@ -2170,7 +2170,7 @@ DiglettTileData_1aa9c: ; 0x1aa9c
 	db $00  ; terminator
 
 DiglettTileData_1aaaa: ; 0x1aaaa
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98F1
@@ -2181,7 +2181,7 @@ DiglettTileData_1aaaa: ; 0x1aaaa
 	db $00  ; terminator
 
 DiglettTileData_1aab8: ; 0x1aab8
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98F1
@@ -2192,7 +2192,7 @@ DiglettTileData_1aab8: ; 0x1aab8
 	db $00  ; terminator
 
 DiglettTileData_1aac6: ; 0x1aac6
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $04
 	db $02
 	dw $98F1

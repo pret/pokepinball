@@ -103,7 +103,7 @@ TileData_25d32: ; 0x25d32
 	dw TileData_25d4e
 
 TileData_25d35: ; 0x25d35
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $09 ; total number of tiles
 
 	db $02 ; number of tiles
@@ -125,7 +125,7 @@ TileData_25d35: ; 0x25d35
 	db $00 ; terminator
 
 TileData_25d4e: ; 0x25d4e
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $09 ; total number of tiles
 
 	db $02 ; number of tiles
@@ -159,7 +159,7 @@ TileData_25d6e: ; 0x25d6e
 	dw TileData_25d8a
 
 TileData_25d71: ; 0x25d71
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $09 ; total number of tiles
 
 	db $02 ; number of tiles
@@ -181,7 +181,7 @@ TileData_25d71: ; 0x25d71
 	db $00 ; terminator
 
 TileData_25d8a: ; 0x25d8a
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $09 ; total number of tiles
 
 	db $02 ; number of tiles
@@ -1272,7 +1272,7 @@ TileData_263b0: ; 0x263b0
 	dw TileData_26737
 
 TileData_263b3: ; 0x263b3
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
 	db $03 ; number of tiles
@@ -1306,7 +1306,7 @@ TileData_263b3: ; 0x263b3
 	db $00 ; terminator
 
 TileData_263e0: ; 0x263e0
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
 	db $03 ; number of tiles
@@ -1340,7 +1340,7 @@ TileData_263e0: ; 0x263e0
 	db $00 ; terminator
 
 TileData_2640d: ; 0x2640d
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
 	db $03 ; number of tiles
@@ -1374,7 +1374,7 @@ TileData_2640d: ; 0x2640d
 	db $00 ; terminator
 
 TileData_2643a: ; 0x2643a
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
 	db $03 ; number of tiles
@@ -1408,7 +1408,7 @@ TileData_2643a: ; 0x2643a
 	db $00 ; terminator
 
 TileData_26467: ; 0x26467
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
 	db $03 ; number of tiles
@@ -1442,7 +1442,7 @@ TileData_26467: ; 0x26467
 	db $00 ; terminator
 
 TileData_26494: ; 0x26494
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
 	db $03 ; number of tiles
@@ -1476,7 +1476,7 @@ TileData_26494: ; 0x26494
 	db $00 ; terminator
 
 TileData_264c1: ; 0x264c1
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
 	db $03 ; number of tiles
@@ -1510,7 +1510,7 @@ TileData_264c1: ; 0x264c1
 	db $00 ; terminator
 
 TileData_264ee: ; 0x264ee
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
 	db $03 ; number of tiles
@@ -1544,7 +1544,7 @@ TileData_264ee: ; 0x264ee
 	db $00 ; terminator
 
 TileData_2651b: ; 0x2651b
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
 	db $03 ; number of tiles
@@ -1578,7 +1578,7 @@ TileData_2651b: ; 0x2651b
 	db $00 ; terminator
 
 TileData_26548: ; 0x26548
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
 	db $03 ; number of tiles
@@ -1612,7 +1612,7 @@ TileData_26548: ; 0x26548
 	db $00 ; terminator
 
 TileData_26575: ; 0x26575
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
 	db $03 ; number of tiles
@@ -1646,7 +1646,7 @@ TileData_26575: ; 0x26575
 	db $00 ; terminator
 
 TileData_265a2: ; 0x265a2
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
 	db $03 ; number of tiles
@@ -1680,7 +1680,7 @@ TileData_265a2: ; 0x265a2
 	db $00 ; terminator
 
 TileData_265cf: ; 0x265cf
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
 	db $03 ; number of tiles
@@ -1714,7 +1714,7 @@ TileData_265cf: ; 0x265cf
 	db $00 ; terminator
 
 TileData_265fc: ; 0x265fc
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
 	db $03 ; number of tiles
@@ -1748,7 +1748,7 @@ TileData_265fc: ; 0x265fc
 	db $00 ; terminator
 
 TileData_26629: ; 0x26629
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
 	db $03 ; number of tiles
@@ -1782,7 +1782,7 @@ TileData_26629: ; 0x26629
 	db $00 ; terminator
 
 TileData_26656: ; 0x26656
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
 	db $03 ; number of tiles
@@ -1816,7 +1816,7 @@ TileData_26656: ; 0x26656
 	db $00 ; terminator
 
 TileData_26683: ; 0x26683
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
 	db $03 ; number of tiles
@@ -1850,7 +1850,7 @@ TileData_26683: ; 0x26683
 	db $00 ; terminator
 
 TileData_266b0: ; 0x266b0
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
 	db $03 ; number of tiles
@@ -1884,7 +1884,7 @@ TileData_266b0: ; 0x266b0
 	db $00 ; terminator
 
 TileData_266dd: ; 0x266dd
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
 	db $03 ; number of tiles
@@ -1918,7 +1918,7 @@ TileData_266dd: ; 0x266dd
 	db $00 ; terminator
 
 TileData_2670a: ; 0x2670a
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
 	db $03 ; number of tiles
@@ -1952,7 +1952,7 @@ TileData_2670a: ; 0x2670a
 	db $00 ; terminator
 
 TileData_26737: ; 0x26737
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
 	db $03 ; number of tiles
@@ -2093,7 +2093,7 @@ TileData_267ca: ; 0x267ca
 	dw TileData_26b51
 
 TileData_267cd: ; 0x267cd
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
 	db $03 ; number of tiles
@@ -2127,7 +2127,7 @@ TileData_267cd: ; 0x267cd
 	db $00 ; terminator
 
 TileData_267fa: ; 0x267fa
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
 	db $03 ; number of tiles
@@ -2161,7 +2161,7 @@ TileData_267fa: ; 0x267fa
 	db $00 ; terminator
 
 TileData_26827: ; 0x26827
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
 	db $03 ; number of tiles
@@ -2195,7 +2195,7 @@ TileData_26827: ; 0x26827
 	db $00 ; terminator
 
 TileData_26854: ; 0x26854
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
 	db $03 ; number of tiles
@@ -2229,7 +2229,7 @@ TileData_26854: ; 0x26854
 	db $00 ; terminator
 
 TileData_26881: ; 0x26881
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
 	db $03 ; number of tiles
@@ -2263,7 +2263,7 @@ TileData_26881: ; 0x26881
 	db $00 ; terminator
 
 TileData_268ae: ; 0x268ae
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
 	db $03 ; number of tiles
@@ -2297,7 +2297,7 @@ TileData_268ae: ; 0x268ae
 	db $00 ; terminator
 
 TileData_268db: ; 0x268db
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
 	db $03 ; number of tiles
@@ -2331,7 +2331,7 @@ TileData_268db: ; 0x268db
 	db $00 ; terminator
 
 TileData_26908: ; 0x26908
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
 	db $03 ; number of tiles
@@ -2365,7 +2365,7 @@ TileData_26908: ; 0x26908
 	db $00 ; terminator
 
 TileData_26935: ; 0x26935
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
 	db $03 ; number of tiles
@@ -2399,7 +2399,7 @@ TileData_26935: ; 0x26935
 	db $00 ; terminator
 
 TileData_26962: ; 0x26962
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
 	db $03 ; number of tiles
@@ -2433,7 +2433,7 @@ TileData_26962: ; 0x26962
 	db $00 ; terminator
 
 TileData_2698f: ; 0x2698f
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
 	db $03 ; number of tiles
@@ -2467,7 +2467,7 @@ TileData_2698f: ; 0x2698f
 	db $00 ; terminator
 
 TileData_269bc: ; 0x269bc
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
 	db $03 ; number of tiles
@@ -2501,7 +2501,7 @@ TileData_269bc: ; 0x269bc
 	db $00 ; terminator
 
 TileData_269e9: ; 0x269e9
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
 	db $03 ; number of tiles
@@ -2535,7 +2535,7 @@ TileData_269e9: ; 0x269e9
 	db $00 ; terminator
 
 TileData_26a16: ; 0x26a16
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
 	db $03 ; number of tiles
@@ -2569,7 +2569,7 @@ TileData_26a16: ; 0x26a16
 	db $00 ; terminator
 
 TileData_26a43: ; 0x26a43
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
 	db $03 ; number of tiles
@@ -2603,7 +2603,7 @@ TileData_26a43: ; 0x26a43
 	db $00 ; terminator
 
 TileData_26a70: ; 0x26a70
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
 	db $03 ; number of tiles
@@ -2637,7 +2637,7 @@ TileData_26a70: ; 0x26a70
 	db $00 ; terminator
 
 TileData_26a9d: ; 0x26a9d
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
 	db $03 ; number of tiles
@@ -2671,7 +2671,7 @@ TileData_26a9d: ; 0x26a9d
 	db $00 ; terminator
 
 TileData_26aca: ; 0x26aca
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
 	db $03 ; number of tiles
@@ -2705,7 +2705,7 @@ TileData_26aca: ; 0x26aca
 	db $00 ; terminator
 
 TileData_26af7: ; 0x26af7
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
 	db $03 ; number of tiles
@@ -2739,7 +2739,7 @@ TileData_26af7: ; 0x26af7
 	db $00 ; terminator
 
 TileData_26b24: ; 0x26b24
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
 	db $03 ; number of tiles
@@ -2773,7 +2773,7 @@ TileData_26b24: ; 0x26b24
 	db $00 ; terminator
 
 TileData_26b51: ; 0x26b51
-	dw LoadTileLists
+	dw LoadQueuedTileIds
 	db $14 ; total number of tiles
 
 	db $03 ; number of tiles

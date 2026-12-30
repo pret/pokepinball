@@ -53,13 +53,13 @@ Func_2032c: ; 0x2032c
 	ld a, [wCurrentStage]
 	bit 0, a
 	jr z, .asm_20333
-	call Func_1130
+	call IsGraphicsQueueEmpty
 	jr nz, .asm_20362
 	callba LoadBillboardClearedTilemap
-	callba Func_10362
+	callba QueueMonAnimatedPic
 	ldh a, [hGameBoyColorFlag]
 	and a
-	callba nz, Func_10301
+	callba nz, QueueMonAnimatedPalettes
 .asm_20333
 	ld a, $1
 	ld [wd5c6], a
@@ -73,7 +73,7 @@ ShowAnimatedCatchemPokemon_BlueField: ; 0x20364
 	ld a, [wCurrentStage]
 	bit 0, a
 	jr z, .asm_20370
-	call Func_1130
+	call IsGraphicsQueueEmpty
 	jr nz, .asm_20392
 .asm_20370
 	callba ShowAnimatedWildMon
@@ -136,7 +136,7 @@ UpdateMonState_CatchemMode_BlueField: ; 0x20394
 	ld de, HitText
 	call LoadStationaryTextAndHeader
 	ld a, [wNumMonHits]
-	callba Func_10611
+	callba QueueCatchTextGfx
 	ld c, $2
 	jr .asm_2044b
 
@@ -262,7 +262,7 @@ HandleShellderCollision_CatchemMode: ; 0x204f1
 	xor a
 	ld [wIndicatorStates + 9], a
 .asm_20525
-	callba Func_10184
+	callba UpdateBillboardPicIllumination
 	ld bc, OneHundredThousandPoints
 	callba AddBigBCD6FromQueue
 	ld bc, $0010

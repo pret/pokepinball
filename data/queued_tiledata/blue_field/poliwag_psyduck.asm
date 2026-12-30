@@ -70,7 +70,8 @@ PsyduckOrPoliwagTileData_GameBoy_1_1: ; 0x1df9f
 
 PsyduckOrPoliwagTileData_GameBoy_2_1: ; 0x1dfab
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $4E
 	dw StageBlueFieldBottomBaseGameBoyGfx + $CE0
 	db Bank(StageBlueFieldBottomBaseGameBoyGfx)
@@ -78,7 +79,8 @@ PsyduckOrPoliwagTileData_GameBoy_2_1: ; 0x1dfab
 
 PsyduckOrPoliwagTileData_GameBoy_2_2: ; 0x1dfb5
 	dw LoadQueuedTiles
-	db $20, $02
+	db $20 ; total number of bytes
+	db $02 ; number of tiles
 	dw vTilesBG tile $51
 	dw StageBlueFieldBottomBaseGameBoyGfx + $D10
 	db Bank(StageBlueFieldBottomBaseGameBoyGfx)
@@ -86,7 +88,8 @@ PsyduckOrPoliwagTileData_GameBoy_2_2: ; 0x1dfb5
 
 PsyduckOrPoliwagTileData_GameBoy_3_1: ; 0x1dfbf
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $4E
 	dw StageBlueFieldBottomBaseGameBoyGfx + $D30
 	db Bank(StageBlueFieldBottomBaseGameBoyGfx)
@@ -94,7 +97,8 @@ PsyduckOrPoliwagTileData_GameBoy_3_1: ; 0x1dfbf
 
 PsyduckOrPoliwagTileData_GameBoy_3_2: ; 0x1dfc9
 	dw LoadQueuedTiles
-	db $20, $02
+	db $20 ; total number of bytes
+	db $02 ; number of tiles
 	dw vTilesBG tile $51
 	dw StageBlueFieldBottomBaseGameBoyGfx + $D60
 	db Bank(StageBlueFieldBottomBaseGameBoyGfx)
@@ -102,7 +106,8 @@ PsyduckOrPoliwagTileData_GameBoy_3_2: ; 0x1dfc9
 
 PsyduckOrPoliwagTileData_GameBoy_4_1: ; 0x1dfd3
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $4E
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $20B0
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -110,7 +115,8 @@ PsyduckOrPoliwagTileData_GameBoy_4_1: ; 0x1dfd3
 
 PsyduckOrPoliwagTileData_GameBoy_4_2: ; 0x1dfdd
 	dw LoadQueuedTiles
-	db $20, $02
+	db $20 ; total number of bytes
+	db $02 ; number of tiles
 	dw vTilesBG tile $51
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $20E0
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -118,7 +124,8 @@ PsyduckOrPoliwagTileData_GameBoy_4_2: ; 0x1dfdd
 
 PsyduckOrPoliwagTileData_GameBoy_5_1: ; 0x1dfe7
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $4E
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $2100
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -126,7 +133,8 @@ PsyduckOrPoliwagTileData_GameBoy_5_1: ; 0x1dfe7
 
 PsyduckOrPoliwagTileData_GameBoy_5_2: ; 0x1dff1
 	dw LoadQueuedTiles
-	db $20, $02
+	db $20 ; total number of bytes
+	db $02 ; number of tiles
 	dw vTilesBG tile $51
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $2130
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -134,7 +142,8 @@ PsyduckOrPoliwagTileData_GameBoy_5_2: ; 0x1dff1
 
 PsyduckOrPoliwagTileData_GameBoy_6_1: ; 0x1dffb
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $4E
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $2150
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -142,7 +151,8 @@ PsyduckOrPoliwagTileData_GameBoy_6_1: ; 0x1dffb
 
 PsyduckOrPoliwagTileData_GameBoy_6_2: ; 0x1e005
 	dw LoadQueuedTiles
-	db $20, $02
+	db $20 ; total number of bytes
+	db $02 ; number of tiles
 	dw vTilesBG tile $51
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $2180
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -370,7 +380,8 @@ PsyduckOrPoliwagNumberTileData_GameBoy_9: ; 0x1e0ed
 
 PsyduckOrPoliwagNumberTileData_GameBoy_0_1: ; 0x1e0f0
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $41
 	dw StageBlueFieldBottomBaseGameBoyGfx + $C10
 	db Bank(StageBlueFieldBottomBaseGameBoyGfx)
@@ -378,7 +389,8 @@ PsyduckOrPoliwagNumberTileData_GameBoy_0_1: ; 0x1e0f0
 
 PsyduckOrPoliwagNumberTileData_GameBoy_0_2: ; 0x1e0fa
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $44
 	dw StageBlueFieldBottomBaseGameBoyGfx + $C40
 	db Bank(StageBlueFieldBottomBaseGameBoyGfx)
@@ -386,7 +398,8 @@ PsyduckOrPoliwagNumberTileData_GameBoy_0_2: ; 0x1e0fa
 
 PsyduckOrPoliwagNumberTileData_GameBoy_0_3: ; 0x1e104
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $47
 	dw StageBlueFieldBottomBaseGameBoyGfx + $C70
 	db Bank(StageBlueFieldBottomBaseGameBoyGfx)
@@ -394,7 +407,8 @@ PsyduckOrPoliwagNumberTileData_GameBoy_0_3: ; 0x1e104
 
 PsyduckOrPoliwagNumberTileData_GameBoy_1_1: ; 0x1e10e
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $41
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $1FC0
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -402,7 +416,8 @@ PsyduckOrPoliwagNumberTileData_GameBoy_1_1: ; 0x1e10e
 
 PsyduckOrPoliwagNumberTileData_GameBoy_1_2: ; 0x1e118
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $44
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $2050
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -410,7 +425,8 @@ PsyduckOrPoliwagNumberTileData_GameBoy_1_2: ; 0x1e118
 
 PsyduckOrPoliwagNumberTileData_GameBoy_1_3: ; 0x1e122
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $47
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $2080
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -418,7 +434,8 @@ PsyduckOrPoliwagNumberTileData_GameBoy_1_3: ; 0x1e122
 
 PsyduckOrPoliwagNumberTileData_GameBoy_2_1: ; 0x1e12c
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $41
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $1FF0
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -426,7 +443,8 @@ PsyduckOrPoliwagNumberTileData_GameBoy_2_1: ; 0x1e12c
 
 PsyduckOrPoliwagNumberTileData_GameBoy_2_2: ; 0x1e136
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $44
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $2050
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -434,7 +452,8 @@ PsyduckOrPoliwagNumberTileData_GameBoy_2_2: ; 0x1e136
 
 PsyduckOrPoliwagNumberTileData_GameBoy_2_3: ; 0x1e140
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $47
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $2080
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -442,7 +461,8 @@ PsyduckOrPoliwagNumberTileData_GameBoy_2_3: ; 0x1e140
 
 PsyduckOrPoliwagNumberTileData_GameBoy_3_1: ; 0x1e14a
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $41
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $2020
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -450,7 +470,8 @@ PsyduckOrPoliwagNumberTileData_GameBoy_3_1: ; 0x1e14a
 
 PsyduckOrPoliwagNumberTileData_GameBoy_3_2: ; 0x1e154
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $44
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $2050
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -458,7 +479,8 @@ PsyduckOrPoliwagNumberTileData_GameBoy_3_2: ; 0x1e154
 
 PsyduckOrPoliwagNumberTileData_GameBoy_3_3: ; 0x1e15e
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $47
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $2080
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -466,7 +488,8 @@ PsyduckOrPoliwagNumberTileData_GameBoy_3_3: ; 0x1e15e
 
 PsyduckOrPoliwagNumberTileData_GameBoy_4_1: ; 0x1e168
 	dw LoadQueuedTiles
-	db $20, $02
+	db $20 ; total number of bytes
+	db $02 ; number of tiles
 	dw vTilesBG tile $58
 	dw StageBlueFieldBottomBaseGameBoyGfx + $D80
 	db Bank(StageBlueFieldBottomBaseGameBoyGfx)
@@ -474,7 +497,8 @@ PsyduckOrPoliwagNumberTileData_GameBoy_4_1: ; 0x1e168
 
 PsyduckOrPoliwagNumberTileData_GameBoy_4_2: ; 0x1e172
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $5A
 	dw StageBlueFieldBottomBaseGameBoyGfx + $DA0
 	db Bank(StageBlueFieldBottomBaseGameBoyGfx)
@@ -482,7 +506,8 @@ PsyduckOrPoliwagNumberTileData_GameBoy_4_2: ; 0x1e172
 
 PsyduckOrPoliwagNumberTileData_GameBoy_5_1: ; 0x1e17c
 	dw LoadQueuedTiles
-	db $20, $02
+	db $20 ; total number of bytes
+	db $02 ; number of tiles
 	dw vTilesBG tile $58
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $21A0
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -490,7 +515,8 @@ PsyduckOrPoliwagNumberTileData_GameBoy_5_1: ; 0x1e17c
 
 PsyduckOrPoliwagNumberTileData_GameBoy_5_2: ; 0x1e186
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $5A
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $21E0
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -498,7 +524,8 @@ PsyduckOrPoliwagNumberTileData_GameBoy_5_2: ; 0x1e186
 
 PsyduckOrPoliwagNumberTileData_GameBoy_6_1: ; 0x1e190
 	dw LoadQueuedTiles
-	db $20, $02
+	db $20 ; total number of bytes
+	db $02 ; number of tiles
 	dw vTilesBG tile $58
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $21A0
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -506,7 +533,8 @@ PsyduckOrPoliwagNumberTileData_GameBoy_6_1: ; 0x1e190
 
 PsyduckOrPoliwagNumberTileData_GameBoy_6_2: ; 0x1e19a
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $5A
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $2210
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -514,7 +542,8 @@ PsyduckOrPoliwagNumberTileData_GameBoy_6_2: ; 0x1e19a
 
 PsyduckOrPoliwagNumberTileData_GameBoy_7_1: ; 0x1e1a4
 	dw LoadQueuedTiles
-	db $20, $02
+	db $20 ; total number of bytes
+	db $02 ; number of tiles
 	dw vTilesBG tile $58
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $21C0
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -522,7 +551,8 @@ PsyduckOrPoliwagNumberTileData_GameBoy_7_1: ; 0x1e1a4
 
 PsyduckOrPoliwagNumberTileData_GameBoy_7_2: ; 0x1e1ae
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $5A
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $2240
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -530,7 +560,8 @@ PsyduckOrPoliwagNumberTileData_GameBoy_7_2: ; 0x1e1ae
 
 PsyduckOrPoliwagNumberTileData_GameBoy_8_1: ; 0x1e1b8
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $44
 	dw StageBlueFieldBottomBaseGameBoyGfx + $C40
 	db Bank(StageBlueFieldBottomBaseGameBoyGfx)
@@ -538,7 +569,8 @@ PsyduckOrPoliwagNumberTileData_GameBoy_8_1: ; 0x1e1b8
 
 PsyduckOrPoliwagNumberTileData_GameBoy_8_2: ; 0x1e1c2
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $47
 	dw StageBlueFieldBottomBaseGameBoyGfx + $C70
 	db Bank(StageBlueFieldBottomBaseGameBoyGfx)
@@ -546,7 +578,8 @@ PsyduckOrPoliwagNumberTileData_GameBoy_8_2: ; 0x1e1c2
 
 PsyduckOrPoliwagNumberTileData_GameBoy_9_1: ; 0x1e1cc
 	dw LoadQueuedTiles
-	db $20, $02
+	db $20 ; total number of bytes
+	db $02 ; number of tiles
 	dw vTilesBG tile $58
 	dw StageBlueFieldBottomBaseGameBoyGfx + $D80
 	db Bank(StageBlueFieldBottomBaseGameBoyGfx)

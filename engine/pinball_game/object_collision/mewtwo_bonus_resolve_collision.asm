@@ -68,7 +68,7 @@ GateTileData_MewtwoBonus_GameBoy_Closed: ; 0x194d0
 
 GateTileData_MewtwoBonus_GameBoy_Open_1: ; 0x194d3
 	dw LoadQueuedTileIds
-	db $05 ; total number of tiles to load
+	db $05 ; total number of tiles
 
 	db $01 ; number of tiles
 	dw vBGMap + $113
@@ -90,7 +90,7 @@ GateTileData_MewtwoBonus_GameBoy_Open_1: ; 0x194d3
 
 GateTileData_MewtwoBonus_GameBoy_Closed_1: ; 0x194e8
 	dw LoadQueuedTileIds
-	db $05 ; total number of tiles to load
+	db $05 ; total number of tiles
 
 	db $01 ; number of tiles
 	dw vBGMap + $113
@@ -124,7 +124,7 @@ GateTileData_MewtwoBonus_GameBoyColor_Closed: ; 0x19504
 
 GateTileData_MewtwoBonus_GameBoyColor_Open_1: ; 0x19507
 	dw LoadQueuedTileIds
-	db $05 ; total number of tiles to load
+	db $05 ; total number of tiles
 
 	db $01 ; number of tiles
 	dw vBGMap + $113
@@ -146,7 +146,7 @@ GateTileData_MewtwoBonus_GameBoyColor_Open_1: ; 0x19507
 
 GateTileData_MewtwoBonus_GameBoyColor_Closed_1: ; 0x1951c
 	dw LoadQueuedTileIds
-	db $05 ; total number of tiles to load
+	db $05 ; total number of tiles
 
 	db $01 ; number of tiles
 	dw vBGMap + $113

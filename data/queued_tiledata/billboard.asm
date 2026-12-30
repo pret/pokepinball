@@ -326,7 +326,8 @@ SlotOnBillboardTileDataList: ; 0x3046a
 
 PalletTownBillboardTileData1: ; 0x3047b
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $10
 	dw PalletTownPic
 	db Bank(PalletTownPic)
@@ -334,7 +335,8 @@ PalletTownBillboardTileData1: ; 0x3047b
 
 PalletTownBillboardTileData2: ; 0x30485
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $13
 	dw PalletTownPic + $30
 	db Bank(PalletTownPic)
@@ -342,7 +344,8 @@ PalletTownBillboardTileData2: ; 0x30485
 
 PalletTownBillboardTileData3: ; 0x3048f
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $16
 	dw PalletTownPic + $60
 	db Bank(PalletTownPic)
@@ -350,7 +353,8 @@ PalletTownBillboardTileData3: ; 0x3048f
 
 PalletTownBillboardTileData4: ; 0x30499
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $19
 	dw PalletTownPic + $90
 	db Bank(PalletTownPic)
@@ -358,7 +362,8 @@ PalletTownBillboardTileData4: ; 0x30499
 
 PalletTownBillboardTileData5: ; 0x304a3
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1C
 	dw PalletTownPic + $C0
 	db Bank(PalletTownPic)
@@ -366,7 +371,8 @@ PalletTownBillboardTileData5: ; 0x304a3
 
 PalletTownBillboardTileData6: ; 0x304ad
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1F
 	dw PalletTownPic + $F0
 	db Bank(PalletTownPic)
@@ -374,7 +380,8 @@ PalletTownBillboardTileData6: ; 0x304ad
 
 PalletTownBillboardTileData7: ; 0x304b7
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $22
 	dw PalletTownPic + $120
 	db Bank(PalletTownPic)
@@ -382,7 +389,8 @@ PalletTownBillboardTileData7: ; 0x304b7
 
 PalletTownBillboardTileData8: ; 0x304c1
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $25
 	dw PalletTownPic + $150
 	db Bank(PalletTownPic)
@@ -390,7 +398,8 @@ PalletTownBillboardTileData8: ; 0x304c1
 
 ViridianCityBillboardTileData1: ; 0x304cb
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $10
 	dw ViridianCityPic
 	db Bank(ViridianCityPic)
@@ -398,7 +407,8 @@ ViridianCityBillboardTileData1: ; 0x304cb
 
 ViridianCityBillboardTileData2: ; 0x304d5
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $13
 	dw ViridianCityPic + $30
 	db Bank(ViridianCityPic)
@@ -406,7 +416,8 @@ ViridianCityBillboardTileData2: ; 0x304d5
 
 ViridianCityBillboardTileData3: ; 0x304df
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $16
 	dw ViridianCityPic + $60
 	db Bank(ViridianCityPic)
@@ -414,7 +425,8 @@ ViridianCityBillboardTileData3: ; 0x304df
 
 ViridianCityBillboardTileData4: ; 0x304e9
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $19
 	dw ViridianCityPic + $90
 	db Bank(ViridianCityPic)
@@ -422,7 +434,8 @@ ViridianCityBillboardTileData4: ; 0x304e9
 
 ViridianCityBillboardTileData5: ; 0x304f3
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1C
 	dw ViridianCityPic + $C0
 	db Bank(ViridianCityPic)
@@ -430,7 +443,8 @@ ViridianCityBillboardTileData5: ; 0x304f3
 
 ViridianCityBillboardTileData6: ; 0x304fd
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1F
 	dw ViridianCityPic + $F0
 	db Bank(ViridianCityPic)
@@ -438,7 +452,8 @@ ViridianCityBillboardTileData6: ; 0x304fd
 
 ViridianCityBillboardTileData7: ; 0x30507
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $22
 	dw ViridianCityPic + $120
 	db Bank(ViridianCityPic)
@@ -446,7 +461,8 @@ ViridianCityBillboardTileData7: ; 0x30507
 
 ViridianCityBillboardTileData8: ; 0x30511
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $25
 	dw ViridianCityPic + $150
 	db Bank(ViridianCityPic)
@@ -454,7 +470,8 @@ ViridianCityBillboardTileData8: ; 0x30511
 
 ViridianForestBillboardTileData1: ; 0x3051b
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $10
 	dw ViridianForestPic
 	db Bank(ViridianForestPic)
@@ -462,7 +479,8 @@ ViridianForestBillboardTileData1: ; 0x3051b
 
 ViridianForestBillboardTileData2: ; 0x30525
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $13
 	dw ViridianForestPic + $30
 	db Bank(ViridianForestPic)
@@ -470,7 +488,8 @@ ViridianForestBillboardTileData2: ; 0x30525
 
 ViridianForestBillboardTileData3: ; 0x3052f
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $16
 	dw ViridianForestPic + $60
 	db Bank(ViridianForestPic)
@@ -478,7 +497,8 @@ ViridianForestBillboardTileData3: ; 0x3052f
 
 ViridianForestBillboardTileData4: ; 0x30539
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $19
 	dw ViridianForestPic + $90
 	db Bank(ViridianForestPic)
@@ -486,7 +506,8 @@ ViridianForestBillboardTileData4: ; 0x30539
 
 ViridianForestBillboardTileData5: ; 0x30543
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1C
 	dw ViridianForestPic + $C0
 	db Bank(ViridianForestPic)
@@ -494,7 +515,8 @@ ViridianForestBillboardTileData5: ; 0x30543
 
 ViridianForestBillboardTileData6: ; 0x3054d
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1F
 	dw ViridianForestPic + $F0
 	db Bank(ViridianForestPic)
@@ -502,7 +524,8 @@ ViridianForestBillboardTileData6: ; 0x3054d
 
 ViridianForestBillboardTileData7: ; 0x30557
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $22
 	dw ViridianForestPic + $120
 	db Bank(ViridianForestPic)
@@ -510,7 +533,8 @@ ViridianForestBillboardTileData7: ; 0x30557
 
 ViridianForestBillboardTileData8: ; 0x30561
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $25
 	dw ViridianForestPic + $150
 	db Bank(ViridianForestPic)
@@ -518,7 +542,8 @@ ViridianForestBillboardTileData8: ; 0x30561
 
 PewterCityBillboardTileData1: ; 0x3056b
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $10
 	dw PewterCityPic
 	db Bank(PewterCityPic)
@@ -526,7 +551,8 @@ PewterCityBillboardTileData1: ; 0x3056b
 
 PewterCityBillboardTileData2: ; 0x30575
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $13
 	dw PewterCityPic + $30
 	db Bank(PewterCityPic)
@@ -534,7 +560,8 @@ PewterCityBillboardTileData2: ; 0x30575
 
 PewterCityBillboardTileData3: ; 0x3057f
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $16
 	dw PewterCityPic + $60
 	db Bank(PewterCityPic)
@@ -542,7 +569,8 @@ PewterCityBillboardTileData3: ; 0x3057f
 
 PewterCityBillboardTileData4: ; 0x30589
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $19
 	dw PewterCityPic + $90
 	db Bank(PewterCityPic)
@@ -550,7 +578,8 @@ PewterCityBillboardTileData4: ; 0x30589
 
 PewterCityBillboardTileData5: ; 0x30593
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1C
 	dw PewterCityPic + $C0
 	db Bank(PewterCityPic)
@@ -558,7 +587,8 @@ PewterCityBillboardTileData5: ; 0x30593
 
 PewterCityBillboardTileData6: ; 0x3059d
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1F
 	dw PewterCityPic + $F0
 	db Bank(PewterCityPic)
@@ -566,7 +596,8 @@ PewterCityBillboardTileData6: ; 0x3059d
 
 PewterCityBillboardTileData7: ; 0x305a7
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $22
 	dw PewterCityPic + $120
 	db Bank(PewterCityPic)
@@ -574,7 +605,8 @@ PewterCityBillboardTileData7: ; 0x305a7
 
 PewterCityBillboardTileData8: ; 0x305b1
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $25
 	dw PewterCityPic + $150
 	db Bank(PewterCityPic)
@@ -582,7 +614,8 @@ PewterCityBillboardTileData8: ; 0x305b1
 
 MtMoonBillboardTileData1: ; 0x305bb
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $10
 	dw MtMoonPic
 	db Bank(MtMoonPic)
@@ -590,7 +623,8 @@ MtMoonBillboardTileData1: ; 0x305bb
 
 MtMoonBillboardTileData2: ; 0x305c5
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $13
 	dw MtMoonPic + $30
 	db Bank(MtMoonPic)
@@ -598,7 +632,8 @@ MtMoonBillboardTileData2: ; 0x305c5
 
 MtMoonBillboardTileData3: ; 0x305cf
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $16
 	dw MtMoonPic + $60
 	db Bank(MtMoonPic)
@@ -606,7 +641,8 @@ MtMoonBillboardTileData3: ; 0x305cf
 
 MtMoonBillboardTileData4: ; 0x305d9
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $19
 	dw MtMoonPic + $90
 	db Bank(MtMoonPic)
@@ -614,7 +650,8 @@ MtMoonBillboardTileData4: ; 0x305d9
 
 MtMoonBillboardTileData5: ; 0x305e3
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1C
 	dw MtMoonPic + $C0
 	db Bank(MtMoonPic)
@@ -622,7 +659,8 @@ MtMoonBillboardTileData5: ; 0x305e3
 
 MtMoonBillboardTileData6: ; 0x305ed
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1F
 	dw MtMoonPic + $F0
 	db Bank(MtMoonPic)
@@ -630,7 +668,8 @@ MtMoonBillboardTileData6: ; 0x305ed
 
 MtMoonBillboardTileData7: ; 0x305f7
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $22
 	dw MtMoonPic + $120
 	db Bank(MtMoonPic)
@@ -638,7 +677,8 @@ MtMoonBillboardTileData7: ; 0x305f7
 
 MtMoonBillboardTileData8: ; 0x30601
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $25
 	dw MtMoonPic + $150
 	db Bank(MtMoonPic)
@@ -646,7 +686,8 @@ MtMoonBillboardTileData8: ; 0x30601
 
 CeruleanCityBillboardTileData1: ; 0x3060b
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $10
 	dw CeruleanCityPic
 	db Bank(CeruleanCityPic)
@@ -654,7 +695,8 @@ CeruleanCityBillboardTileData1: ; 0x3060b
 
 CeruleanCityBillboardTileData2: ; 0x30615
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $13
 	dw CeruleanCityPic + $30
 	db Bank(CeruleanCityPic)
@@ -662,7 +704,8 @@ CeruleanCityBillboardTileData2: ; 0x30615
 
 CeruleanCityBillboardTileData3: ; 0x3061f
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $16
 	dw CeruleanCityPic + $60
 	db Bank(CeruleanCityPic)
@@ -670,7 +713,8 @@ CeruleanCityBillboardTileData3: ; 0x3061f
 
 CeruleanCityBillboardTileData4: ; 0x30629
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $19
 	dw CeruleanCityPic + $90
 	db Bank(CeruleanCityPic)
@@ -678,7 +722,8 @@ CeruleanCityBillboardTileData4: ; 0x30629
 
 CeruleanCityBillboardTileData5: ; 0x30633
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1C
 	dw CeruleanCityPic + $C0
 	db Bank(CeruleanCityPic)
@@ -686,7 +731,8 @@ CeruleanCityBillboardTileData5: ; 0x30633
 
 CeruleanCityBillboardTileData6: ; 0x3063d
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1F
 	dw CeruleanCityPic + $F0
 	db Bank(CeruleanCityPic)
@@ -694,7 +740,8 @@ CeruleanCityBillboardTileData6: ; 0x3063d
 
 CeruleanCityBillboardTileData7: ; 0x30647
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $22
 	dw CeruleanCityPic + $120
 	db Bank(CeruleanCityPic)
@@ -702,7 +749,8 @@ CeruleanCityBillboardTileData7: ; 0x30647
 
 CeruleanCityBillboardTileData8: ; 0x30651
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $25
 	dw CeruleanCityPic + $150
 	db Bank(CeruleanCityPic)
@@ -710,7 +758,8 @@ CeruleanCityBillboardTileData8: ; 0x30651
 
 VermilionCitySeasideBillboardTileData1: ; 0x3065b
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $10
 	dw VermilionCitySeasidePic
 	db Bank(VermilionCitySeasidePic)
@@ -718,7 +767,8 @@ VermilionCitySeasideBillboardTileData1: ; 0x3065b
 
 VermilionCitySeasideBillboardTileData2: ; 0x30665
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $13
 	dw VermilionCitySeasidePic + $30
 	db Bank(VermilionCitySeasidePic)
@@ -726,7 +776,8 @@ VermilionCitySeasideBillboardTileData2: ; 0x30665
 
 VermilionCitySeasideBillboardTileData3: ; 0x3066f
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $16
 	dw VermilionCitySeasidePic + $60
 	db Bank(VermilionCitySeasidePic)
@@ -734,7 +785,8 @@ VermilionCitySeasideBillboardTileData3: ; 0x3066f
 
 VermilionCitySeasideBillboardTileData4: ; 0x30679
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $19
 	dw VermilionCitySeasidePic + $90
 	db Bank(VermilionCitySeasidePic)
@@ -742,7 +794,8 @@ VermilionCitySeasideBillboardTileData4: ; 0x30679
 
 VermilionCitySeasideBillboardTileData5: ; 0x30683
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1C
 	dw VermilionCitySeasidePic + $C0
 	db Bank(VermilionCitySeasidePic)
@@ -750,7 +803,8 @@ VermilionCitySeasideBillboardTileData5: ; 0x30683
 
 VermilionCitySeasideBillboardTileData6: ; 0x3068d
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1F
 	dw VermilionCitySeasidePic + $F0
 	db Bank(VermilionCitySeasidePic)
@@ -758,7 +812,8 @@ VermilionCitySeasideBillboardTileData6: ; 0x3068d
 
 VermilionCitySeasideBillboardTileData7: ; 0x30697
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $22
 	dw VermilionCitySeasidePic + $120
 	db Bank(VermilionCitySeasidePic)
@@ -766,7 +821,8 @@ VermilionCitySeasideBillboardTileData7: ; 0x30697
 
 VermilionCitySeasideBillboardTileData8: ; 0x306a1
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $25
 	dw VermilionCitySeasidePic + $150
 	db Bank(VermilionCitySeasidePic)
@@ -774,7 +830,8 @@ VermilionCitySeasideBillboardTileData8: ; 0x306a1
 
 VermilionCityStreetsBillboardTileData1: ; 0x306ab
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $10
 	dw VermilionCityStreetsPic
 	db Bank(VermilionCityStreetsPic)
@@ -782,7 +839,8 @@ VermilionCityStreetsBillboardTileData1: ; 0x306ab
 
 VermilionCityStreetsBillboardTileData2: ; 0x306b5
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $13
 	dw VermilionCityStreetsPic + $30
 	db Bank(VermilionCityStreetsPic)
@@ -790,7 +848,8 @@ VermilionCityStreetsBillboardTileData2: ; 0x306b5
 
 VermilionCityStreetsBillboardTileData3: ; 0x306bf
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $16
 	dw VermilionCityStreetsPic + $60
 	db Bank(VermilionCityStreetsPic)
@@ -798,7 +857,8 @@ VermilionCityStreetsBillboardTileData3: ; 0x306bf
 
 VermilionCityStreetsBillboardTileData4: ; 0x306c9
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $19
 	dw VermilionCityStreetsPic + $90
 	db Bank(VermilionCityStreetsPic)
@@ -806,7 +866,8 @@ VermilionCityStreetsBillboardTileData4: ; 0x306c9
 
 VermilionCityStreetsBillboardTileData5: ; 0x306d3
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1C
 	dw VermilionCityStreetsPic + $C0
 	db Bank(VermilionCityStreetsPic)
@@ -814,7 +875,8 @@ VermilionCityStreetsBillboardTileData5: ; 0x306d3
 
 VermilionCityStreetsBillboardTileData6: ; 0x306dd
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1F
 	dw VermilionCityStreetsPic + $F0
 	db Bank(VermilionCityStreetsPic)
@@ -822,7 +884,8 @@ VermilionCityStreetsBillboardTileData6: ; 0x306dd
 
 VermilionCityStreetsBillboardTileData7: ; 0x306e7
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $22
 	dw VermilionCityStreetsPic + $120
 	db Bank(VermilionCityStreetsPic)
@@ -830,7 +893,8 @@ VermilionCityStreetsBillboardTileData7: ; 0x306e7
 
 VermilionCityStreetsBillboardTileData8: ; 0x306f1
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $25
 	dw VermilionCityStreetsPic + $150
 	db Bank(VermilionCityStreetsPic)
@@ -838,7 +902,8 @@ VermilionCityStreetsBillboardTileData8: ; 0x306f1
 
 RockMountainBillboardTileData1: ; 0x306fb
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $10
 	dw RockMountainPic
 	db Bank(RockMountainPic)
@@ -846,7 +911,8 @@ RockMountainBillboardTileData1: ; 0x306fb
 
 RockMountainBillboardTileData2: ; 0x30705
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $13
 	dw RockMountainPic + $30
 	db Bank(RockMountainPic)
@@ -854,7 +920,8 @@ RockMountainBillboardTileData2: ; 0x30705
 
 RockMountainBillboardTileData3: ; 0x3070f
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $16
 	dw RockMountainPic + $60
 	db Bank(RockMountainPic)
@@ -862,7 +929,8 @@ RockMountainBillboardTileData3: ; 0x3070f
 
 RockMountainBillboardTileData4: ; 0x30719
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $19
 	dw RockMountainPic + $90
 	db Bank(RockMountainPic)
@@ -870,7 +938,8 @@ RockMountainBillboardTileData4: ; 0x30719
 
 RockMountainBillboardTileData5: ; 0x30723
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1C
 	dw RockMountainPic + $C0
 	db Bank(RockMountainPic)
@@ -878,7 +947,8 @@ RockMountainBillboardTileData5: ; 0x30723
 
 RockMountainBillboardTileData6: ; 0x3072d
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1F
 	dw RockMountainPic + $F0
 	db Bank(RockMountainPic)
@@ -886,7 +956,8 @@ RockMountainBillboardTileData6: ; 0x3072d
 
 RockMountainBillboardTileData7: ; 0x30737
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $22
 	dw RockMountainPic + $120
 	db Bank(RockMountainPic)
@@ -894,7 +965,8 @@ RockMountainBillboardTileData7: ; 0x30737
 
 RockMountainBillboardTileData8: ; 0x30741
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $25
 	dw RockMountainPic + $150
 	db Bank(RockMountainPic)
@@ -902,7 +974,8 @@ RockMountainBillboardTileData8: ; 0x30741
 
 LavenderTownBillboardTileData1: ; 0x3074b
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $10
 	dw LavenderTownPic
 	db Bank(LavenderTownPic)
@@ -910,7 +983,8 @@ LavenderTownBillboardTileData1: ; 0x3074b
 
 LavenderTownBillboardTileData2: ; 0x30755
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $13
 	dw LavenderTownPic + $30
 	db Bank(LavenderTownPic)
@@ -918,7 +992,8 @@ LavenderTownBillboardTileData2: ; 0x30755
 
 LavenderTownBillboardTileData3: ; 0x3075f
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $16
 	dw LavenderTownPic + $60
 	db Bank(LavenderTownPic)
@@ -926,7 +1001,8 @@ LavenderTownBillboardTileData3: ; 0x3075f
 
 LavenderTownBillboardTileData4: ; 0x30769
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $19
 	dw LavenderTownPic + $90
 	db Bank(LavenderTownPic)
@@ -934,7 +1010,8 @@ LavenderTownBillboardTileData4: ; 0x30769
 
 LavenderTownBillboardTileData5: ; 0x30773
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1C
 	dw LavenderTownPic + $C0
 	db Bank(LavenderTownPic)
@@ -942,7 +1019,8 @@ LavenderTownBillboardTileData5: ; 0x30773
 
 LavenderTownBillboardTileData6: ; 0x3077d
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1F
 	dw LavenderTownPic + $F0
 	db Bank(LavenderTownPic)
@@ -950,7 +1028,8 @@ LavenderTownBillboardTileData6: ; 0x3077d
 
 LavenderTownBillboardTileData7: ; 0x30787
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $22
 	dw LavenderTownPic + $120
 	db Bank(LavenderTownPic)
@@ -958,7 +1037,8 @@ LavenderTownBillboardTileData7: ; 0x30787
 
 LavenderTownBillboardTileData8: ; 0x30791
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $25
 	dw LavenderTownPic + $150
 	db Bank(LavenderTownPic)
@@ -966,7 +1046,8 @@ LavenderTownBillboardTileData8: ; 0x30791
 
 CeladonCityBillboardTileData1: ; 0x3079b
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $10
 	dw CeladonCityPic
 	db Bank(CeladonCityPic)
@@ -974,7 +1055,8 @@ CeladonCityBillboardTileData1: ; 0x3079b
 
 CeladonCityBillboardTileData2: ; 0x307a5
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $13
 	dw CeladonCityPic + $30
 	db Bank(CeladonCityPic)
@@ -982,7 +1064,8 @@ CeladonCityBillboardTileData2: ; 0x307a5
 
 CeladonCityBillboardTileData3: ; 0x307af
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $16
 	dw CeladonCityPic + $60
 	db Bank(CeladonCityPic)
@@ -990,7 +1073,8 @@ CeladonCityBillboardTileData3: ; 0x307af
 
 CeladonCityBillboardTileData4: ; 0x307b9
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $19
 	dw CeladonCityPic + $90
 	db Bank(CeladonCityPic)
@@ -998,7 +1082,8 @@ CeladonCityBillboardTileData4: ; 0x307b9
 
 CeladonCityBillboardTileData5: ; 0x307c3
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1C
 	dw CeladonCityPic + $C0
 	db Bank(CeladonCityPic)
@@ -1006,7 +1091,8 @@ CeladonCityBillboardTileData5: ; 0x307c3
 
 CeladonCityBillboardTileData6: ; 0x307cd
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1F
 	dw CeladonCityPic + $F0
 	db Bank(CeladonCityPic)
@@ -1014,7 +1100,8 @@ CeladonCityBillboardTileData6: ; 0x307cd
 
 CeladonCityBillboardTileData7: ; 0x307d7
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $22
 	dw CeladonCityPic + $120
 	db Bank(CeladonCityPic)
@@ -1022,7 +1109,8 @@ CeladonCityBillboardTileData7: ; 0x307d7
 
 CeladonCityBillboardTileData8: ; 0x307e1
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $25
 	dw CeladonCityPic + $150
 	db Bank(CeladonCityPic)
@@ -1030,7 +1118,8 @@ CeladonCityBillboardTileData8: ; 0x307e1
 
 CyclingRoadBillboardTileData1: ; 0x307eb
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $10
 	dw CyclingRoadPic
 	db Bank(CyclingRoadPic)
@@ -1038,7 +1127,8 @@ CyclingRoadBillboardTileData1: ; 0x307eb
 
 CyclingRoadBillboardTileData2: ; 0x307f5
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $13
 	dw CyclingRoadPic + $30
 	db Bank(CyclingRoadPic)
@@ -1046,7 +1136,8 @@ CyclingRoadBillboardTileData2: ; 0x307f5
 
 CyclingRoadBillboardTileData3: ; 0x307ff
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $16
 	dw CyclingRoadPic + $60
 	db Bank(CyclingRoadPic)
@@ -1054,7 +1145,8 @@ CyclingRoadBillboardTileData3: ; 0x307ff
 
 CyclingRoadBillboardTileData4: ; 0x30809
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $19
 	dw CyclingRoadPic + $90
 	db Bank(CyclingRoadPic)
@@ -1062,7 +1154,8 @@ CyclingRoadBillboardTileData4: ; 0x30809
 
 CyclingRoadBillboardTileData5: ; 0x30813
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1C
 	dw CyclingRoadPic + $C0
 	db Bank(CyclingRoadPic)
@@ -1070,7 +1163,8 @@ CyclingRoadBillboardTileData5: ; 0x30813
 
 CyclingRoadBillboardTileData6: ; 0x3081d
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1F
 	dw CyclingRoadPic + $F0
 	db Bank(CyclingRoadPic)
@@ -1078,7 +1172,8 @@ CyclingRoadBillboardTileData6: ; 0x3081d
 
 CyclingRoadBillboardTileData7: ; 0x30827
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $22
 	dw CyclingRoadPic + $120
 	db Bank(CyclingRoadPic)
@@ -1086,7 +1181,8 @@ CyclingRoadBillboardTileData7: ; 0x30827
 
 CyclingRoadBillboardTileData8: ; 0x30831
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $25
 	dw CyclingRoadPic + $150
 	db Bank(CyclingRoadPic)
@@ -1094,7 +1190,8 @@ CyclingRoadBillboardTileData8: ; 0x30831
 
 FuchsiaCityBillboardTileData1: ; 0x3083b
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $10
 	dw FuchsiaCityPic
 	db Bank(FuchsiaCityPic)
@@ -1102,7 +1199,8 @@ FuchsiaCityBillboardTileData1: ; 0x3083b
 
 FuchsiaCityBillboardTileData2: ; 0x30845
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $13
 	dw FuchsiaCityPic + $30
 	db Bank(FuchsiaCityPic)
@@ -1110,7 +1208,8 @@ FuchsiaCityBillboardTileData2: ; 0x30845
 
 FuchsiaCityBillboardTileData3: ; 0x3084f
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $16
 	dw FuchsiaCityPic + $60
 	db Bank(FuchsiaCityPic)
@@ -1118,7 +1217,8 @@ FuchsiaCityBillboardTileData3: ; 0x3084f
 
 FuchsiaCityBillboardTileData4: ; 0x30859
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $19
 	dw FuchsiaCityPic + $90
 	db Bank(FuchsiaCityPic)
@@ -1126,7 +1226,8 @@ FuchsiaCityBillboardTileData4: ; 0x30859
 
 FuchsiaCityBillboardTileData5: ; 0x30863
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1C
 	dw FuchsiaCityPic + $C0
 	db Bank(FuchsiaCityPic)
@@ -1134,7 +1235,8 @@ FuchsiaCityBillboardTileData5: ; 0x30863
 
 FuchsiaCityBillboardTileData6: ; 0x3086d
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1F
 	dw FuchsiaCityPic + $F0
 	db Bank(FuchsiaCityPic)
@@ -1142,7 +1244,8 @@ FuchsiaCityBillboardTileData6: ; 0x3086d
 
 FuchsiaCityBillboardTileData7: ; 0x30877
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $22
 	dw FuchsiaCityPic + $120
 	db Bank(FuchsiaCityPic)
@@ -1150,7 +1253,8 @@ FuchsiaCityBillboardTileData7: ; 0x30877
 
 FuchsiaCityBillboardTileData8: ; 0x30881
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $25
 	dw FuchsiaCityPic + $150
 	db Bank(FuchsiaCityPic)
@@ -1158,7 +1262,8 @@ FuchsiaCityBillboardTileData8: ; 0x30881
 
 SafariZoneBillboardTileData1: ; 0x3088b
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $10
 	dw SafariZonePic
 	db Bank(SafariZonePic)
@@ -1166,7 +1271,8 @@ SafariZoneBillboardTileData1: ; 0x3088b
 
 SafariZoneBillboardTileData2: ; 0x30895
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $13
 	dw SafariZonePic + $30
 	db Bank(SafariZonePic)
@@ -1174,7 +1280,8 @@ SafariZoneBillboardTileData2: ; 0x30895
 
 SafariZoneBillboardTileData3: ; 0x3089f
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $16
 	dw SafariZonePic + $60
 	db Bank(SafariZonePic)
@@ -1182,7 +1289,8 @@ SafariZoneBillboardTileData3: ; 0x3089f
 
 SafariZoneBillboardTileData4: ; 0x308a9
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $19
 	dw SafariZonePic + $90
 	db Bank(SafariZonePic)
@@ -1190,7 +1298,8 @@ SafariZoneBillboardTileData4: ; 0x308a9
 
 SafariZoneBillboardTileData5: ; 0x308b3
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1C
 	dw SafariZonePic + $C0
 	db Bank(SafariZonePic)
@@ -1198,7 +1307,8 @@ SafariZoneBillboardTileData5: ; 0x308b3
 
 SafariZoneBillboardTileData6: ; 0x308bd
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1F
 	dw SafariZonePic + $F0
 	db Bank(SafariZonePic)
@@ -1206,7 +1316,8 @@ SafariZoneBillboardTileData6: ; 0x308bd
 
 SafariZoneBillboardTileData7: ; 0x308c7
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $22
 	dw SafariZonePic + $120
 	db Bank(SafariZonePic)
@@ -1214,7 +1325,8 @@ SafariZoneBillboardTileData7: ; 0x308c7
 
 SafariZoneBillboardTileData8: ; 0x308d1
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $25
 	dw SafariZonePic + $150
 	db Bank(SafariZonePic)
@@ -1222,7 +1334,8 @@ SafariZoneBillboardTileData8: ; 0x308d1
 
 SaffronCityBillboardTileData1: ; 0x308db
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $10
 	dw SaffronCityPic
 	db Bank(SaffronCityPic)
@@ -1230,7 +1343,8 @@ SaffronCityBillboardTileData1: ; 0x308db
 
 SaffronCityBillboardTileData2: ; 0x308e5
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $13
 	dw SaffronCityPic + $30
 	db Bank(SaffronCityPic)
@@ -1238,7 +1352,8 @@ SaffronCityBillboardTileData2: ; 0x308e5
 
 SaffronCityBillboardTileData3: ; 0x308ef
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $16
 	dw SaffronCityPic + $60
 	db Bank(SaffronCityPic)
@@ -1246,7 +1361,8 @@ SaffronCityBillboardTileData3: ; 0x308ef
 
 SaffronCityBillboardTileData4: ; 0x308f9
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $19
 	dw SaffronCityPic + $90
 	db Bank(SaffronCityPic)
@@ -1254,7 +1370,8 @@ SaffronCityBillboardTileData4: ; 0x308f9
 
 SaffronCityBillboardTileData5: ; 0x30903
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1C
 	dw SaffronCityPic + $C0
 	db Bank(SaffronCityPic)
@@ -1262,7 +1379,8 @@ SaffronCityBillboardTileData5: ; 0x30903
 
 SaffronCityBillboardTileData6: ; 0x3090d
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1F
 	dw SaffronCityPic + $F0
 	db Bank(SaffronCityPic)
@@ -1270,7 +1388,8 @@ SaffronCityBillboardTileData6: ; 0x3090d
 
 SaffronCityBillboardTileData7: ; 0x30917
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $22
 	dw SaffronCityPic + $120
 	db Bank(SaffronCityPic)
@@ -1278,7 +1397,8 @@ SaffronCityBillboardTileData7: ; 0x30917
 
 SaffronCityBillboardTileData8: ; 0x30921
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $25
 	dw SaffronCityPic + $150
 	db Bank(SaffronCityPic)
@@ -1286,7 +1406,8 @@ SaffronCityBillboardTileData8: ; 0x30921
 
 SeafoamIslandsBillboardTileData1: ; 0x3092b
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $10
 	dw SeafoamIslandsPic
 	db Bank(SeafoamIslandsPic)
@@ -1294,7 +1415,8 @@ SeafoamIslandsBillboardTileData1: ; 0x3092b
 
 SeafoamIslandsBillboardTileData2: ; 0x30935
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $13
 	dw SeafoamIslandsPic + $30
 	db Bank(SeafoamIslandsPic)
@@ -1302,7 +1424,8 @@ SeafoamIslandsBillboardTileData2: ; 0x30935
 
 SeafoamIslandsBillboardTileData3: ; 0x3093f
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $16
 	dw SeafoamIslandsPic + $60
 	db Bank(SeafoamIslandsPic)
@@ -1310,7 +1433,8 @@ SeafoamIslandsBillboardTileData3: ; 0x3093f
 
 SeafoamIslandsBillboardTileData4: ; 0x30949
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $19
 	dw SeafoamIslandsPic + $90
 	db Bank(SeafoamIslandsPic)
@@ -1318,7 +1442,8 @@ SeafoamIslandsBillboardTileData4: ; 0x30949
 
 SeafoamIslandsBillboardTileData5: ; 0x30953
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1C
 	dw SeafoamIslandsPic + $C0
 	db Bank(SeafoamIslandsPic)
@@ -1326,7 +1451,8 @@ SeafoamIslandsBillboardTileData5: ; 0x30953
 
 SeafoamIslandsBillboardTileData6: ; 0x3095d
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1F
 	dw SeafoamIslandsPic + $F0
 	db Bank(SeafoamIslandsPic)
@@ -1334,7 +1460,8 @@ SeafoamIslandsBillboardTileData6: ; 0x3095d
 
 SeafoamIslandsBillboardTileData7: ; 0x30967
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $22
 	dw SeafoamIslandsPic + $120
 	db Bank(SeafoamIslandsPic)
@@ -1342,7 +1469,8 @@ SeafoamIslandsBillboardTileData7: ; 0x30967
 
 SeafoamIslandsBillboardTileData8: ; 0x30971
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $25
 	dw SeafoamIslandsPic + $150
 	db Bank(SeafoamIslandsPic)
@@ -1350,7 +1478,8 @@ SeafoamIslandsBillboardTileData8: ; 0x30971
 
 CinnabarIslandBillboardTileData1: ; 0x3097b
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $10
 	dw CinnabarIslandPic
 	db Bank(CinnabarIslandPic)
@@ -1358,7 +1487,8 @@ CinnabarIslandBillboardTileData1: ; 0x3097b
 
 CinnabarIslandBillboardTileData2: ; 0x30985
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $13
 	dw CinnabarIslandPic + $30
 	db Bank(CinnabarIslandPic)
@@ -1366,7 +1496,8 @@ CinnabarIslandBillboardTileData2: ; 0x30985
 
 CinnabarIslandBillboardTileData3: ; 0x3098f
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $16
 	dw CinnabarIslandPic + $60
 	db Bank(CinnabarIslandPic)
@@ -1374,7 +1505,8 @@ CinnabarIslandBillboardTileData3: ; 0x3098f
 
 CinnabarIslandBillboardTileData4: ; 0x30999
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $19
 	dw CinnabarIslandPic + $90
 	db Bank(CinnabarIslandPic)
@@ -1382,7 +1514,8 @@ CinnabarIslandBillboardTileData4: ; 0x30999
 
 CinnabarIslandBillboardTileData5: ; 0x309a3
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1C
 	dw CinnabarIslandPic + $C0
 	db Bank(CinnabarIslandPic)
@@ -1390,7 +1523,8 @@ CinnabarIslandBillboardTileData5: ; 0x309a3
 
 CinnabarIslandBillboardTileData6: ; 0x309ad
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1F
 	dw CinnabarIslandPic + $F0
 	db Bank(CinnabarIslandPic)
@@ -1398,7 +1532,8 @@ CinnabarIslandBillboardTileData6: ; 0x309ad
 
 CinnabarIslandBillboardTileData7: ; 0x309b7
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $22
 	dw CinnabarIslandPic + $120
 	db Bank(CinnabarIslandPic)
@@ -1406,7 +1541,8 @@ CinnabarIslandBillboardTileData7: ; 0x309b7
 
 CinnabarIslandBillboardTileData8: ; 0x309c1
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $25
 	dw CinnabarIslandPic + $150
 	db Bank(CinnabarIslandPic)
@@ -1414,7 +1550,8 @@ CinnabarIslandBillboardTileData8: ; 0x309c1
 
 IndigoPlateauBillboardTileData1: ; 0x309cb
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $10
 	dw IndigoPlateauPic
 	db Bank(IndigoPlateauPic)
@@ -1422,7 +1559,8 @@ IndigoPlateauBillboardTileData1: ; 0x309cb
 
 IndigoPlateauBillboardTileData2: ; 0x309d5
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $13
 	dw IndigoPlateauPic + $30
 	db Bank(IndigoPlateauPic)
@@ -1430,7 +1568,8 @@ IndigoPlateauBillboardTileData2: ; 0x309d5
 
 IndigoPlateauBillboardTileData3: ; 0x309df
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $16
 	dw IndigoPlateauPic + $60
 	db Bank(IndigoPlateauPic)
@@ -1438,7 +1577,8 @@ IndigoPlateauBillboardTileData3: ; 0x309df
 
 IndigoPlateauBillboardTileData4: ; 0x309e9
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $19
 	dw IndigoPlateauPic + $90
 	db Bank(IndigoPlateauPic)
@@ -1446,7 +1586,8 @@ IndigoPlateauBillboardTileData4: ; 0x309e9
 
 IndigoPlateauBillboardTileData5: ; 0x309f3
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1C
 	dw IndigoPlateauPic + $C0
 	db Bank(IndigoPlateauPic)
@@ -1454,7 +1595,8 @@ IndigoPlateauBillboardTileData5: ; 0x309f3
 
 IndigoPlateauBillboardTileData6: ; 0x309fd
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1F
 	dw IndigoPlateauPic + $F0
 	db Bank(IndigoPlateauPic)
@@ -1462,7 +1604,8 @@ IndigoPlateauBillboardTileData6: ; 0x309fd
 
 IndigoPlateauBillboardTileData7: ; 0x30a07
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $22
 	dw IndigoPlateauPic + $120
 	db Bank(IndigoPlateauPic)
@@ -1470,7 +1613,8 @@ IndigoPlateauBillboardTileData7: ; 0x30a07
 
 IndigoPlateauBillboardTileData8: ; 0x30a11
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $25
 	dw IndigoPlateauPic + $150
 	db Bank(IndigoPlateauPic)
@@ -1478,7 +1622,8 @@ IndigoPlateauBillboardTileData8: ; 0x30a11
 
 HurryUp2OnBillboardTileData1: ; 0x30a1b
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $10
 	dw HurryUp2OnPic
 	db Bank(HurryUp2OnPic)
@@ -1486,7 +1631,8 @@ HurryUp2OnBillboardTileData1: ; 0x30a1b
 
 HurryUp2OnBillboardTileData2: ; 0x30a25
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $13
 	dw HurryUp2OnPic + $30
 	db Bank(HurryUp2OnPic)
@@ -1494,7 +1640,8 @@ HurryUp2OnBillboardTileData2: ; 0x30a25
 
 HurryUp2OnBillboardTileData3: ; 0x30a2f
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $16
 	dw HurryUp2OnPic + $60
 	db Bank(HurryUp2OnPic)
@@ -1502,7 +1649,8 @@ HurryUp2OnBillboardTileData3: ; 0x30a2f
 
 HurryUp2OnBillboardTileData4: ; 0x30a39
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $19
 	dw HurryUp2OnPic + $90
 	db Bank(HurryUp2OnPic)
@@ -1510,7 +1658,8 @@ HurryUp2OnBillboardTileData4: ; 0x30a39
 
 HurryUp2OnBillboardTileData5: ; 0x30a43
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1C
 	dw HurryUp2OnPic + $C0
 	db Bank(HurryUp2OnPic)
@@ -1518,7 +1667,8 @@ HurryUp2OnBillboardTileData5: ; 0x30a43
 
 HurryUp2OnBillboardTileData6: ; 0x30a4d
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1F
 	dw HurryUp2OnPic + $F0
 	db Bank(HurryUp2OnPic)
@@ -1526,7 +1676,8 @@ HurryUp2OnBillboardTileData6: ; 0x30a4d
 
 HurryUp2OnBillboardTileData7: ; 0x30a57
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $22
 	dw HurryUp2OnPic + $120
 	db Bank(HurryUp2OnPic)
@@ -1534,7 +1685,8 @@ HurryUp2OnBillboardTileData7: ; 0x30a57
 
 HurryUp2OnBillboardTileData8: ; 0x30a61
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $25
 	dw HurryUp2OnPic + $150
 	db Bank(HurryUp2OnPic)
@@ -1542,7 +1694,8 @@ HurryUp2OnBillboardTileData8: ; 0x30a61
 
 HurryUpOnBillboardTileData1: ; 0x30a6b
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $10
 	dw HurryUpOnPic
 	db Bank(HurryUpOnPic)
@@ -1550,7 +1703,8 @@ HurryUpOnBillboardTileData1: ; 0x30a6b
 
 HurryUpOnBillboardTileData2: ; 0x30a75
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $13
 	dw HurryUpOnPic + $30
 	db Bank(HurryUpOnPic)
@@ -1558,7 +1712,8 @@ HurryUpOnBillboardTileData2: ; 0x30a75
 
 HurryUpOnBillboardTileData3: ; 0x30a7f
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $16
 	dw HurryUpOnPic + $60
 	db Bank(HurryUpOnPic)
@@ -1566,7 +1721,8 @@ HurryUpOnBillboardTileData3: ; 0x30a7f
 
 HurryUpOnBillboardTileData4: ; 0x30a89
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $19
 	dw HurryUpOnPic + $90
 	db Bank(HurryUpOnPic)
@@ -1574,7 +1730,8 @@ HurryUpOnBillboardTileData4: ; 0x30a89
 
 HurryUpOnBillboardTileData5: ; 0x30a93
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1C
 	dw HurryUpOnPic + $C0
 	db Bank(HurryUpOnPic)
@@ -1582,7 +1739,8 @@ HurryUpOnBillboardTileData5: ; 0x30a93
 
 HurryUpOnBillboardTileData6: ; 0x30a9d
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1F
 	dw HurryUpOnPic + $F0
 	db Bank(HurryUpOnPic)
@@ -1590,7 +1748,8 @@ HurryUpOnBillboardTileData6: ; 0x30a9d
 
 HurryUpOnBillboardTileData7: ; 0x30aa7
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $22
 	dw HurryUpOnPic + $120
 	db Bank(HurryUpOnPic)
@@ -1598,7 +1757,8 @@ HurryUpOnBillboardTileData7: ; 0x30aa7
 
 HurryUpOnBillboardTileData8: ; 0x30ab1
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $25
 	dw HurryUpOnPic + $150
 	db Bank(HurryUpOnPic)
@@ -1606,7 +1766,8 @@ HurryUpOnBillboardTileData8: ; 0x30ab1
 
 GoToNextOnBillboardTileData1: ; 0x30abb
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $10
 	dw GoToNextOnPic
 	db Bank(GoToNextOnPic)
@@ -1614,7 +1775,8 @@ GoToNextOnBillboardTileData1: ; 0x30abb
 
 GoToNextOnBillboardTileData2: ; 0x30ac5
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $13
 	dw GoToNextOnPic + $30
 	db Bank(GoToNextOnPic)
@@ -1622,7 +1784,8 @@ GoToNextOnBillboardTileData2: ; 0x30ac5
 
 GoToNextOnBillboardTileData3: ; 0x30acf
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $16
 	dw GoToNextOnPic + $60
 	db Bank(GoToNextOnPic)
@@ -1630,7 +1793,8 @@ GoToNextOnBillboardTileData3: ; 0x30acf
 
 GoToNextOnBillboardTileData4: ; 0x30ad9
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $19
 	dw GoToNextOnPic + $90
 	db Bank(GoToNextOnPic)
@@ -1638,7 +1802,8 @@ GoToNextOnBillboardTileData4: ; 0x30ad9
 
 GoToNextOnBillboardTileData5: ; 0x30ae3
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1C
 	dw GoToNextOnPic + $C0
 	db Bank(GoToNextOnPic)
@@ -1646,7 +1811,8 @@ GoToNextOnBillboardTileData5: ; 0x30ae3
 
 GoToNextOnBillboardTileData6: ; 0x30aed
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1F
 	dw GoToNextOnPic + $F0
 	db Bank(GoToNextOnPic)
@@ -1654,7 +1820,8 @@ GoToNextOnBillboardTileData6: ; 0x30aed
 
 GoToNextOnBillboardTileData7: ; 0x30af7
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $22
 	dw GoToNextOnPic + $120
 	db Bank(GoToNextOnPic)
@@ -1662,7 +1829,8 @@ GoToNextOnBillboardTileData7: ; 0x30af7
 
 GoToNextOnBillboardTileData8: ; 0x30b01
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $25
 	dw GoToNextOnPic + $150
 	db Bank(GoToNextOnPic)
@@ -1670,7 +1838,8 @@ GoToNextOnBillboardTileData8: ; 0x30b01
 
 GoToGengarBonusOnBillboardTileData1: ; 0x30b0b
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $10
 	dw GoToGengarBonusOnPic
 	db Bank(GoToGengarBonusOnPic)
@@ -1678,7 +1847,8 @@ GoToGengarBonusOnBillboardTileData1: ; 0x30b0b
 
 GoToGengarBonusOnBillboardTileData2: ; 0x30b15
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $13
 	dw GoToGengarBonusOnPic + $30
 	db Bank(GoToGengarBonusOnPic)
@@ -1686,7 +1856,8 @@ GoToGengarBonusOnBillboardTileData2: ; 0x30b15
 
 GoToGengarBonusOnBillboardTileData3: ; 0x30b1f
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $16
 	dw GoToGengarBonusOnPic + $60
 	db Bank(GoToGengarBonusOnPic)
@@ -1694,7 +1865,8 @@ GoToGengarBonusOnBillboardTileData3: ; 0x30b1f
 
 GoToGengarBonusOnBillboardTileData4: ; 0x30b29
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $19
 	dw GoToGengarBonusOnPic + $90
 	db Bank(GoToGengarBonusOnPic)
@@ -1702,7 +1874,8 @@ GoToGengarBonusOnBillboardTileData4: ; 0x30b29
 
 GoToGengarBonusOnBillboardTileData5: ; 0x30b33
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1C
 	dw GoToGengarBonusOnPic + $C0
 	db Bank(GoToGengarBonusOnPic)
@@ -1710,7 +1883,8 @@ GoToGengarBonusOnBillboardTileData5: ; 0x30b33
 
 GoToGengarBonusOnBillboardTileData6: ; 0x30b3d
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1F
 	dw GoToGengarBonusOnPic + $F0
 	db Bank(GoToGengarBonusOnPic)
@@ -1718,7 +1892,8 @@ GoToGengarBonusOnBillboardTileData6: ; 0x30b3d
 
 GoToGengarBonusOnBillboardTileData7: ; 0x30b47
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $22
 	dw GoToGengarBonusOnPic + $120
 	db Bank(GoToGengarBonusOnPic)
@@ -1726,7 +1901,8 @@ GoToGengarBonusOnBillboardTileData7: ; 0x30b47
 
 GoToGengarBonusOnBillboardTileData8: ; 0x30b51
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $25
 	dw GoToGengarBonusOnPic + $150
 	db Bank(GoToGengarBonusOnPic)
@@ -1734,7 +1910,8 @@ GoToGengarBonusOnBillboardTileData8: ; 0x30b51
 
 GoToMewtwoBonusOnBillboardTileData1: ; 0x30b5b
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $10
 	dw GoToMewtwoBonusOnPic
 	db Bank(GoToMewtwoBonusOnPic)
@@ -1742,7 +1919,8 @@ GoToMewtwoBonusOnBillboardTileData1: ; 0x30b5b
 
 GoToMewtwoBonusOnBillboardTileData2: ; 0x30b65
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $13
 	dw GoToMewtwoBonusOnPic + $30
 	db Bank(GoToMewtwoBonusOnPic)
@@ -1750,7 +1928,8 @@ GoToMewtwoBonusOnBillboardTileData2: ; 0x30b65
 
 GoToMewtwoBonusOnBillboardTileData3: ; 0x30b6f
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $16
 	dw GoToMewtwoBonusOnPic + $60
 	db Bank(GoToMewtwoBonusOnPic)
@@ -1758,7 +1937,8 @@ GoToMewtwoBonusOnBillboardTileData3: ; 0x30b6f
 
 GoToMewtwoBonusOnBillboardTileData4: ; 0x30b79
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $19
 	dw GoToMewtwoBonusOnPic + $90
 	db Bank(GoToMewtwoBonusOnPic)
@@ -1766,7 +1946,8 @@ GoToMewtwoBonusOnBillboardTileData4: ; 0x30b79
 
 GoToMewtwoBonusOnBillboardTileData5: ; 0x30b83
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1C
 	dw GoToMewtwoBonusOnPic + $C0
 	db Bank(GoToMewtwoBonusOnPic)
@@ -1774,7 +1955,8 @@ GoToMewtwoBonusOnBillboardTileData5: ; 0x30b83
 
 GoToMewtwoBonusOnBillboardTileData6: ; 0x30b8d
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1F
 	dw GoToMewtwoBonusOnPic + $F0
 	db Bank(GoToMewtwoBonusOnPic)
@@ -1782,7 +1964,8 @@ GoToMewtwoBonusOnBillboardTileData6: ; 0x30b8d
 
 GoToMewtwoBonusOnBillboardTileData7: ; 0x30b97
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $22
 	dw GoToMewtwoBonusOnPic + $120
 	db Bank(GoToMewtwoBonusOnPic)
@@ -1790,7 +1973,8 @@ GoToMewtwoBonusOnBillboardTileData7: ; 0x30b97
 
 GoToMewtwoBonusOnBillboardTileData8: ; 0x30ba1
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $25
 	dw GoToMewtwoBonusOnPic + $150
 	db Bank(GoToMewtwoBonusOnPic)
@@ -1798,7 +1982,8 @@ GoToMewtwoBonusOnBillboardTileData8: ; 0x30ba1
 
 GoToMeowthBonusOnBillboardTileData1: ; 0x30bab
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $10
 	dw GoToMeowthBonusOnPic
 	db Bank(GoToMeowthBonusOnPic)
@@ -1806,7 +1991,8 @@ GoToMeowthBonusOnBillboardTileData1: ; 0x30bab
 
 GoToMeowthBonusOnBillboardTileData2: ; 0x30bb5
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $13
 	dw GoToMeowthBonusOnPic + $30
 	db Bank(GoToMeowthBonusOnPic)
@@ -1814,7 +2000,8 @@ GoToMeowthBonusOnBillboardTileData2: ; 0x30bb5
 
 GoToMeowthBonusOnBillboardTileData3: ; 0x30bbf
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $16
 	dw GoToMeowthBonusOnPic + $60
 	db Bank(GoToMeowthBonusOnPic)
@@ -1822,7 +2009,8 @@ GoToMeowthBonusOnBillboardTileData3: ; 0x30bbf
 
 GoToMeowthBonusOnBillboardTileData4: ; 0x30bc9
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $19
 	dw GoToMeowthBonusOnPic + $90
 	db Bank(GoToMeowthBonusOnPic)
@@ -1830,7 +2018,8 @@ GoToMeowthBonusOnBillboardTileData4: ; 0x30bc9
 
 GoToMeowthBonusOnBillboardTileData5: ; 0x30bd3
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1C
 	dw GoToMeowthBonusOnPic + $C0
 	db Bank(GoToMeowthBonusOnPic)
@@ -1838,7 +2027,8 @@ GoToMeowthBonusOnBillboardTileData5: ; 0x30bd3
 
 GoToMeowthBonusOnBillboardTileData6: ; 0x30bdd
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1F
 	dw GoToMeowthBonusOnPic + $F0
 	db Bank(GoToMeowthBonusOnPic)
@@ -1846,7 +2036,8 @@ GoToMeowthBonusOnBillboardTileData6: ; 0x30bdd
 
 GoToMeowthBonusOnBillboardTileData7: ; 0x30be7
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $22
 	dw GoToMeowthBonusOnPic + $120
 	db Bank(GoToMeowthBonusOnPic)
@@ -1854,7 +2045,8 @@ GoToMeowthBonusOnBillboardTileData7: ; 0x30be7
 
 GoToMeowthBonusOnBillboardTileData8: ; 0x30bf1
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $25
 	dw GoToMeowthBonusOnPic + $150
 	db Bank(GoToMeowthBonusOnPic)
@@ -1862,7 +2054,8 @@ GoToMeowthBonusOnBillboardTileData8: ; 0x30bf1
 
 GoToDiglettBonusOnBillboardTileData1: ; 0x30bfb
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $10
 	dw GoToDiglettBonusOnPic
 	db Bank(GoToDiglettBonusOnPic)
@@ -1870,7 +2063,8 @@ GoToDiglettBonusOnBillboardTileData1: ; 0x30bfb
 
 GoToDiglettBonusOnBillboardTileData2: ; 0x30c05
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $13
 	dw GoToDiglettBonusOnPic + $30
 	db Bank(GoToDiglettBonusOnPic)
@@ -1878,7 +2072,8 @@ GoToDiglettBonusOnBillboardTileData2: ; 0x30c05
 
 GoToDiglettBonusOnBillboardTileData3: ; 0x30c0f
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $16
 	dw GoToDiglettBonusOnPic + $60
 	db Bank(GoToDiglettBonusOnPic)
@@ -1886,7 +2081,8 @@ GoToDiglettBonusOnBillboardTileData3: ; 0x30c0f
 
 GoToDiglettBonusOnBillboardTileData4: ; 0x30c19
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $19
 	dw GoToDiglettBonusOnPic + $90
 	db Bank(GoToDiglettBonusOnPic)
@@ -1894,7 +2090,8 @@ GoToDiglettBonusOnBillboardTileData4: ; 0x30c19
 
 GoToDiglettBonusOnBillboardTileData5: ; 0x30c23
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1C
 	dw GoToDiglettBonusOnPic + $C0
 	db Bank(GoToDiglettBonusOnPic)
@@ -1902,7 +2099,8 @@ GoToDiglettBonusOnBillboardTileData5: ; 0x30c23
 
 GoToDiglettBonusOnBillboardTileData6: ; 0x30c2d
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1F
 	dw GoToDiglettBonusOnPic + $F0
 	db Bank(GoToDiglettBonusOnPic)
@@ -1910,7 +2108,8 @@ GoToDiglettBonusOnBillboardTileData6: ; 0x30c2d
 
 GoToDiglettBonusOnBillboardTileData7: ; 0x30c37
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $22
 	dw GoToDiglettBonusOnPic + $120
 	db Bank(GoToDiglettBonusOnPic)
@@ -1918,7 +2117,8 @@ GoToDiglettBonusOnBillboardTileData7: ; 0x30c37
 
 GoToDiglettBonusOnBillboardTileData8: ; 0x30c41
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $25
 	dw GoToDiglettBonusOnPic + $150
 	db Bank(GoToDiglettBonusOnPic)
@@ -1926,7 +2126,8 @@ GoToDiglettBonusOnBillboardTileData8: ; 0x30c41
 
 GoToSeelBonusOnBillboardTileData1: ; 0x30c4b
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $10
 	dw GoToSeelBonusOnPic
 	db Bank(GoToSeelBonusOnPic)
@@ -1934,7 +2135,8 @@ GoToSeelBonusOnBillboardTileData1: ; 0x30c4b
 
 GoToSeelBonusOnBillboardTileData2: ; 0x30c55
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $13
 	dw GoToSeelBonusOnPic + $30
 	db Bank(GoToSeelBonusOnPic)
@@ -1942,7 +2144,8 @@ GoToSeelBonusOnBillboardTileData2: ; 0x30c55
 
 GoToSeelBonusOnBillboardTileData3: ; 0x30c5f
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $16
 	dw GoToSeelBonusOnPic + $60
 	db Bank(GoToSeelBonusOnPic)
@@ -1950,7 +2153,8 @@ GoToSeelBonusOnBillboardTileData3: ; 0x30c5f
 
 GoToSeelBonusOnBillboardTileData4: ; 0x30c69
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $19
 	dw GoToSeelBonusOnPic + $90
 	db Bank(GoToSeelBonusOnPic)
@@ -1958,7 +2162,8 @@ GoToSeelBonusOnBillboardTileData4: ; 0x30c69
 
 GoToSeelBonusOnBillboardTileData5: ; 0x30c73
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1C
 	dw GoToSeelBonusOnPic + $C0
 	db Bank(GoToSeelBonusOnPic)
@@ -1966,7 +2171,8 @@ GoToSeelBonusOnBillboardTileData5: ; 0x30c73
 
 GoToSeelBonusOnBillboardTileData6: ; 0x30c7d
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1F
 	dw GoToSeelBonusOnPic + $F0
 	db Bank(GoToSeelBonusOnPic)
@@ -1974,7 +2180,8 @@ GoToSeelBonusOnBillboardTileData6: ; 0x30c7d
 
 GoToSeelBonusOnBillboardTileData7: ; 0x30c87
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $22
 	dw GoToSeelBonusOnPic + $120
 	db Bank(GoToSeelBonusOnPic)
@@ -1982,7 +2189,8 @@ GoToSeelBonusOnBillboardTileData7: ; 0x30c87
 
 GoToSeelBonusOnBillboardTileData8: ; 0x30c91
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $25
 	dw GoToSeelBonusOnPic + $150
 	db Bank(GoToSeelBonusOnPic)
@@ -1990,7 +2198,8 @@ GoToSeelBonusOnBillboardTileData8: ; 0x30c91
 
 SlotOnBillboardTileData1: ; 0x30c9b
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $10
 	dw SlotOnPic
 	db Bank(SlotOnPic)
@@ -1998,7 +2207,8 @@ SlotOnBillboardTileData1: ; 0x30c9b
 
 SlotOnBillboardTileData2: ; 0x30ca5
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $13
 	dw SlotOnPic + $30
 	db Bank(SlotOnPic)
@@ -2006,7 +2216,8 @@ SlotOnBillboardTileData2: ; 0x30ca5
 
 SlotOnBillboardTileData3: ; 0x30caf
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $16
 	dw SlotOnPic + $60
 	db Bank(SlotOnPic)
@@ -2014,7 +2225,8 @@ SlotOnBillboardTileData3: ; 0x30caf
 
 SlotOnBillboardTileData4: ; 0x30cb9
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $19
 	dw SlotOnPic + $90
 	db Bank(SlotOnPic)
@@ -2022,7 +2234,8 @@ SlotOnBillboardTileData4: ; 0x30cb9
 
 SlotOnBillboardTileData5: ; 0x30cc3
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1C
 	dw SlotOnPic + $C0
 	db Bank(SlotOnPic)
@@ -2030,7 +2243,8 @@ SlotOnBillboardTileData5: ; 0x30cc3
 
 SlotOnBillboardTileData6: ; 0x30ccd
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $1F
 	dw SlotOnPic + $F0
 	db Bank(SlotOnPic)
@@ -2038,7 +2252,8 @@ SlotOnBillboardTileData6: ; 0x30ccd
 
 SlotOnBillboardTileData7: ; 0x30cd7
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $22
 	dw SlotOnPic + $120
 	db Bank(SlotOnPic)
@@ -2046,7 +2261,8 @@ SlotOnBillboardTileData7: ; 0x30cd7
 
 SlotOnBillboardTileData8: ; 0x30ce1
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $25
 	dw SlotOnPic + $150
 	db Bank(SlotOnPic)
@@ -2218,7 +2434,7 @@ SlotOnBillboardPaletteData: ; 0x30da3
 
 PalletTownBillboardBGPaletteData: ; 0x30da8
 	dw LoadQueuedPalettes
-	db $10
+	db $10 ; total number of bytes
 	db $08 ; number of colors
 	db $30 ; OAM palettes
 	dw PalletTownBillboardBGPalettes
@@ -2253,7 +2469,7 @@ PalletTownBillboardBGPaletteMapData: ; 0x30db1
 
 ViridianCityBillboardBGPaletteData: ; 0x30dcd
 	dw LoadQueuedPalettes
-	db $10
+	db $10 ; total number of bytes
 	db $08 ; number of colors
 	db $30 ; OAM palettes
 	dw ViridianCityBillboardBGPalettes
@@ -2288,7 +2504,7 @@ ViridianCityBillboardBGPaletteMapData: ; 0x30dd6
 
 ViridianForestBillboardBGPaletteData: ; 0x30df2
 	dw LoadQueuedPalettes
-	db $10
+	db $10 ; total number of bytes
 	db $08 ; number of colors
 	db $30 ; OAM palettes
 	dw ViridianForestBillboardBGPalettes
@@ -2323,7 +2539,7 @@ ViridianForestBillboardBGPaletteMapData: ; 0x30dfb
 
 PewterCityBillboardBGPaletteData: ; 0x30e17
 	dw LoadQueuedPalettes
-	db $10
+	db $10 ; total number of bytes
 	db $08 ; number of colors
 	db $30 ; OAM palettes
 	dw PewterCityBillboardBGPalettes
@@ -2358,7 +2574,7 @@ PewterCityBillboardBGPaletteMapData: ; 0x30e20
 
 MtMoonBillboardBGPaletteData: ; 0x30e3c
 	dw LoadQueuedPalettes
-	db $10
+	db $10 ; total number of bytes
 	db $08 ; number of colors
 	db $30 ; OAM palettes
 	dw MtMoonBillboardBGPalettes
@@ -2393,7 +2609,7 @@ MtMoonBillboardBGPaletteMapData: ; 0x30e45
 
 CeruleanCityBillboardBGPaletteData: ; 0x30e61
 	dw LoadQueuedPalettes
-	db $10
+	db $10 ; total number of bytes
 	db $08 ; number of colors
 	db $30 ; OAM palettes
 	dw CeruleanCityBillboardBGPalettes
@@ -2428,7 +2644,7 @@ CeruleanCityBillboardBGPaletteMapData: ; 0x30e6a
 
 VermilionSeasideBillboardBGPaletteData: ; 0x30e86
 	dw LoadQueuedPalettes
-	db $10
+	db $10 ; total number of bytes
 	db $08 ; number of colors
 	db $30 ; OAM palettes
 	dw VermilionSeasideBillboardBGPalettes
@@ -2463,7 +2679,7 @@ VermilionSeasideBillboardBGPaletteMapData: ; 0x30e8f
 
 VermilionStreetsBillboardBGPaletteData: ; 0x30eab
 	dw LoadQueuedPalettes
-	db $10
+	db $10 ; total number of bytes
 	db $08 ; number of colors
 	db $30 ; OAM palettes
 	dw VermilionStreetsBillboardBGPalettes
@@ -2498,7 +2714,7 @@ VermilionStreetsBillboardBGPaletteMapData: ; 0x30eb4
 
 RockMountainBillboardBGPaletteData: ; 0x30ed0
 	dw LoadQueuedPalettes
-	db $10
+	db $10 ; total number of bytes
 	db $08 ; number of colors
 	db $30 ; OAM palettes
 	dw RockMountainBillboardBGPalettes
@@ -2533,7 +2749,7 @@ RockMountainBillboardBGPaletteMapData: ; 0x30ed9
 
 LavenderTownBillboardBGPaletteData: ; 0x30ef5
 	dw LoadQueuedPalettes
-	db $10
+	db $10 ; total number of bytes
 	db $08 ; number of colors
 	db $30 ; OAM palettes
 	dw LavenderTownBillboardBGPalettes
@@ -2568,7 +2784,7 @@ LavenderTownBillboardBGPaletteMapData: ; 0x30efe
 
 CeladonCityBillboardBGPaletteData: ; 0x30f1a
 	dw LoadQueuedPalettes
-	db $10
+	db $10 ; total number of bytes
 	db $08 ; number of colors
 	db $30 ; OAM palettes
 	dw CeladonCityBillboardBGPalettes
@@ -2603,7 +2819,7 @@ CeladonCityBillboardBGPaletteMapData: ; 0x30f23
 
 CyclingRoadBillboardBGPaletteData: ; 0x30f3f
 	dw LoadQueuedPalettes
-	db $10
+	db $10 ; total number of bytes
 	db $08 ; number of colors
 	db $30 ; OAM palettes
 	dw CyclingRoadBillboardBGPalettes
@@ -2638,7 +2854,7 @@ CyclingRoadBillboardBGPaletteMapData: ; 0x30f48
 
 FuchsiaCityBillboardBGPaletteData: ; 0x30f64
 	dw LoadQueuedPalettes
-	db $10
+	db $10 ; total number of bytes
 	db $08 ; number of colors
 	db $30 ; OAM palettes
 	dw FuchsiaCityBillboardBGPalettes
@@ -2673,7 +2889,7 @@ FuchsiaCityBillboardBGPaletteMapData: ; 0x30f6d
 
 SafariZoneBillboardBGPaletteData: ; 0x30f89
 	dw LoadQueuedPalettes
-	db $10
+	db $10 ; total number of bytes
 	db $08 ; number of colors
 	db $30 ; OAM palettes
 	dw SafariZoneBillboardBGPalettes
@@ -2708,7 +2924,7 @@ SafariZoneBillboardBGPaletteMapData: ; 0x30f92
 
 SaffronCityBillboardBGPaletteData: ; 0x30fae
 	dw LoadQueuedPalettes
-	db $10
+	db $10 ; total number of bytes
 	db $08 ; number of colors
 	db $30 ; OAM palettes
 	dw SaffronCityBillboardBGPalettes
@@ -2743,7 +2959,7 @@ SaffronCityBillboardBGPaletteMapData: ; 0x30fb7
 
 SeafoamIslandsBillboardBGPaletteData: ; 0x30fd3
 	dw LoadQueuedPalettes
-	db $10
+	db $10 ; total number of bytes
 	db $08 ; number of colors
 	db $30 ; OAM palettes
 	dw SeafoamIslandsBillboardBGPalettes
@@ -2778,7 +2994,7 @@ SeafoamIslandsBillboardBGPaletteMapData: ; 0x30fdc
 
 CinnabarIslandBillboardBGPaletteData: ; 0x30ff8
 	dw LoadQueuedPalettes
-	db $10
+	db $10 ; total number of bytes
 	db $08 ; number of colors
 	db $30 ; OAM palettes
 	dw CinnabarIslandBillboardBGPalette1
@@ -2813,7 +3029,7 @@ CinnabarIslandBillboardBGPaletteMapData: ; 0x31001
 
 IndigoPlateauBillboardBGPaletteData: ; 0x3101d
 	dw LoadQueuedPalettes
-	db $10
+	db $10 ; total number of bytes
 	db $08 ; number of colors
 	db $30 ; OAM palettes
 	dw IndigoPlateauBillboardBGPalette1
@@ -2848,7 +3064,7 @@ IndigoPlateauBillboardBGPaletteMapData: ; 0x31026
 
 HurryUp2OnBillboardBGPaletteData: ; 0x31042
 	dw LoadQueuedPalettes
-	db $10
+	db $10 ; total number of bytes
 	db $08 ; number of colors
 	db $30 ; OAM palettes
 	dw HurryUp2OnBillboardBGPalette
@@ -2883,7 +3099,7 @@ HurryUp2OnBillboardBGPaletteMapData: ; 0x3104b
 
 HurryUpOnBillboardBGPaletteData: ; 0x31067
 	dw LoadQueuedPalettes
-	db $10
+	db $10 ; total number of bytes
 	db $08 ; number of colors
 	db $30 ; OAM palettes
 	dw HurryUpOnBillboardBGPalette
@@ -2918,7 +3134,7 @@ HurryUpOnBillboardBGPaletteMapData: ; 0x31070
 
 GoToNextOnBillboardBGPaletteData: ; 0x3108c
 	dw LoadQueuedPalettes
-	db $10
+	db $10 ; total number of bytes
 	db $08 ; number of colors
 	db $30 ; OAM palettes
 	dw GoToNextOnBillboardBGPalette
@@ -2953,7 +3169,7 @@ GoToNextOnBillboardBGPaletteMapData: ; 0x31095
 
 GoToGengarBonusOnBillboardBGPaletteData: ; 0x310b1
 	dw LoadQueuedPalettes
-	db $10
+	db $10 ; total number of bytes
 	db $08 ; number of colors
 	db $30 ; OAM palettes
 	dw GoToGengarBonusOnBillboardBGPalette
@@ -2988,7 +3204,7 @@ GoToGengarBonusOnBillboardBGPaletteMapData: ; 0x310ba
 
 GoToMewtwoBonusOnBillboardBGPaletteData: ; 0x310d6
 	dw LoadQueuedPalettes
-	db $10
+	db $10 ; total number of bytes
 	db $08 ; number of colors
 	db $30 ; OAM palettes
 	dw GoToMewtwoBonusOnBillboardBGPalette
@@ -3023,7 +3239,7 @@ GoToMewtwoBonusOnBillboardBGPaletteMapData: ; 0x310df
 
 GoToMeowthBonusOnBillboardBGPaletteData: ; 0x310fb
 	dw LoadQueuedPalettes
-	db $10
+	db $10 ; total number of bytes
 	db $08 ; number of colors
 	db $30 ; OAM palettes
 	dw GoToMeowthBonusOnBillboardBGPalette
@@ -3058,7 +3274,7 @@ GoToMeowthBonusOnBillboardBGPaletteMapData: ; 0x31104
 
 GoToDiglettBonusOnBillboardBGPaletteData: ; 0x31120
 	dw LoadQueuedPalettes
-	db $10
+	db $10 ; total number of bytes
 	db $08 ; number of colors
 	db $30 ; OAM palettes
 	dw GoToDiglettBonusOnBillboardBGPalette
@@ -3093,7 +3309,7 @@ GoToDiglettBonusOnBillboardBGPaletteMapData: ; 0x31129
 
 GoToSeelBonusOnBillboardBGPaletteData: ; 0x31145
 	dw LoadQueuedPalettes
-	db $10
+	db $10 ; total number of bytes
 	db $08 ; number of colors
 	db $30 ; OAM palettes
 	dw GoToSeelBonusOnBillboardBGPalette
@@ -3128,7 +3344,7 @@ GoToSeelBonusOnBillboardBGPaletteMapData: ; 0x3114e
 
 SlotOnBillboardBGPaletteData: ; 0x3116a
 	dw LoadQueuedPalettes
-	db $10
+	db $10 ; total number of bytes
 	db $08 ; number of colors
 	db $30 ; OAM palettes
 	dw SlotOnBillboardBGPalettes

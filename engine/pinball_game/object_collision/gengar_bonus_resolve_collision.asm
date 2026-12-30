@@ -1552,7 +1552,8 @@ GravestoneTileData_GengarBonus_GameBoy_Removed: ; 0x18df4
 
 GravestoneTileData_GengarBonus_GameBoy_Shown_1: ; 0x18e09
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw $9640
 	dw GengarBonusBaseGameBoyGfx + $E40
 	db Bank(GengarBonusBaseGameBoyGfx)
@@ -1560,7 +1561,8 @@ GravestoneTileData_GengarBonus_GameBoy_Shown_1: ; 0x18e09
 
 GravestoneTileData_GengarBonus_GameBoy_Shown_2: ; 0x18e13
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $67
 	dw GengarBonusBaseGameBoyGfx + $E70
 	db Bank(GengarBonusBaseGameBoyGfx)
@@ -1568,7 +1570,8 @@ GravestoneTileData_GengarBonus_GameBoy_Shown_2: ; 0x18e13
 
 GravestoneTileData_GengarBonus_GameBoy_Shown_3: ; 0x18e1d
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $6A
 	dw GengarBonusBaseGameBoyGfx + $EA0
 	db Bank(GengarBonusBaseGameBoyGfx)
@@ -1576,7 +1579,8 @@ GravestoneTileData_GengarBonus_GameBoy_Shown_3: ; 0x18e1d
 
 GravestoneTileData_GengarBonus_GameBoy_Shown_4: ; 0x18e27
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $6D
 	dw GengarBonusBaseGameBoyGfx + $ED0
 	db Bank(GengarBonusBaseGameBoyGfx)
@@ -1584,7 +1588,8 @@ GravestoneTileData_GengarBonus_GameBoy_Shown_4: ; 0x18e27
 
 GravestoneTileData_GengarBonus_GameBoy_Shown_5: ; 0x18e31
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $70
 	dw GengarBonusBaseGameBoyGfx + $F00
 	db Bank(GengarBonusBaseGameBoyGfx)
@@ -1592,7 +1597,8 @@ GravestoneTileData_GengarBonus_GameBoy_Shown_5: ; 0x18e31
 
 GravestoneTileData_GengarBonus_GameBoy_Shown_6: ; 0x18e3b
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $73
 	dw GengarBonusBaseGameBoyGfx + $F30
 	db Bank(GengarBonusBaseGameBoyGfx)
@@ -1600,7 +1606,8 @@ GravestoneTileData_GengarBonus_GameBoy_Shown_6: ; 0x18e3b
 
 GravestoneTileData_GengarBonus_GameBoy_Shown_7: ; 0x18e45
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $76
 	dw GengarBonusBaseGameBoyGfx + $F60
 	db Bank(GengarBonusBaseGameBoyGfx)
@@ -1608,7 +1615,8 @@ GravestoneTileData_GengarBonus_GameBoy_Shown_7: ; 0x18e45
 
 GravestoneTileData_GengarBonus_GameBoy_Shown_8: ; 0x18e4f
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $79
 	dw GengarBonusBaseGameBoyGfx + $F90
 	db Bank(GengarBonusBaseGameBoyGfx)
@@ -1616,7 +1624,8 @@ GravestoneTileData_GengarBonus_GameBoy_Shown_8: ; 0x18e4f
 
 GravestoneTileData_GengarBonus_GameBoy_Shown_9: ; 0x18e59
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $7C
 	dw GengarBonusBaseGameBoyGfx + $FC0
 	db Bank(GengarBonusBaseGameBoyGfx)
@@ -1624,7 +1633,8 @@ GravestoneTileData_GengarBonus_GameBoy_Shown_9: ; 0x18e59
 
 GravestoneTileData_GengarBonus_GameBoy_Shown_10: ; 0x18e63
 	dw LoadQueuedTiles
-	db $10, $01
+	db $10 ; total number of bytes
+	db $01 ; number of tiles
 	dw vTilesBG tile $7F
 	dw GengarBonusBaseGameBoyGfx + $FF0
 	db Bank(GengarBonusBaseGameBoyGfx)
@@ -1632,7 +1642,8 @@ GravestoneTileData_GengarBonus_GameBoy_Shown_10: ; 0x18e63
 
 GravestoneTileData_GengarBonus_GameBoy_Removed_1: ; 0x18e6d
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $64
 	dw GengarBonusGroundGfx
 	db Bank(GengarBonusGroundGfx)
@@ -1640,7 +1651,8 @@ GravestoneTileData_GengarBonus_GameBoy_Removed_1: ; 0x18e6d
 
 GravestoneTileData_GengarBonus_GameBoy_Removed_2: ; 0x18e77
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $67
 	dw GengarBonusGroundGfx + $30
 	db Bank(GengarBonusGroundGfx)
@@ -1648,7 +1660,8 @@ GravestoneTileData_GengarBonus_GameBoy_Removed_2: ; 0x18e77
 
 GravestoneTileData_GengarBonus_GameBoy_Removed_3: ; 0x18e81
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $6A
 	dw GengarBonusGroundGfx + $60
 	db Bank(GengarBonusGroundGfx)
@@ -1656,7 +1669,8 @@ GravestoneTileData_GengarBonus_GameBoy_Removed_3: ; 0x18e81
 
 GravestoneTileData_GengarBonus_GameBoy_Removed_4: ; 0x18e8b
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $6D
 	dw GengarBonusGroundGfx + $90
 	db Bank(GengarBonusGroundGfx)
@@ -1664,7 +1678,8 @@ GravestoneTileData_GengarBonus_GameBoy_Removed_4: ; 0x18e8b
 
 GravestoneTileData_GengarBonus_GameBoy_Removed_5: ; 0x18e95
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $70
 	dw GengarBonusGroundGfx + $C0
 	db Bank(GengarBonusGroundGfx)
@@ -1672,7 +1687,8 @@ GravestoneTileData_GengarBonus_GameBoy_Removed_5: ; 0x18e95
 
 GravestoneTileData_GengarBonus_GameBoy_Removed_6: ; 0x18e9f
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $73
 	dw GengarBonusGroundGfx + $F0
 	db Bank(GengarBonusGroundGfx)
@@ -1680,7 +1696,8 @@ GravestoneTileData_GengarBonus_GameBoy_Removed_6: ; 0x18e9f
 
 GravestoneTileData_GengarBonus_GameBoy_Removed_7: ; 0x18ea9
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $76
 	dw GengarBonusGroundGfx + $120
 	db Bank(GengarBonusGroundGfx)
@@ -1688,7 +1705,8 @@ GravestoneTileData_GengarBonus_GameBoy_Removed_7: ; 0x18ea9
 
 GravestoneTileData_GengarBonus_GameBoy_Removed_8: ; 0x18eb3
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $79
 	dw GengarBonusGroundGfx + $150
 	db Bank(GengarBonusGroundGfx)
@@ -1696,7 +1714,8 @@ GravestoneTileData_GengarBonus_GameBoy_Removed_8: ; 0x18eb3
 
 GravestoneTileData_GengarBonus_GameBoy_Removed_9: ; 0x18ebd
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $7C
 	dw GengarBonusGroundGfx + $180
 	db Bank(GengarBonusGroundGfx)
@@ -1704,7 +1723,8 @@ GravestoneTileData_GengarBonus_GameBoy_Removed_9: ; 0x18ebd
 
 GravestoneTileData_GengarBonus_GameBoy_Removed_10: ; 0x18ec7
 	dw LoadQueuedTiles
-	db $10, $01
+	db $10 ; total number of bytes
+	db $01 ; number of tiles
 	dw vTilesBG tile $7F
 	dw GengarBonusGroundGfx + $1B0
 	db Bank(GengarBonusGroundGfx)

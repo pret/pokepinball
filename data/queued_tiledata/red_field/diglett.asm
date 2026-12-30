@@ -298,7 +298,8 @@ DiglettNumberTileData_RedField_GameBoy_7: ; 0x14b44
 
 DiglettNumberTileData_RedField_GameBoy_0_1: ; 0x14b4d
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $26
 	dw StageRedFieldBottomBaseGameBoyGfx + $a60
 	db Bank(StageRedFieldBottomBaseGameBoyGfx)
@@ -306,7 +307,8 @@ DiglettNumberTileData_RedField_GameBoy_0_1: ; 0x14b4d
 
 DiglettNumberTileData_RedField_GameBoy_0_2: ; 0x14b57
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $29
 	dw StageRedFieldBottomBaseGameBoyGfx + $a90
 	db Bank(StageRedFieldBottomBaseGameBoyGfx)
@@ -314,7 +316,8 @@ DiglettNumberTileData_RedField_GameBoy_0_2: ; 0x14b57
 
 DiglettNumberTileData_RedField_GameBoy_0_3: ; 0x14b61
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $2C
 	dw StageRedFieldBottomBaseGameBoyGfx + $ac0
 	db Bank(StageRedFieldBottomBaseGameBoyGfx)
@@ -322,7 +325,8 @@ DiglettNumberTileData_RedField_GameBoy_0_3: ; 0x14b61
 
 DiglettNumberTileData_RedField_GameBoy_0_4: ; 0x14b6b
 	dw LoadQueuedTiles
-	db $10, $01
+	db $10 ; total number of bytes
+	db $01 ; number of tiles
 	dw vTilesBG tile $2F
 	dw StageRedFieldBottomBaseGameBoyGfx + $af0
 	db Bank(StageRedFieldBottomBaseGameBoyGfx)
@@ -330,7 +334,8 @@ DiglettNumberTileData_RedField_GameBoy_0_4: ; 0x14b6b
 
 DiglettNumberTileData_RedField_GameBoy_1_1: ; 0x14b75
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $26
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $720
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -338,7 +343,8 @@ DiglettNumberTileData_RedField_GameBoy_1_1: ; 0x14b75
 
 DiglettNumberTileData_RedField_GameBoy_1_2: ; 0x14b7f
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $29
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $750
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -346,7 +352,8 @@ DiglettNumberTileData_RedField_GameBoy_1_2: ; 0x14b7f
 
 DiglettNumberTileData_RedField_GameBoy_1_3: ; 0x14b89
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $2C
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $780
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -354,7 +361,8 @@ DiglettNumberTileData_RedField_GameBoy_1_3: ; 0x14b89
 
 DiglettNumberTileData_RedField_GameBoy_1_4: ; 0x14b93
 	dw LoadQueuedTiles
-	db $10, $01
+	db $10 ; total number of bytes
+	db $01 ; number of tiles
 	dw vTilesBG tile $2F
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $7B0
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -362,7 +370,8 @@ DiglettNumberTileData_RedField_GameBoy_1_4: ; 0x14b93
 
 DiglettNumberTileData_RedField_GameBoy_2_1: ; 0x14b9d
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $26
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $7C0
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -370,7 +379,8 @@ DiglettNumberTileData_RedField_GameBoy_2_1: ; 0x14b9d
 
 DiglettNumberTileData_RedField_GameBoy_2_2: ; 0x14ba7
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $29
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $7F0
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -378,7 +388,8 @@ DiglettNumberTileData_RedField_GameBoy_2_2: ; 0x14ba7
 
 DiglettNumberTileData_RedField_GameBoy_2_3: ; 0x14bb1
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $2C
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $820
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -386,7 +397,8 @@ DiglettNumberTileData_RedField_GameBoy_2_3: ; 0x14bb1
 
 DiglettNumberTileData_RedField_GameBoy_2_4: ; 0x14bbb
 	dw LoadQueuedTiles
-	db $10, $01
+	db $10 ; total number of bytes
+	db $01 ; number of tiles
 	dw vTilesBG tile $2F
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $850
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -394,7 +406,8 @@ DiglettNumberTileData_RedField_GameBoy_2_4: ; 0x14bbb
 
 DiglettNumberTileData_RedField_GameBoy_3_1: ; 0x14bc5
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $26
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $860
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -402,7 +415,8 @@ DiglettNumberTileData_RedField_GameBoy_3_1: ; 0x14bc5
 
 DiglettNumberTileData_RedField_GameBoy_3_2: ; 0x14bcf
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $29
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $890
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -410,7 +424,8 @@ DiglettNumberTileData_RedField_GameBoy_3_2: ; 0x14bcf
 
 DiglettNumberTileData_RedField_GameBoy_3_3: ; 0x14bd9
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $2C
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $8C0
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -418,7 +433,8 @@ DiglettNumberTileData_RedField_GameBoy_3_3: ; 0x14bd9
 
 DiglettNumberTileData_RedField_GameBoy_3_4: ; 0x14be3
 	dw LoadQueuedTiles
-	db $10, $01
+	db $10 ; total number of bytes
+	db $01 ; number of tiles
 	dw vTilesBG tile $2F
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $8F0
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -426,7 +442,8 @@ DiglettNumberTileData_RedField_GameBoy_3_4: ; 0x14be3
 
 DiglettNumberTileData_RedField_GameBoy_4_1: ; 0x14bed
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $30
 	dw StageRedFieldBottomBaseGameBoyGfx + $B00
 	db Bank(StageRedFieldBottomBaseGameBoyGfx)
@@ -434,7 +451,8 @@ DiglettNumberTileData_RedField_GameBoy_4_1: ; 0x14bed
 
 DiglettNumberTileData_RedField_GameBoy_4_2: ; 0x14bf7
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $33
 	dw StageRedFieldBottomBaseGameBoyGfx + $B30
 	db Bank(StageRedFieldBottomBaseGameBoyGfx)
@@ -442,7 +460,8 @@ DiglettNumberTileData_RedField_GameBoy_4_2: ; 0x14bf7
 
 DiglettNumberTileData_RedField_GameBoy_4_3: ; 0x14c01
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $36
 	dw StageRedFieldBottomBaseGameBoyGfx + $B60
 	db Bank(StageRedFieldBottomBaseGameBoyGfx)
@@ -450,7 +469,8 @@ DiglettNumberTileData_RedField_GameBoy_4_3: ; 0x14c01
 
 DiglettNumberTileData_RedField_GameBoy_4_4: ; 0x14c0b
 	dw LoadQueuedTiles
-	db $10, $01
+	db $10 ; total number of bytes
+	db $01 ; number of tiles
 	dw vTilesBG tile $39
 	dw StageRedFieldBottomBaseGameBoyGfx + $B90
 	db Bank(StageRedFieldBottomBaseGameBoyGfx)
@@ -458,7 +478,8 @@ DiglettNumberTileData_RedField_GameBoy_4_4: ; 0x14c0b
 
 DiglettNumberTileData_RedField_GameBoy_5_1: ; 0x14c15
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $30
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $900
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -466,7 +487,8 @@ DiglettNumberTileData_RedField_GameBoy_5_1: ; 0x14c15
 
 DiglettNumberTileData_RedField_GameBoy_5_2: ; 0x14c1f
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $33
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $930
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -474,7 +496,8 @@ DiglettNumberTileData_RedField_GameBoy_5_2: ; 0x14c1f
 
 DiglettNumberTileData_RedField_GameBoy_5_3: ; 0x14c29
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $36
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $960
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -482,7 +505,8 @@ DiglettNumberTileData_RedField_GameBoy_5_3: ; 0x14c29
 
 DiglettNumberTileData_RedField_GameBoy_5_4: ; 0x14c33
 	dw LoadQueuedTiles
-	db $10, $01
+	db $10 ; total number of bytes
+	db $01 ; number of tiles
 	dw vTilesBG tile $39
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $990
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -490,7 +514,8 @@ DiglettNumberTileData_RedField_GameBoy_5_4: ; 0x14c33
 
 DiglettNumberTileData_RedField_GameBoy_6_1: ; 0x14c3d
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $30
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $9A0
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -498,7 +523,8 @@ DiglettNumberTileData_RedField_GameBoy_6_1: ; 0x14c3d
 
 DiglettNumberTileData_RedField_GameBoy_6_2: ; 0x14c47
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $33
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $9D0
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -506,7 +532,8 @@ DiglettNumberTileData_RedField_GameBoy_6_2: ; 0x14c47
 
 DiglettNumberTileData_RedField_GameBoy_6_3: ; 0x14c51
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $36
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $A00
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -514,7 +541,8 @@ DiglettNumberTileData_RedField_GameBoy_6_3: ; 0x14c51
 
 DiglettNumberTileData_RedField_GameBoy_6_4: ; 0x14c5b
 	dw LoadQueuedTiles
-	db $10, $01
+	db $10 ; total number of bytes
+	db $01 ; number of tiles
 	dw vTilesBG tile $39
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $A30
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -522,7 +550,8 @@ DiglettNumberTileData_RedField_GameBoy_6_4: ; 0x14c5b
 
 DiglettNumberTileData_RedField_GameBoy_7_1: ; 0x14c65
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $30
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $A40
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -530,7 +559,8 @@ DiglettNumberTileData_RedField_GameBoy_7_1: ; 0x14c65
 
 DiglettNumberTileData_RedField_GameBoy_7_2: ; 0x14c6f
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $33
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $A70
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -538,7 +568,8 @@ DiglettNumberTileData_RedField_GameBoy_7_2: ; 0x14c6f
 
 DiglettNumberTileData_RedField_GameBoy_7_3: ; 0x14c79
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesBG tile $36
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $AA0
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -546,7 +577,8 @@ DiglettNumberTileData_RedField_GameBoy_7_3: ; 0x14c79
 
 DiglettNumberTileData_RedField_GameBoy_7_4: ; 0x14c83
 	dw LoadQueuedTiles
-	db $10, $01
+	db $10 ; total number of bytes
+	db $01 ; number of tiles
 	dw vTilesBG tile $39
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $AD0
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)

@@ -499,7 +499,7 @@ DiglettTileDataPointer_1a257: ; 0x1a257
 
 DiglettTileData_1a25a: ; 0x1a25a
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9861
 	db $35, $36
@@ -510,7 +510,7 @@ DiglettTileData_1a25a: ; 0x1a25a
 
 DiglettTileData_1a268: ; 0x1a268
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9861
 	db $39, $3A
@@ -521,7 +521,7 @@ DiglettTileData_1a268: ; 0x1a268
 
 DiglettTileData_1a276: ; 0x1a276
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9861
 	db $3D, $3E
@@ -532,7 +532,7 @@ DiglettTileData_1a276: ; 0x1a276
 
 DiglettTileData_1a284: ; 0x1a284
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9861
 	db $41, $42
@@ -543,7 +543,7 @@ DiglettTileData_1a284: ; 0x1a284
 
 DiglettTileData_1a292: ; 0x1a292
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9861
 	db $45, $46
@@ -554,7 +554,7 @@ DiglettTileData_1a292: ; 0x1a292
 
 DiglettTileData_1a2a0: ; 0x1a2a0
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98A1
 	db $35, $36
@@ -565,7 +565,7 @@ DiglettTileData_1a2a0: ; 0x1a2a0
 
 DiglettTileData_1a2ae: ; 0x1a2ae
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98A1
 	db $39, $3A
@@ -576,7 +576,7 @@ DiglettTileData_1a2ae: ; 0x1a2ae
 
 DiglettTileData_1a2bc: ; 0x1a2bc
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98A1
 	db $3D, $3E
@@ -587,7 +587,7 @@ DiglettTileData_1a2bc: ; 0x1a2bc
 
 DiglettTileData_1a2ca: ; 0x1a2ca
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98A1
 	db $41, $42
@@ -598,7 +598,7 @@ DiglettTileData_1a2ca: ; 0x1a2ca
 
 DiglettTileData_1a2d8: ; 0x1a2d8
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98A1
 	db $45, $46
@@ -609,7 +609,7 @@ DiglettTileData_1a2d8: ; 0x1a2d8
 
 DiglettTileData_1a2e6: ; 0x1a2e6
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98E1
 	db $35, $36
@@ -620,7 +620,7 @@ DiglettTileData_1a2e6: ; 0x1a2e6
 
 DiglettTileData_1a2f4: ; 0x1a2f4
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98E1
 	db $39, $3A
@@ -631,7 +631,7 @@ DiglettTileData_1a2f4: ; 0x1a2f4
 
 DiglettTileData_1a302: ; 0x1a302
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98E1
 	db $3D, $3E
@@ -642,7 +642,7 @@ DiglettTileData_1a302: ; 0x1a302
 
 DiglettTileData_1a310: ; 0x1a310
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98E1
 	db $41, $42
@@ -653,7 +653,7 @@ DiglettTileData_1a310: ; 0x1a310
 
 DiglettTileData_1a31e: ; 0x1a31e
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98E1
 	db $45, $46
@@ -664,7 +664,7 @@ DiglettTileData_1a31e: ; 0x1a31e
 
 DiglettTileData_1a32c: ; 0x1a32c
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9883
 	db $35, $36
@@ -675,7 +675,7 @@ DiglettTileData_1a32c: ; 0x1a32c
 
 DiglettTileData_1a33a: ; 0x1a33a
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9883
 	db $39, $3A
@@ -686,7 +686,7 @@ DiglettTileData_1a33a: ; 0x1a33a
 
 DiglettTileData_1a348: ; 0x1a348
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9883
 	db $3D, $3E
@@ -697,7 +697,7 @@ DiglettTileData_1a348: ; 0x1a348
 
 DiglettTileData_1a356: ; 0x1a356
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9883
 	db $41, $42
@@ -708,7 +708,7 @@ DiglettTileData_1a356: ; 0x1a356
 
 DiglettTileData_1a364: ; 0x1a364
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9883
 	db $45, $46
@@ -719,7 +719,7 @@ DiglettTileData_1a364: ; 0x1a364
 
 DiglettTileData_1a372: ; 0x1a372
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98C3
 	db $35, $36
@@ -730,7 +730,7 @@ DiglettTileData_1a372: ; 0x1a372
 
 DiglettTileData_1a380: ; 0x1a380
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98C3
 	db $39, $3A
@@ -741,7 +741,7 @@ DiglettTileData_1a380: ; 0x1a380
 
 DiglettTileData_1a38e: ; 0x1a38e
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98C3
 	db $3D, $3E
@@ -752,7 +752,7 @@ DiglettTileData_1a38e: ; 0x1a38e
 
 DiglettTileData_1a39c: ; 0x1a39c
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98C3
 	db $41, $42
@@ -763,7 +763,7 @@ DiglettTileData_1a39c: ; 0x1a39c
 
 DiglettTileData_1a3aa: ; 0x1a3aa
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98C3
 	db $45, $46
@@ -774,7 +774,7 @@ DiglettTileData_1a3aa: ; 0x1a3aa
 
 DiglettTileData_1a3b8: ; 0x1a3b8
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9903
 	db $35, $36
@@ -785,7 +785,7 @@ DiglettTileData_1a3b8: ; 0x1a3b8
 
 DiglettTileData_1a3c6: ; 0x1a3c6
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9903
 	db $39, $3A
@@ -796,7 +796,7 @@ DiglettTileData_1a3c6: ; 0x1a3c6
 
 DiglettTileData_1a3d4: ; 0x1a3d4
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9903
 	db $3D, $3E
@@ -807,7 +807,7 @@ DiglettTileData_1a3d4: ; 0x1a3d4
 
 DiglettTileData_1a3e2: ; 0x1a3e2
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9903
 	db $41, $42
@@ -818,7 +818,7 @@ DiglettTileData_1a3e2: ; 0x1a3e2
 
 DiglettTileData_1a3f0: ; 0x1a3f0
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9903
 	db $45, $46
@@ -829,7 +829,7 @@ DiglettTileData_1a3f0: ; 0x1a3f0
 
 DiglettTileData_1a3fe: ; 0x1a3fe
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9865
 	db $35, $36
@@ -840,7 +840,7 @@ DiglettTileData_1a3fe: ; 0x1a3fe
 
 DiglettTileData_1a40c: ; 0x1a40c
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9865
 	db $39, $3A
@@ -851,7 +851,7 @@ DiglettTileData_1a40c: ; 0x1a40c
 
 DiglettTileData_1a41a: ; 0x1a41a
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9865
 	db $3D, $3E
@@ -862,7 +862,7 @@ DiglettTileData_1a41a: ; 0x1a41a
 
 DiglettTileData_1a428: ; 0x1a428
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9865
 	db $41, $42
@@ -873,7 +873,7 @@ DiglettTileData_1a428: ; 0x1a428
 
 DiglettTileData_1a436: ; 0x1a436
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9865
 	db $45, $46
@@ -884,7 +884,7 @@ DiglettTileData_1a436: ; 0x1a436
 
 DiglettTileData_1a444: ; 0x1a444
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98A5
 	db $35, $36
@@ -895,7 +895,7 @@ DiglettTileData_1a444: ; 0x1a444
 
 DiglettTileData_1a452: ; 0x1a452
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98A5
 	db $39, $3A
@@ -906,7 +906,7 @@ DiglettTileData_1a452: ; 0x1a452
 
 DiglettTileData_1a460: ; 0x1a460
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98A5
 	db $3D, $3E
@@ -917,7 +917,7 @@ DiglettTileData_1a460: ; 0x1a460
 
 DiglettTileData_1a46e: ; 0x1a46e
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98A5
 	db $41, $42
@@ -928,7 +928,7 @@ DiglettTileData_1a46e: ; 0x1a46e
 
 DiglettTileData_1a47c: ; 0x1a47c
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98A5
 	db $45, $46
@@ -939,7 +939,7 @@ DiglettTileData_1a47c: ; 0x1a47c
 
 DiglettTileData_1a48a: ; 0x1a48a
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98E5
 	db $35, $36
@@ -950,7 +950,7 @@ DiglettTileData_1a48a: ; 0x1a48a
 
 DiglettTileData_1a498: ; 0x1a498
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98E5
 	db $39, $3A
@@ -961,7 +961,7 @@ DiglettTileData_1a498: ; 0x1a498
 
 DiglettTileData_1a4a6: ; 0x1a4a6
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98E5
 	db $3D, $3E
@@ -972,7 +972,7 @@ DiglettTileData_1a4a6: ; 0x1a4a6
 
 DiglettTileData_1a4b4: ; 0x1a4b4
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98E5
 	db $41, $42
@@ -983,7 +983,7 @@ DiglettTileData_1a4b4: ; 0x1a4b4
 
 DiglettTileData_1a4c2: ; 0x1a4c2
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98E5
 	db $45, $46
@@ -994,7 +994,7 @@ DiglettTileData_1a4c2: ; 0x1a4c2
 
 DiglettTileData_1a4d0: ; 0x1a4d0
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9925
 	db $35, $36
@@ -1005,7 +1005,7 @@ DiglettTileData_1a4d0: ; 0x1a4d0
 
 DiglettTileData_1a4de: ; 0x1a4de
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9925
 	db $39, $3A
@@ -1016,7 +1016,7 @@ DiglettTileData_1a4de: ; 0x1a4de
 
 DiglettTileData_1a4ec: ; 0x1a4ec
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9925
 	db $3D, $3E
@@ -1027,7 +1027,7 @@ DiglettTileData_1a4ec: ; 0x1a4ec
 
 DiglettTileData_1a4fa: ; 0x1a4fa
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9925
 	db $41, $42
@@ -1038,7 +1038,7 @@ DiglettTileData_1a4fa: ; 0x1a4fa
 
 DiglettTileData_1a508: ; 0x1a508
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9925
 	db $45, $46
@@ -1049,7 +1049,7 @@ DiglettTileData_1a508: ; 0x1a508
 
 DiglettTileData_1a516: ; 0x1a516
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9887
 	db $35, $36
@@ -1060,7 +1060,7 @@ DiglettTileData_1a516: ; 0x1a516
 
 DiglettTileData_1a524: ; 0x1a524
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9887
 	db $39, $3A
@@ -1071,7 +1071,7 @@ DiglettTileData_1a524: ; 0x1a524
 
 DiglettTileData_1a532: ; 0x1a532
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9887
 	db $3D, $3E
@@ -1082,7 +1082,7 @@ DiglettTileData_1a532: ; 0x1a532
 
 DiglettTileData_1a540: ; 0x1a540
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9887
 	db $41, $42
@@ -1093,7 +1093,7 @@ DiglettTileData_1a540: ; 0x1a540
 
 DiglettTileData_1a54e: ; 0x1a54e
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9887
 	db $45, $46
@@ -1104,7 +1104,7 @@ DiglettTileData_1a54e: ; 0x1a54e
 
 DiglettTileData_1a55c: ; 0x1a55c
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98C7
 	db $35, $36
@@ -1115,7 +1115,7 @@ DiglettTileData_1a55c: ; 0x1a55c
 
 DiglettTileData_1a56a: ; 0x1a56a
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98C7
 	db $39, $3A
@@ -1126,7 +1126,7 @@ DiglettTileData_1a56a: ; 0x1a56a
 
 DiglettTileData_1a578: ; 0x1a578
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98C7
 	db $3D, $3E
@@ -1137,7 +1137,7 @@ DiglettTileData_1a578: ; 0x1a578
 
 DiglettTileData_1a586: ; 0x1a586
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98C7
 	db $41, $42
@@ -1148,7 +1148,7 @@ DiglettTileData_1a586: ; 0x1a586
 
 DiglettTileData_1a594: ; 0x1a594
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98C7
 	db $45, $46
@@ -1159,7 +1159,7 @@ DiglettTileData_1a594: ; 0x1a594
 
 DiglettTileData_1a5a2: ; 0x1a5a2
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9907
 	db $35, $36
@@ -1170,7 +1170,7 @@ DiglettTileData_1a5a2: ; 0x1a5a2
 
 DiglettTileData_1a5b0: ; 0x1a5b0
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9907
 	db $39, $3A
@@ -1181,7 +1181,7 @@ DiglettTileData_1a5b0: ; 0x1a5b0
 
 DiglettTileData_1a5be: ; 0x1a5be
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9907
 	db $3D, $3E
@@ -1192,7 +1192,7 @@ DiglettTileData_1a5be: ; 0x1a5be
 
 DiglettTileData_1a5cc: ; 0x1a5cc
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9907
 	db $41, $42
@@ -1203,7 +1203,7 @@ DiglettTileData_1a5cc: ; 0x1a5cc
 
 DiglettTileData_1a5da: ; 0x1a5da
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9907
 	db $45, $46
@@ -1214,7 +1214,7 @@ DiglettTileData_1a5da: ; 0x1a5da
 
 DiglettTileData_1a5e8: ; 0x1a5e8
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9947
 	db $35, $36
@@ -1225,7 +1225,7 @@ DiglettTileData_1a5e8: ; 0x1a5e8
 
 DiglettTileData_1a5f6: ; 0x1a5f6
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9947
 	db $39, $3A
@@ -1236,7 +1236,7 @@ DiglettTileData_1a5f6: ; 0x1a5f6
 
 DiglettTileData_1a604: ; 0x1a604
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9947
 	db $3D, $3E
@@ -1247,7 +1247,7 @@ DiglettTileData_1a604: ; 0x1a604
 
 DiglettTileData_1a612: ; 0x1a612
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9947
 	db $41, $42
@@ -1258,7 +1258,7 @@ DiglettTileData_1a612: ; 0x1a612
 
 DiglettTileData_1a620: ; 0x1a620
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9947
 	db $45, $46
@@ -1269,7 +1269,7 @@ DiglettTileData_1a620: ; 0x1a620
 
 DiglettTileData_1a62e: ; 0x1a62e
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98A9
 	db $35, $36
@@ -1280,7 +1280,7 @@ DiglettTileData_1a62e: ; 0x1a62e
 
 DiglettTileData_1a63c: ; 0x1a63c
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98A9
 	db $39, $3A
@@ -1291,7 +1291,7 @@ DiglettTileData_1a63c: ; 0x1a63c
 
 DiglettTileData_1a64a: ; 0x1a64a
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98A9
 	db $3D, $3E
@@ -1302,7 +1302,7 @@ DiglettTileData_1a64a: ; 0x1a64a
 
 DiglettTileData_1a658: ; 0x1a658
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98A9
 	db $41, $42
@@ -1313,7 +1313,7 @@ DiglettTileData_1a658: ; 0x1a658
 
 DiglettTileData_1a666: ; 0x1a666
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98A9
 	db $45, $46
@@ -1324,7 +1324,7 @@ DiglettTileData_1a666: ; 0x1a666
 
 DiglettTileData_1a674: ; 0x1a674
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98E9
 	db $35, $36
@@ -1335,7 +1335,7 @@ DiglettTileData_1a674: ; 0x1a674
 
 DiglettTileData_1a682: ; 0x1a682
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98E9
 	db $39, $3A
@@ -1346,7 +1346,7 @@ DiglettTileData_1a682: ; 0x1a682
 
 DiglettTileData_1a690: ; 0x1a690
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98E9
 	db $3D, $3E
@@ -1357,7 +1357,7 @@ DiglettTileData_1a690: ; 0x1a690
 
 DiglettTileData_1a69e: ; 0x1a69e
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98E9
 	db $41, $42
@@ -1368,7 +1368,7 @@ DiglettTileData_1a69e: ; 0x1a69e
 
 DiglettTileData_1a6ac: ; 0x1a6ac
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98E9
 	db $45, $46
@@ -1379,7 +1379,7 @@ DiglettTileData_1a6ac: ; 0x1a6ac
 
 DiglettTileData_1a6ba: ; 0x1a6ba
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9929
 	db $35, $36
@@ -1390,7 +1390,7 @@ DiglettTileData_1a6ba: ; 0x1a6ba
 
 DiglettTileData_1a6c8: ; 0x1a6c8
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9929
 	db $39, $3A
@@ -1401,7 +1401,7 @@ DiglettTileData_1a6c8: ; 0x1a6c8
 
 DiglettTileData_1a6d6: ; 0x1a6d6
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9929
 	db $3D, $3E
@@ -1412,7 +1412,7 @@ DiglettTileData_1a6d6: ; 0x1a6d6
 
 DiglettTileData_1a6e4: ; 0x1a6e4
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9929
 	db $41, $42
@@ -1423,7 +1423,7 @@ DiglettTileData_1a6e4: ; 0x1a6e4
 
 DiglettTileData_1a6f2: ; 0x1a6f2
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9929
 	db $45, $46
@@ -1434,7 +1434,7 @@ DiglettTileData_1a6f2: ; 0x1a6f2
 
 DiglettTileData_1a700: ; 0x1a700
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $988B
 	db $35, $36
@@ -1445,7 +1445,7 @@ DiglettTileData_1a700: ; 0x1a700
 
 DiglettTileData_1a70e: ; 0x1a70e
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $988B
 	db $39, $3A
@@ -1456,7 +1456,7 @@ DiglettTileData_1a70e: ; 0x1a70e
 
 DiglettTileData_1a71c: ; 0x1a71c
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $988B
 	db $3D, $3E
@@ -1467,7 +1467,7 @@ DiglettTileData_1a71c: ; 0x1a71c
 
 DiglettTileData_1a72a: ; 0x1a72a
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $988B
 	db $41, $42
@@ -1478,7 +1478,7 @@ DiglettTileData_1a72a: ; 0x1a72a
 
 DiglettTileData_1a738: ; 0x1a738
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $988B
 	db $45, $46
@@ -1489,7 +1489,7 @@ DiglettTileData_1a738: ; 0x1a738
 
 DiglettTileData_1a746: ; 0x1a746
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98CB
 	db $35, $36
@@ -1500,7 +1500,7 @@ DiglettTileData_1a746: ; 0x1a746
 
 DiglettTileData_1a754: ; 0x1a754
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98CB
 	db $39, $3A
@@ -1511,7 +1511,7 @@ DiglettTileData_1a754: ; 0x1a754
 
 DiglettTileData_1a762: ; 0x1a762
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98CB
 	db $3D, $3E
@@ -1522,7 +1522,7 @@ DiglettTileData_1a762: ; 0x1a762
 
 DiglettTileData_1a770: ; 0x1a770
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98CB
 	db $41, $42
@@ -1533,7 +1533,7 @@ DiglettTileData_1a770: ; 0x1a770
 
 DiglettTileData_1a77e: ; 0x1a77e
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98CB
 	db $45, $46
@@ -1544,7 +1544,7 @@ DiglettTileData_1a77e: ; 0x1a77e
 
 DiglettTileData_1a78c: ; 0x1a78c
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $990B
 	db $35, $36
@@ -1555,7 +1555,7 @@ DiglettTileData_1a78c: ; 0x1a78c
 
 DiglettTileData_1a79a: ; 0x1a79a
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $990B
 	db $39, $3A
@@ -1566,7 +1566,7 @@ DiglettTileData_1a79a: ; 0x1a79a
 
 DiglettTileData_1a7a8: ; 0x1a7a8
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $990B
 	db $3D, $3E
@@ -1577,7 +1577,7 @@ DiglettTileData_1a7a8: ; 0x1a7a8
 
 DiglettTileData_1a7b6: ; 0x1a7b6
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $990B
 	db $41, $42
@@ -1588,7 +1588,7 @@ DiglettTileData_1a7b6: ; 0x1a7b6
 
 DiglettTileData_1a7c4: ; 0x1a7c4
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $990B
 	db $45, $46
@@ -1599,7 +1599,7 @@ DiglettTileData_1a7c4: ; 0x1a7c4
 
 DiglettTileData_1a7d2: ; 0x1a7d2
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $994B
 	db $35, $36
@@ -1610,7 +1610,7 @@ DiglettTileData_1a7d2: ; 0x1a7d2
 
 DiglettTileData_1a7e0: ; 0x1a7e0
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $994B
 	db $39, $3A
@@ -1621,7 +1621,7 @@ DiglettTileData_1a7e0: ; 0x1a7e0
 
 DiglettTileData_1a7ee: ; 0x1a7ee
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $994B
 	db $3D, $3E
@@ -1632,7 +1632,7 @@ DiglettTileData_1a7ee: ; 0x1a7ee
 
 DiglettTileData_1a7fc: ; 0x1a7fc
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $994B
 	db $41, $42
@@ -1643,7 +1643,7 @@ DiglettTileData_1a7fc: ; 0x1a7fc
 
 DiglettTileData_1a80a: ; 0x1a80a
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $994B
 	db $45, $46
@@ -1654,7 +1654,7 @@ DiglettTileData_1a80a: ; 0x1a80a
 
 DiglettTileData_1a818: ; 0x1a818
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $986D
 	db $35, $36
@@ -1665,7 +1665,7 @@ DiglettTileData_1a818: ; 0x1a818
 
 DiglettTileData_1a826: ; 0x1a826
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $986D
 	db $39, $3A
@@ -1676,7 +1676,7 @@ DiglettTileData_1a826: ; 0x1a826
 
 DiglettTileData_1a834: ; 0x1a834
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $986D
 	db $3D, $3E
@@ -1687,7 +1687,7 @@ DiglettTileData_1a834: ; 0x1a834
 
 DiglettTileData_1a842: ; 0x1a842
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $986D
 	db $41, $42
@@ -1698,7 +1698,7 @@ DiglettTileData_1a842: ; 0x1a842
 
 DiglettTileData_1a850: ; 0x1a850
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $986D
 	db $45, $46
@@ -1709,7 +1709,7 @@ DiglettTileData_1a850: ; 0x1a850
 
 DiglettTileData_1a85e: ; 0x1a85e
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98AD
 	db $35, $36
@@ -1720,7 +1720,7 @@ DiglettTileData_1a85e: ; 0x1a85e
 
 DiglettTileData_1a86c: ; 0x1a86c
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98AD
 	db $39, $3A
@@ -1731,7 +1731,7 @@ DiglettTileData_1a86c: ; 0x1a86c
 
 DiglettTileData_1a87a: ; 0x1a87a
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98AD
 	db $3D, $3E
@@ -1742,7 +1742,7 @@ DiglettTileData_1a87a: ; 0x1a87a
 
 DiglettTileData_1a888: ; 0x1a888
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98AD
 	db $41, $42
@@ -1753,7 +1753,7 @@ DiglettTileData_1a888: ; 0x1a888
 
 DiglettTileData_1a896: ; 0x1a896
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98AD
 	db $45, $46
@@ -1764,7 +1764,7 @@ DiglettTileData_1a896: ; 0x1a896
 
 DiglettTileData_1a8a4: ; 0x1a8a4
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98ED
 	db $35, $36
@@ -1775,7 +1775,7 @@ DiglettTileData_1a8a4: ; 0x1a8a4
 
 DiglettTileData_1a8b2: ; 0x1a8b2
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98ED
 	db $39, $3A
@@ -1786,7 +1786,7 @@ DiglettTileData_1a8b2: ; 0x1a8b2
 
 DiglettTileData_1a8c0: ; 0x1a8c0
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98ED
 	db $3D, $3E
@@ -1797,7 +1797,7 @@ DiglettTileData_1a8c0: ; 0x1a8c0
 
 DiglettTileData_1a8ce: ; 0x1a8ce
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98ED
 	db $41, $42
@@ -1808,7 +1808,7 @@ DiglettTileData_1a8ce: ; 0x1a8ce
 
 DiglettTileData_1a8dc: ; 0x1a8dc
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98ED
 	db $45, $46
@@ -1819,7 +1819,7 @@ DiglettTileData_1a8dc: ; 0x1a8dc
 
 DiglettTileData_1a8ea: ; 0x1a8ea
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $992D
 	db $35, $36
@@ -1830,7 +1830,7 @@ DiglettTileData_1a8ea: ; 0x1a8ea
 
 DiglettTileData_1a8f8: ; 0x1a8f8
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $992D
 	db $39, $3A
@@ -1841,7 +1841,7 @@ DiglettTileData_1a8f8: ; 0x1a8f8
 
 DiglettTileData_1a906: ; 0x1a906
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $992D
 	db $3D, $3E
@@ -1852,7 +1852,7 @@ DiglettTileData_1a906: ; 0x1a906
 
 DiglettTileData_1a914: ; 0x1a914
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $992D
 	db $41, $42
@@ -1863,7 +1863,7 @@ DiglettTileData_1a914: ; 0x1a914
 
 DiglettTileData_1a922: ; 0x1a922
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $992D
 	db $45, $46
@@ -1874,7 +1874,7 @@ DiglettTileData_1a922: ; 0x1a922
 
 DiglettTileData_1a930: ; 0x1a930
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $988F
 	db $35, $36
@@ -1885,7 +1885,7 @@ DiglettTileData_1a930: ; 0x1a930
 
 DiglettTileData_1a93e: ; 0x1a93e
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $988F
 	db $39, $3A
@@ -1896,7 +1896,7 @@ DiglettTileData_1a93e: ; 0x1a93e
 
 DiglettTileData_1a94c: ; 0x1a94c
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $988F
 	db $3D, $3E
@@ -1907,7 +1907,7 @@ DiglettTileData_1a94c: ; 0x1a94c
 
 DiglettTileData_1a95a: ; 0x1a95a
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $988F
 	db $41, $42
@@ -1918,7 +1918,7 @@ DiglettTileData_1a95a: ; 0x1a95a
 
 DiglettTileData_1a968: ; 0x1a968
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $988F
 	db $45, $46
@@ -1929,7 +1929,7 @@ DiglettTileData_1a968: ; 0x1a968
 
 DiglettTileData_1a976: ; 0x1a976
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98CF
 	db $35, $36
@@ -1940,7 +1940,7 @@ DiglettTileData_1a976: ; 0x1a976
 
 DiglettTileData_1a984: ; 0x1a984
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98CF
 	db $39, $3A
@@ -1951,7 +1951,7 @@ DiglettTileData_1a984: ; 0x1a984
 
 DiglettTileData_1a992: ; 0x1a992
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98CF
 	db $3D, $3E
@@ -1962,7 +1962,7 @@ DiglettTileData_1a992: ; 0x1a992
 
 DiglettTileData_1a9a0: ; 0x1a9a0
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98CF
 	db $41, $42
@@ -1973,7 +1973,7 @@ DiglettTileData_1a9a0: ; 0x1a9a0
 
 DiglettTileData_1a9ae: ; 0x1a9ae
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98CF
 	db $45, $46
@@ -1984,7 +1984,7 @@ DiglettTileData_1a9ae: ; 0x1a9ae
 
 DiglettTileData_1a9bc: ; 0x1a9bc
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $990F
 	db $35, $36
@@ -1995,7 +1995,7 @@ DiglettTileData_1a9bc: ; 0x1a9bc
 
 DiglettTileData_1a9ca: ; 0x1a9ca
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $990F
 	db $39, $3A
@@ -2006,7 +2006,7 @@ DiglettTileData_1a9ca: ; 0x1a9ca
 
 DiglettTileData_1a9d8: ; 0x1a9d8
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $990F
 	db $3D, $3E
@@ -2017,7 +2017,7 @@ DiglettTileData_1a9d8: ; 0x1a9d8
 
 DiglettTileData_1a9e6: ; 0x1a9e6
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $990F
 	db $41, $42
@@ -2028,7 +2028,7 @@ DiglettTileData_1a9e6: ; 0x1a9e6
 
 DiglettTileData_1a9f4: ; 0x1a9f4
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $990F
 	db $45, $46
@@ -2039,7 +2039,7 @@ DiglettTileData_1a9f4: ; 0x1a9f4
 
 DiglettTileData_1aa02: ; 0x1aa02
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9871
 	db $35, $36
@@ -2050,7 +2050,7 @@ DiglettTileData_1aa02: ; 0x1aa02
 
 DiglettTileData_1aa10: ; 0x1aa10
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9871
 	db $39, $3A
@@ -2061,7 +2061,7 @@ DiglettTileData_1aa10: ; 0x1aa10
 
 DiglettTileData_1aa1e: ; 0x1aa1e
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9871
 	db $3D, $3E
@@ -2072,7 +2072,7 @@ DiglettTileData_1aa1e: ; 0x1aa1e
 
 DiglettTileData_1aa2c: ; 0x1aa2c
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9871
 	db $41, $42
@@ -2083,7 +2083,7 @@ DiglettTileData_1aa2c: ; 0x1aa2c
 
 DiglettTileData_1aa3a: ; 0x1aa3a
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $9871
 	db $45, $46
@@ -2094,7 +2094,7 @@ DiglettTileData_1aa3a: ; 0x1aa3a
 
 DiglettTileData_1aa48: ; 0x1aa48
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98B1
 	db $35, $36
@@ -2105,7 +2105,7 @@ DiglettTileData_1aa48: ; 0x1aa48
 
 DiglettTileData_1aa56: ; 0x1aa56
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98B1
 	db $39, $3A
@@ -2116,7 +2116,7 @@ DiglettTileData_1aa56: ; 0x1aa56
 
 DiglettTileData_1aa64: ; 0x1aa64
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98B1
 	db $3D, $3E
@@ -2127,7 +2127,7 @@ DiglettTileData_1aa64: ; 0x1aa64
 
 DiglettTileData_1aa72: ; 0x1aa72
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98B1
 	db $41, $42
@@ -2138,7 +2138,7 @@ DiglettTileData_1aa72: ; 0x1aa72
 
 DiglettTileData_1aa80: ; 0x1aa80
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98B1
 	db $45, $46
@@ -2149,7 +2149,7 @@ DiglettTileData_1aa80: ; 0x1aa80
 
 DiglettTileData_1aa8e: ; 0x1aa8e
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98F1
 	db $35, $36
@@ -2160,7 +2160,7 @@ DiglettTileData_1aa8e: ; 0x1aa8e
 
 DiglettTileData_1aa9c: ; 0x1aa9c
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98F1
 	db $39, $3A
@@ -2171,7 +2171,7 @@ DiglettTileData_1aa9c: ; 0x1aa9c
 
 DiglettTileData_1aaaa: ; 0x1aaaa
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98F1
 	db $3D, $3E
@@ -2182,7 +2182,7 @@ DiglettTileData_1aaaa: ; 0x1aaaa
 
 DiglettTileData_1aab8: ; 0x1aab8
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98F1
 	db $41, $42
@@ -2193,7 +2193,7 @@ DiglettTileData_1aab8: ; 0x1aab8
 
 DiglettTileData_1aac6: ; 0x1aac6
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 	db $02
 	dw $98F1
 	db $45, $46

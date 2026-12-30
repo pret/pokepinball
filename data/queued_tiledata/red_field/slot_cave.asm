@@ -24,7 +24,8 @@ SlotCaveCoverTileData_RedField_GameBoy_Bottom_Open: ; 0x16460
 
 SlotCaveCoverTileData_RedField_GameBoy_Top_Closed_1: ; 0x16465
 	dw LoadQueuedTiles
-	db $20, $02
+	db $20 ; total number of bytes
+	db $02 ; number of tiles
 	dw vTilesSH tile $46
 	dw StageRedFieldTopBaseGameBoyGfx + $1c0
 	db Bank(StageRedFieldTopBaseGameBoyGfx)
@@ -32,7 +33,8 @@ SlotCaveCoverTileData_RedField_GameBoy_Top_Closed_1: ; 0x16465
 
 SlotCaveCoverTileData_RedField_GameBoy_Top_Open_1: ; 0x1646f
 	dw LoadQueuedTiles
-	db $20, $02
+	db $20 ; total number of bytes
+	db $02 ; number of tiles
 	dw vTilesSH tile $46
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $340
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -40,7 +42,8 @@ SlotCaveCoverTileData_RedField_GameBoy_Top_Open_1: ; 0x1646f
 
 SlotCaveCoverTileData_RedField_GameBoy_Bottom_Closed_1: ; 0x16479
 	dw LoadQueuedTiles
-	db $20, $02
+	db $20 ; total number of bytes
+	db $02 ; number of tiles
 	dw vTilesBG tile $48
 	dw StageRedFieldBottomBaseGameBoyGfx + $c80
 	db Bank(StageRedFieldBottomBaseGameBoyGfx)
@@ -48,7 +51,8 @@ SlotCaveCoverTileData_RedField_GameBoy_Bottom_Closed_1: ; 0x16479
 
 SlotCaveCoverTileData_RedField_GameBoy_Bottom_Closed_2: ; 0x16483
 	dw LoadQueuedTiles
-	db $20, $02
+	db $20 ; total number of bytes
+	db $02 ; number of tiles
 	dw vTilesBG tile $4A
 	dw StageRedFieldBottomBaseGameBoyGfx + $CA0
 	db Bank(StageRedFieldBottomBaseGameBoyGfx)
@@ -56,7 +60,8 @@ SlotCaveCoverTileData_RedField_GameBoy_Bottom_Closed_2: ; 0x16483
 
 SlotCaveCoverTileData_RedField_GameBoy_Bottom_Open_1: ; 0x1648D
 	dw LoadQueuedTiles
-	db $20, $02
+	db $20 ; total number of bytes
+	db $02 ; number of tiles
 	dw vTilesBG tile $48
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $340
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -64,7 +69,8 @@ SlotCaveCoverTileData_RedField_GameBoy_Bottom_Open_1: ; 0x1648D
 
 SlotCaveCoverTileData_RedField_GameBoy_Bottom_Open_2: ; 0x16497
 	dw LoadQueuedTiles
-	db $20, $02
+	db $20 ; total number of bytes
+	db $02 ; number of tiles
 	dw vTilesBG tile $4A
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $360
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -94,7 +100,7 @@ SlotCaveCoverTileData_RedField_GameBoyColor_Bottom_Open: ; 0x164b2
 
 SlotCaveCoverTileData_RedField_GameBoyColor_Top_Closed_1: ; 0x164b5
 	dw LoadQueuedTileIds
-	db $02
+	db $02 ; total number of tiles
 
 	db $02
 	dw vBGMap + $229
@@ -104,7 +110,7 @@ SlotCaveCoverTileData_RedField_GameBoyColor_Top_Closed_1: ; 0x164b5
 
 SlotCaveCoverTileData_RedField_GameBoyColor_Top_Open_1: ; 0x164be
 	dw LoadQueuedTileIds
-	db $02
+	db $02 ; total number of tiles
 
 	db $02
 
@@ -115,7 +121,7 @@ SlotCaveCoverTileData_RedField_GameBoyColor_Top_Open_1: ; 0x164be
 
 SlotCaveCoverTileData_RedField_GameBoyColor_Bottom_Closed_1: ; 0x164c7
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 
 	db $02
 	dw vBGMap + $9
@@ -129,7 +135,7 @@ SlotCaveCoverTileData_RedField_GameBoyColor_Bottom_Closed_1: ; 0x164c7
 
 SlotCaveCoverTileData_RedField_GameBoyColor_Bottom_Open_1: ; 0x164d5
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 
 	db $02
 	dw vBGMap + $9

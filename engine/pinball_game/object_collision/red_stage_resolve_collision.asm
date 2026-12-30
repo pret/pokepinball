@@ -179,7 +179,8 @@ AgainTextOnTileData:
 
 AgainTextOffTileData1:
 	dw LoadQueuedTiles
-	db $20, $02
+	db $20 ; total number of bytes
+	db $02 ; number of tiles
 	dw vTilesSH tile $38
 	dw AgainTextOffGfx
 	db Bank(AgainTextOffGfx)
@@ -187,7 +188,8 @@ AgainTextOffTileData1:
 
 AgainTextOffTileData2:
 	dw LoadQueuedTiles
-	db $20, $02
+	db $20 ; total number of bytes
+	db $02 ; number of tiles
 	dw vTilesSH tile $3a
 	dw AgainTextOffGfx + $20
 	db Bank(AgainTextOffGfx)
@@ -195,7 +197,8 @@ AgainTextOffTileData2:
 
 AgainTextOnTileData1:
 	dw LoadQueuedTiles
-	db $20, $02
+	db $20 ; total number of bytes
+	db $02 ; number of tiles
 	dw vTilesSH tile $38
 	dw StageRedFieldBottomBaseGameBoyGfx + $380
 	db Bank(StageRedFieldBottomBaseGameBoyGfx)
@@ -203,7 +206,8 @@ AgainTextOnTileData1:
 
 AgainTextOnTileData2:
 	dw LoadQueuedTiles
-	db $20, $02
+	db $20 ; total number of bytes
+	db $02 ; number of tiles
 	dw vTilesSH tile $3a
 	dw StageRedFieldBottomBaseGameBoyGfx + $3a0
 	db Bank(StageRedFieldBottomBaseGameBoyGfx)

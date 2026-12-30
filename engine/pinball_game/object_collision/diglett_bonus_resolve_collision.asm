@@ -58,7 +58,7 @@ GateTileData_DiglettBonus_GameBoy_Closed: ; 0x19be1
 
 GateTileData_DiglettBonus_GameBoy_Open_1: ; 0x19be4
 	dw LoadQueuedTileIds
-	db $09
+	db $09 ; total number of tiles
 	db $02
 	dw vBGMap + $113
 	db $4E, $4F
@@ -75,7 +75,7 @@ GateTileData_DiglettBonus_GameBoy_Open_1: ; 0x19be4
 
 GateTileData_DiglettBonus_GameBoy_Closed_1: ; 0x19bfd
 	dw LoadQueuedTileIds
-	db $09
+	db $09 ; total number of tiles
 	db $02
 	dw vBGMap + $113
 	db $1D, $FB
@@ -102,7 +102,7 @@ GateTileData_DiglettBonus_GameBoyColor_Closed: ; 0x19c1d
 
 GateTileData_DiglettBonus_GameBoyColor_Open_1: ; 0x19c20
 	dw LoadQueuedTileIds
-	db $09
+	db $09 ; total number of tiles
 	db $02
 	dw vBGMap + $113
 	db $4E, $4F
@@ -119,7 +119,7 @@ GateTileData_DiglettBonus_GameBoyColor_Open_1: ; 0x19c20
 
 GateTileData_DiglettBonus_GameBoyColor_Closed_1: ; 0x19c39
 	dw LoadQueuedTileIds
-	db $09
+	db $09 ; total number of tiles
 	db $02
 	dw vBGMap + $113
 	db $1D, $FB

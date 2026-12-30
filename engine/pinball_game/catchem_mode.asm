@@ -957,24 +957,24 @@ CatchTextTileDataPointers:
 	dw CatchTextTileData3
 
 CatchTextTileData1:
-	db $20
-	db $02
+	db $20 ; total number of bytes
+	db $02 ; number of tiles
 	dw vTilesSH tile $2e
 	dw CatchTextGfx + $00
 	db BANK(CatchTextGfx)
 	db $00
 
 CatchTextTileData2:
-	db $20
-	db $02
+	db $20 ; total number of bytes
+	db $02 ; number of tiles
 	dw vTilesSH tile $30
 	dw CatchTextGfx + $20
 	db BANK(CatchTextGfx)
 	db $00
 
 CatchTextTileData3:
-	db $20
-	db $02
+	db $20 ; total number of bytes
+	db $02 ; number of tiles
 	dw vTilesSH tile $32
 	dw CatchTextGfx + $40
 	db BANK(CatchTextGfx)
@@ -1378,7 +1378,8 @@ BlankSaverSpaceTileDataRedField:
 
 BlankSaverSpaceTileDataRedField1:
 	dw LoadQueuedTiles
-	db $20, $02
+	db $20 ; total number of bytes
+	db $02 ; number of tiles
 	dw vTilesSH tile $2e
 	dw StageRedFieldBottomBaseGameBoyColorGfx + $2e0
 	db Bank(StageRedFieldBottomBaseGameBoyColorGfx)
@@ -1386,7 +1387,8 @@ BlankSaverSpaceTileDataRedField1:
 
 BlankSaverSpaceTileDataRedField2:
 	dw LoadQueuedTiles
-	db $20, $02
+	db $20 ; total number of bytes
+	db $02 ; number of tiles
 	dw vTilesSH tile $30
 	dw StageRedFieldBottomBaseGameBoyColorGfx + $300
 	db Bank(StageRedFieldBottomBaseGameBoyColorGfx)
@@ -1394,7 +1396,8 @@ BlankSaverSpaceTileDataRedField2:
 
 BlankSaverSpaceTileDataRedField3:
 	dw LoadQueuedTiles
-	db $20, $02
+	db $20 ; total number of bytes
+	db $02 ; number of tiles
 	dw vTilesSH tile $32
 	dw StageRedFieldBottomBaseGameBoyColorGfx + $320
 	db Bank(StageRedFieldBottomBaseGameBoyColorGfx)
@@ -1406,7 +1409,8 @@ CaughtPokeballTileDataPointers:
 
 CaughtPokeballTileData:
 	dw LoadQueuedTiles
-	db $20, $02
+	db $20 ; total number of bytes
+	db $02 ; number of tiles
 	dw vTilesSH tile $2e
 	dw CaughtPokeballGfx
 	db Bank(CaughtPokeballGfx)
@@ -1505,7 +1509,8 @@ BlankSaverSpaceTileDataBlueField:
 
 BlankSaverSpaceTileDataBlueField1:
 	dw LoadQueuedTiles
-	db $20, $02
+	db $20 ; total number of bytes
+	db $02 ; number of tiles
 	dw vTilesSH tile $2e
 	dw StageBlueFieldBottomBaseGameBoyColorGfx + $2e0
 	db Bank(StageBlueFieldBottomBaseGameBoyColorGfx)
@@ -1513,7 +1518,8 @@ BlankSaverSpaceTileDataBlueField1:
 
 BlankSaverSpaceTileDataBlueField2:
 	dw LoadQueuedTiles
-	db $20, $02
+	db $20 ; total number of bytes
+	db $02 ; number of tiles
 	dw vTilesSH tile $30
 	dw StageBlueFieldBottomBaseGameBoyColorGfx + $300
 	db Bank(StageBlueFieldBottomBaseGameBoyColorGfx)
@@ -1521,7 +1527,8 @@ BlankSaverSpaceTileDataBlueField2:
 
 BlankSaverSpaceTileDataBlueField3:
 	dw LoadQueuedTiles
-	db $20, $02
+	db $20 ; total number of bytes
+	db $02 ; number of tiles
 	dw vTilesSH tile $32
 	dw StageBlueFieldBottomBaseGameBoyColorGfx + $320
 	db Bank(StageBlueFieldBottomBaseGameBoyColorGfx)
@@ -1533,7 +1540,8 @@ CaughtPokeballTileDataPointersBlueField:
 
 CaughtPokeballTileDataBlueField:
 	dw LoadQueuedTiles
-	db $20, $02
+	db $20 ; total number of bytes
+	db $02 ; number of tiles
 	dw vTilesSH tile $2e
 	dw CaughtPokeballGfx
 	db Bank(CaughtPokeballGfx)

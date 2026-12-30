@@ -64,7 +64,8 @@ TransitionToMasterBallPointers:
 
 TransitionToPokeBall_TileData_1:
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw (vTilesOB tile $40)
 	dw PinballPokeballGfx + $0
 	db Bank(PinballPokeballGfx)
@@ -72,7 +73,8 @@ TransitionToPokeBall_TileData_1:
 
 TransitionToPokeBall_TileData_2:
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw (vTilesOB tile $43)
 	dw PinballPokeballGfx + $30
 	db Bank(PinballPokeballGfx)
@@ -80,7 +82,8 @@ TransitionToPokeBall_TileData_2:
 
 TransitionToPokeBall_TileData_3:
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw (vTilesOB tile $46)
 	dw PinballPokeballGfx + $60
 	db Bank(PinballPokeballGfx)
@@ -88,7 +91,8 @@ TransitionToPokeBall_TileData_3:
 
 TransitionToPokeBall_TileData_4:
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw (vTilesOB tile $49)
 	dw PinballPokeballGfx + $90
 	db Bank(PinballPokeballGfx)
@@ -96,7 +100,8 @@ TransitionToPokeBall_TileData_4:
 
 TransitionToPokeBall_TileData_5:
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw (vTilesOB tile $4c)
 	dw PinballPokeballGfx + $c0
 	db Bank(PinballPokeballGfx)
@@ -104,7 +109,8 @@ TransitionToPokeBall_TileData_5:
 
 TransitionToPokeBall_TileData_6:
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw (vTilesOB tile $4f)
 	dw PinballPokeballGfx + $f0
 	db Bank(PinballPokeballGfx)
@@ -112,7 +118,8 @@ TransitionToPokeBall_TileData_6:
 
 TransitionToPokeBall_TileData_7:
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw (vTilesOB tile $52)
 	dw PinballPokeballGfx + $120
 	db Bank(PinballPokeballGfx)
@@ -120,7 +127,8 @@ TransitionToPokeBall_TileData_7:
 
 TransitionToPokeBall_TileData_8:
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw (vTilesOB tile $55)
 	dw PinballPokeballGfx + $150
 	db Bank(PinballPokeballGfx)
@@ -128,7 +136,8 @@ TransitionToPokeBall_TileData_8:
 
 TransitionToPokeBall_TileData_9:
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw (vTilesOB tile $58)
 	dw PinballPokeballGfx + $180
 	db Bank(PinballPokeballGfx)
@@ -136,7 +145,8 @@ TransitionToPokeBall_TileData_9:
 
 TransitionToPokeBall_TileData_10:
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw (vTilesOB tile $5b)
 	dw PinballPokeballGfx + $1b0
 	db Bank(PinballPokeballGfx)
@@ -144,7 +154,8 @@ TransitionToPokeBall_TileData_10:
 
 TransitionToPokeBall_TileData_11:
 	dw LoadQueuedTiles
-	db $20, $02
+	db $20 ; total number of bytes
+	db $02 ; number of tiles
 	dw (vTilesOB tile $5e)
 	dw PinballPokeballGfx + $1e0
 	db Bank(PinballPokeballGfx)
@@ -152,7 +163,8 @@ TransitionToPokeBall_TileData_11:
 
 TransitionToGreatBall_TileData_1:
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw (vTilesOB tile $40)
 	dw PinballGreatballGfx + $0
 	db Bank(PinballGreatballGfx)
@@ -160,7 +172,8 @@ TransitionToGreatBall_TileData_1:
 
 TransitionToGreatBall_TileData_2:
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw (vTilesOB tile $43)
 	dw PinballGreatballGfx + $30
 	db Bank(PinballGreatballGfx)
@@ -168,7 +181,8 @@ TransitionToGreatBall_TileData_2:
 
 TransitionToGreatBall_TileData_3:
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw (vTilesOB tile $46)
 	dw PinballGreatballGfx + $60
 	db Bank(PinballGreatballGfx)
@@ -176,7 +190,8 @@ TransitionToGreatBall_TileData_3:
 
 TransitionToGreatBall_TileData_4:
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw (vTilesOB tile $49)
 	dw PinballGreatballGfx + $90
 	db Bank(PinballGreatballGfx)
@@ -184,7 +199,8 @@ TransitionToGreatBall_TileData_4:
 
 TransitionToGreatBall_TileData_5:
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw (vTilesOB tile $4c)
 	dw PinballGreatballGfx + $c0
 	db Bank(PinballGreatballGfx)
@@ -192,7 +208,8 @@ TransitionToGreatBall_TileData_5:
 
 TransitionToGreatBall_TileData_6:
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw (vTilesOB tile $4f)
 	dw PinballGreatballGfx + $f0
 	db Bank(PinballGreatballGfx)
@@ -200,7 +217,8 @@ TransitionToGreatBall_TileData_6:
 
 TransitionToGreatBall_TileData_7:
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw (vTilesOB tile $52)
 	dw PinballGreatballGfx + $120
 	db Bank(PinballGreatballGfx)
@@ -208,7 +226,8 @@ TransitionToGreatBall_TileData_7:
 
 TransitionToGreatBall_TileData_8:
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw (vTilesOB tile $55)
 	dw PinballGreatballGfx + $150
 	db Bank(PinballGreatballGfx)
@@ -216,7 +235,8 @@ TransitionToGreatBall_TileData_8:
 
 TransitionToGreatBall_TileData_9:
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw (vTilesOB tile $58)
 	dw PinballGreatballGfx + $180
 	db Bank(PinballGreatballGfx)
@@ -224,7 +244,8 @@ TransitionToGreatBall_TileData_9:
 
 TransitionToGreatBall_TileData_10:
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw (vTilesOB tile $5b)
 	dw PinballGreatballGfx + $1b0
 	db Bank(PinballGreatballGfx)
@@ -232,7 +253,8 @@ TransitionToGreatBall_TileData_10:
 
 TransitionToGreatBall_TileData_11:
 	dw LoadQueuedTiles
-	db $20, $02
+	db $20 ; total number of bytes
+	db $02 ; number of tiles
 	dw (vTilesOB tile $5e)
 	dw PinballGreatballGfx + $1e0
 	db Bank(PinballGreatballGfx)
@@ -240,7 +262,8 @@ TransitionToGreatBall_TileData_11:
 
 TransitionToUltraBall_TileData_1:
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw (vTilesOB tile $40)
 	dw PinballUltraballGfx + $0
 	db Bank(PinballUltraballGfx)
@@ -248,7 +271,8 @@ TransitionToUltraBall_TileData_1:
 
 TransitionToUltraBall_TileData_2:
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw (vTilesOB tile $43)
 	dw PinballUltraballGfx + $30
 	db Bank(PinballUltraballGfx)
@@ -256,7 +280,8 @@ TransitionToUltraBall_TileData_2:
 
 TransitionToUltraBall_TileData_3:
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw (vTilesOB tile $46)
 	dw PinballUltraballGfx + $60
 	db Bank(PinballUltraballGfx)
@@ -264,7 +289,8 @@ TransitionToUltraBall_TileData_3:
 
 TransitionToUltraBall_TileData_4:
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw (vTilesOB tile $49)
 	dw PinballUltraballGfx + $90
 	db Bank(PinballUltraballGfx)
@@ -272,7 +298,8 @@ TransitionToUltraBall_TileData_4:
 
 TransitionToUltraBall_TileData_5:
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw (vTilesOB tile $4c)
 	dw PinballUltraballGfx + $c0
 	db Bank(PinballUltraballGfx)
@@ -280,7 +307,8 @@ TransitionToUltraBall_TileData_5:
 
 TransitionToUltraBall_TileData_6:
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw (vTilesOB tile $4f)
 	dw PinballUltraballGfx + $f0
 	db Bank(PinballUltraballGfx)
@@ -288,7 +316,8 @@ TransitionToUltraBall_TileData_6:
 
 TransitionToUltraBall_TileData_7:
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw (vTilesOB tile $52)
 	dw PinballUltraballGfx + $120
 	db Bank(PinballUltraballGfx)
@@ -296,7 +325,8 @@ TransitionToUltraBall_TileData_7:
 
 TransitionToUltraBall_TileData_8:
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw (vTilesOB tile $55)
 	dw PinballUltraballGfx + $150
 	db Bank(PinballUltraballGfx)
@@ -304,7 +334,8 @@ TransitionToUltraBall_TileData_8:
 
 TransitionToUltraBall_TileData_9:
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw (vTilesOB tile $58)
 	dw PinballUltraballGfx + $180
 	db Bank(PinballUltraballGfx)
@@ -312,7 +343,8 @@ TransitionToUltraBall_TileData_9:
 
 TransitionToUltraBall_TileData_10:
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw (vTilesOB tile $5b)
 	dw PinballUltraballGfx + $1b0
 	db Bank(PinballUltraballGfx)
@@ -320,7 +352,8 @@ TransitionToUltraBall_TileData_10:
 
 TransitionToUltraBall_TileData_11:
 	dw LoadQueuedTiles
-	db $20, $02
+	db $20 ; total number of bytes
+	db $02 ; number of tiles
 	dw (vTilesOB tile $5e)
 	dw PinballUltraballGfx + $1e0
 	db Bank(PinballUltraballGfx)
@@ -328,7 +361,8 @@ TransitionToUltraBall_TileData_11:
 
 TransitionToMasterBall_TileData_1:
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw (vTilesOB tile $40)
 	dw PinballMasterballGfx + $0
 	db Bank(PinballMasterballGfx)
@@ -336,7 +370,8 @@ TransitionToMasterBall_TileData_1:
 
 TransitionToMasterBall_TileData_2:
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw (vTilesOB tile $43)
 	dw PinballMasterballGfx + $30
 	db Bank(PinballMasterballGfx)
@@ -344,7 +379,8 @@ TransitionToMasterBall_TileData_2:
 
 TransitionToMasterBall_TileData_3:
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw (vTilesOB tile $46)
 	dw PinballMasterballGfx + $60
 	db Bank(PinballMasterballGfx)
@@ -352,7 +388,8 @@ TransitionToMasterBall_TileData_3:
 
 TransitionToMasterBall_TileData_4:
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw (vTilesOB tile $49)
 	dw PinballMasterballGfx + $90
 	db Bank(PinballMasterballGfx)
@@ -360,7 +397,8 @@ TransitionToMasterBall_TileData_4:
 
 TransitionToMasterBall_TileData_5:
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw (vTilesOB tile $4c)
 	dw PinballMasterballGfx + $c0
 	db Bank(PinballMasterballGfx)
@@ -368,7 +406,8 @@ TransitionToMasterBall_TileData_5:
 
 TransitionToMasterBall_TileData_6:
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw (vTilesOB tile $4f)
 	dw PinballMasterballGfx + $f0
 	db Bank(PinballMasterballGfx)
@@ -376,7 +415,8 @@ TransitionToMasterBall_TileData_6:
 
 TransitionToMasterBall_TileData_7:
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw (vTilesOB tile $52)
 	dw PinballMasterballGfx + $120
 	db Bank(PinballMasterballGfx)
@@ -384,7 +424,8 @@ TransitionToMasterBall_TileData_7:
 
 TransitionToMasterBall_TileData_8:
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw (vTilesOB tile $55)
 	dw PinballMasterballGfx + $150
 	db Bank(PinballMasterballGfx)
@@ -392,7 +433,8 @@ TransitionToMasterBall_TileData_8:
 
 TransitionToMasterBall_TileData_9:
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw (vTilesOB tile $58)
 	dw PinballMasterballGfx + $180
 	db Bank(PinballMasterballGfx)
@@ -400,7 +442,8 @@ TransitionToMasterBall_TileData_9:
 
 TransitionToMasterBall_TileData_10:
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw (vTilesOB tile $5b)
 	dw PinballMasterballGfx + $1b0
 	db Bank(PinballMasterballGfx)
@@ -408,7 +451,8 @@ TransitionToMasterBall_TileData_10:
 
 TransitionToMasterBall_TileData_11:
 	dw LoadQueuedTiles
-	db $20, $02
+	db $20 ; total number of bytes
+	db $02 ; number of tiles
 	dw (vTilesOB tile $5e)
 	dw PinballMasterballGfx + $1e0
 	db Bank(PinballMasterballGfx)

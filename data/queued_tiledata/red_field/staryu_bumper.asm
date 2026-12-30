@@ -24,7 +24,8 @@ StaryuTileData_Top_GameBoy_2: ; 0x168af
 
 StaryuTileData_Top_GameBoy_0_1: ; 0x168b6
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $50
 	dw StageRedFieldTopBaseGameBoyGfx + $260
 	db Bank(StageRedFieldTopBaseGameBoyGfx)
@@ -32,7 +33,8 @@ StaryuTileData_Top_GameBoy_0_1: ; 0x168b6
 
 StaryuTileData_Top_GameBoy_0_2: ; 0x168c0
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $53
 	dw StageRedFieldTopBaseGameBoyGfx + $290
 	db Bank(StageRedFieldTopBaseGameBoyGfx)
@@ -40,7 +42,8 @@ StaryuTileData_Top_GameBoy_0_2: ; 0x168c0
 
 StaryuTileData_Top_GameBoy_0_3: ; 0x168ca
 	dw LoadQueuedTiles
-	db $10, $01
+	db $10 ; total number of bytes
+	db $01 ; number of tiles
 	dw vTilesSH tile $56
 	dw StageRedFieldTopBaseGameBoyGfx + $2c0
 	db Bank(StageRedFieldTopBaseGameBoyGfx)
@@ -48,7 +51,8 @@ StaryuTileData_Top_GameBoy_0_3: ; 0x168ca
 
 StaryuTileData_Top_GameBoy_1_1: ; 0x168d4
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $52
 	dw StageRedFieldTopBaseGameBoyGfx + $280
 	db Bank(StageRedFieldTopBaseGameBoyGfx)
@@ -56,7 +60,8 @@ StaryuTileData_Top_GameBoy_1_1: ; 0x168d4
 
 StaryuTileData_Top_GameBoy_1_2: ; 0x168de
 	dw LoadQueuedTiles
-	db $20, $02
+	db $20 ; total number of bytes
+	db $02 ; number of tiles
 	dw vTilesSH tile $55
 	dw StageRedFieldTopBaseGameBoyGfx + $2b0
 	db Bank(StageRedFieldTopBaseGameBoyGfx)
@@ -64,7 +69,8 @@ StaryuTileData_Top_GameBoy_1_2: ; 0x168de
 
 StaryuTileData_Top_GameBoy_1_3: ; 0x168e8
 	dw LoadQueuedTiles
-	db $20, $02
+	db $20 ; total number of bytes
+	db $02 ; number of tiles
 	dw vTilesSH tile $50
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $EA0
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -72,7 +78,8 @@ StaryuTileData_Top_GameBoy_1_3: ; 0x168e8
 
 StaryuTileData_Top_GameBoy_2_1: ; 0x168f2
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $51
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $10E0
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -80,7 +87,8 @@ StaryuTileData_Top_GameBoy_2_1: ; 0x168f2
 
 StaryuTileData_Top_GameBoy_2_2: ; 0x168fc
 	dw LoadQueuedTiles
-	db $30, $03
+	db $30 ; total number of bytes
+	db $03 ; number of tiles
 	dw vTilesSH tile $54
 	dw StageRedFieldBottomIndicatorsGfx_Gameboy + $1110
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
@@ -88,7 +96,8 @@ StaryuTileData_Top_GameBoy_2_2: ; 0x168fc
 
 StaryuTileData_Top_GameBoy_2_3: ; 0x16906
 	dw LoadQueuedTiles
-	db $10, $01
+	db $10 ; total number of bytes
+	db $01 ; number of tiles
 	dw vTilesSH tile $50
 	dw StageRedFieldTopBaseGameBoyGfx + $260
 	db Bank(StageRedFieldTopBaseGameBoyGfx)
@@ -114,7 +123,7 @@ StaryuTileData_Top_GameBoyColor_2: ;0x1691e
 
 StaryuTileData_Top_GameBoyColor_0_1: ; 0x16921
 	dw LoadQueuedTileIds
-	db $06
+	db $06 ; total number of tiles
 
 	db $03
 	dw vBGMap + $1C6
@@ -132,7 +141,7 @@ StaryuTileData_Top_GameBoyColor_0_1: ; 0x16921
 
 StaryuTileData_Top_GameBoyColor_1_1: ; 0x16934
 	dw LoadQueuedTileIds
-	db $06
+	db $06 ; total number of tiles
 
 	db $03
 	dw vBGMap + $1C6
@@ -150,7 +159,7 @@ StaryuTileData_Top_GameBoyColor_1_1: ; 0x16934
 
 StaryuTileData_Top_GameBoyColor_2_1: ; 0x16947
 	dw LoadQueuedTileIds
-	db $06
+	db $06 ; total number of tiles
 
 	db $03
 	dw vBGMap + $1C6
@@ -180,7 +189,7 @@ StaryuTileData_Bottom_GameBoy_1: ; 0x16961
 
 StaryuTileData_Bottom_GameBoy_0_1: ; 0x16964
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 
 	db $02
 	dw vBGMap + $40
@@ -194,7 +203,7 @@ StaryuTileData_Bottom_GameBoy_0_1: ; 0x16964
 
 StaryuTileData_Bottom_GameBoy_1_1: ; 0x16972
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 
 	db $02
 	dw vBGMap + $40
@@ -220,7 +229,7 @@ StaryuTileData_Bottom_GameBoyColor_1: ; 0x16987
 
 StaryuTileData_Bottom_GameBoyColor_0_1: ; 0x1698a
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 
 	db $02
 	dw vBGMap + $40
@@ -234,7 +243,7 @@ StaryuTileData_Bottom_GameBoyColor_0_1: ; 0x1698a
 
 StaryuTileData_Bottom_GameBoyColor_1_1: ; 0x16998
 	dw LoadQueuedTileIds
-	db $04
+	db $04 ; total number of tiles
 
 	db $02
 	dw vBGMap + $40

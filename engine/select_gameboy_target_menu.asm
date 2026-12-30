@@ -84,7 +84,7 @@ SelectGameboyTarget_VideoData: ; 0x808b
 	db $FF, $FF ; terminators
 
 SelectGameboyTarget_TileData: ; 0x8094
-	db $13
+	db $13 ; total number of tiles
 	dbw $06, vBGMap + $a3
 	db $BC, $AF, $B6, $AF, $AD, $BD
 	dbw $06, $98AA
@@ -200,7 +200,7 @@ SelectCGBOrDMG: ; 0x8104
 	ret
 
 DMGSelected_TileData: ; 0x813a
-	db $02
+	db $02 ; total number of tiles
 	dbw $01, $98E3
 	db $D1
 	dbw $01, $9923
@@ -208,7 +208,7 @@ DMGSelected_TileData: ; 0x813a
 	db $00  ; terminator
 
 CGBSelected_TileData: ; 0x8144
-	db $02
+	db $02 ; total number of tiles
 	dbw $01, $98E3
 	db $D0
 	dbw $01, $9923

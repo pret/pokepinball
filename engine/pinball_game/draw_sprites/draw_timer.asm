@@ -20,14 +20,14 @@ DrawTimer: ; 0x175a4
 	ld hl, wTimerDigits
 	ld a, [wTimerMinutes]
 	and $f
-	call LoadTimerDigitTiles
+	call UpdateTimerDigitTiles
 	ld a, [wTimerSeconds]
 	swap a
 	and $f
-	call LoadTimerDigitTiles
+	call UpdateTimerDigitTiles
 	ld a, [wTimerSeconds]
 	and $f
-	call LoadTimerDigitTiles
+	call UpdateTimerDigitTiles
 	ld d, $0
 	ld hl, TimerSpriteIds
 	add hl, de
@@ -93,7 +93,7 @@ GetTimerGraphicsIndices: ; 0x1762f
 	lb de, $30, $08
 	ret
 
-LoadTimerDigitTiles: ; 0x1764f
+UpdateTimerDigitTiles: ; 0x1764f
 ; Queues the tile graphics for a single digit of the timer if the digit has changed.
 ; input:  a = digit to display
 ;         d = index into TimerDigitsTileData of this digit position's entry for "0"

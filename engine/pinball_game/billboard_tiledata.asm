@@ -1,7 +1,7 @@
-LoadMapBillboardTileData: ; 0x30253
+QueueMapBillboardTileData: ; 0x30253
 	ld a, [wCurrentMap]
 	; fall through
-LoadBillboardTileData: ; 0x30256
+QueueBillboardTileData: ; 0x30256
 	sla a
 	ld c, a
 	ld b, $0

@@ -55,7 +55,7 @@ Func_2032c: ; 0x2032c
 	jr z, .asm_20333
 	call IsGraphicsQueueEmpty
 	jr nz, .asm_20362
-	callba LoadBillboardClearedTilemap
+	callba QueueBillboardClearedTilemap
 	callba QueueMonAnimatedPic
 	ldh a, [hGameBoyColorFlag]
 	and a

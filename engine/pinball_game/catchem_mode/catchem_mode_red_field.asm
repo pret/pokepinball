@@ -53,7 +53,7 @@ Func_2006b: ; 0x2006b
 	jr z, .asm_20098
 	call IsGraphicsQueueEmpty
 	jr nz, .asm_200a1
-	callba LoadBillboardClearedTilemap
+	callba QueueBillboardClearedTilemap
 	callba QueueMonAnimatedPic
 	ldh a, [hGameBoyColorFlag]
 	and a

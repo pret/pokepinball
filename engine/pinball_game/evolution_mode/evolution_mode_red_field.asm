@@ -172,7 +172,7 @@ Func_20651: ; 0x20651
 	ld bc, $0008
 	call Func_7dc
 .asm_20700
-	callba LoadSlotCaveCoverGraphics_RedField
+	callba QueueSlotCaveCoverGraphics_RedField
 	ret
 
 CompleteEvolutionMode_RedField: ; 0x2070b
@@ -255,7 +255,7 @@ CheckIfEvolutionModeTimerExpired_RedField: ; 0x2077b
 	bit 0, a
 	jr z, .asm_207f5
 	callba ClearAllRedIndicators
-	callba LoadSlotCaveCoverGraphics_RedField
+	callba QueueSlotCaveCoverGraphics_RedField
 .asm_207f5
 	callba StopTimer
 	call FillBottomMessageBufferWithBlackTile

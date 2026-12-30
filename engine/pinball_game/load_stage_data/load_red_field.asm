@@ -1,29 +1,29 @@
 _LoadStageDataRedFieldTop: ; 0x14000
 	call Func_14091
-	call LoadFieldStructureGraphics_RedField
-	call LoadPinballUpgradeTriggersGraphics_RedField
-	call LoadStaryuGraphics_Top
+	call QueueFieldStructureGraphics_RedField
+	call QueuePinballUpgradeTriggersGraphics_RedField
+	call QueueStaryuGraphics_Top
 	call UpdateSpinnerChargeGraphics_RedField
 	call LoadEvolutionTrinketGraphics_RedField
-	call LoadSlotCaveCoverGraphics_RedField
+	call QueueSlotCaveCoverGraphics_RedField
 	call LoadBallGraphics
 	call LoadTimerGraphics
 	ret
 
 _LoadStageDataRedFieldBottom: ; 0x1401c
 	call Func_14091
-	call LoadBillboardGraphics_RedField
+	call QueueBillboardGraphics_RedField
 	call ClearAllRedIndicators
-	call LoadCAVELightsGraphics_RedField
+	call QueueCAVELightsGraphics_RedField
 	call LoadBillboardStatusBarGraphics_RedField
 	call Func_1414b
 	call LoadEvolutionTrinketGraphics_RedField
-	call LoadAgainTextGraphics
+	call QueueAgainTextGraphics
 	call DrawBallSaverIcon
-	call LoadDiglettGraphics
-	call LoadStaryuGraphics_Bottom
-	call LoadBonusMultiplierRailingGraphics_RedField
-	call LoadSlotCaveCoverGraphics_RedField
+	call QueueDiglettGraphics
+	call QueueStaryuGraphics_Bottom
+	call QueueBonusMultiplierRailingGraphics_RedField
+	call QueueSlotCaveCoverGraphics_RedField
 	call LoadBallGraphics
 	call LoadTimerGraphics
 	ret
@@ -50,19 +50,19 @@ LoadTimerGraphics: ; 0x1404a
 	ld hl, wTimerDigits
 	ld a, [wTimerMinutes]
 	and $f
-	call LoadTimerDigitTiles
+	call UpdateTimerDigitTiles
 	ld a, [wTimerSeconds]
 	swap a
 	and $f
-	call LoadTimerDigitTiles
+	call UpdateTimerDigitTiles
 	ld a, [wTimerSeconds]
 	and $f
-	call LoadTimerDigitTiles
+	call UpdateTimerDigitTiles
 	ld a, e
 	srl a
 	srl a
 	ld d, $90 ; colon
-	call LoadTimerDigitTiles
+	call UpdateTimerDigitTiles
 	ret
 
 Func_14091: ; 0x14091
@@ -95,21 +95,21 @@ Func_14091: ; 0x14091
 	bit 0, a
 	ret nz
 	callba LoadStageCollisionAttributes
-	call LoadFieldStructureGraphics_RedField
+	call QueueFieldStructureGraphics_RedField
 	ret
 
-LoadBonusMultiplierRailingGraphics_RedField: ; 0x140e2
+QueueBonusMultiplierRailingGraphics_RedField: ; 0x140e2
 	ld a, $ff
 	ld [wd60e], a
 	ld [wd60f], a
 	ld a, [wBonusMultiplierTensDigit]
-	call _LoadBonusMultiplierRailingGraphics_RedField
+	call _QueueBonusMultiplierRailingGraphics_RedField
 	ld a, [wBonusMultiplierOnesDigit]
 	add $14
-	call _LoadBonusMultiplierRailingGraphics_RedField
+	call _QueueBonusMultiplierRailingGraphics_RedField
 	ret
 
-LoadDiglettGraphics: ; 0x140f9
+QueueDiglettGraphics: ; 0x140f9
 	ld a, [wLeftDiglettAnimationController]
 	and a
 	jr z, .asm_1410c ;skip ??? if wLeftDiglettAnimationController = 0
@@ -120,9 +120,9 @@ LoadDiglettGraphics: ; 0x140f9
 	ld [wStageCollisionMap + $103], a ;load into the collision map?
 	ld a, $2
 .asm_1410c
-	call _LoadDiglettGraphics
+	call _QueueDiglettGraphics
 	ld a, [wLeftMapMoveCounter]
-	call LoadDiglettNumberGraphics
+	call QueueDiglettNumberGraphics
 	ld a, [wRightDiglettAnimationController]
 	and a
 	jr z, .asm_14127
@@ -133,10 +133,10 @@ LoadDiglettGraphics: ; 0x140f9
 	ld a, $2
 .asm_14127
 	add $3
-	call _LoadDiglettGraphics
+	call _QueueDiglettGraphics
 	ld a, [wRightMapMoveCounter]
 	add $4
-	call LoadDiglettNumberGraphics
+	call QueueDiglettNumberGraphics
 	ret
 
 ClearAllRedIndicators: ; 0x14135
@@ -147,7 +147,7 @@ ClearAllRedIndicators: ; 0x14135
 	add hl, bc
 	ld a, [hl]
 	res 7, a ;clear bit 7
-	call LoadArrowIndicatorGraphics_RedField
+	call QueueArrowIndicatorGraphics_RedField
 	pop bc
 	inc c
 	ld a, c
@@ -322,7 +322,7 @@ LoadBillboardStatusBarGraphics_RedField: ; 0x14282
 
 .asm_1429e
 	ld a, [wPreviousNumPokeballs]
-	call LoadPokeballsGraphics_RedField
+	call QueuePokeballsGraphics_RedField
 	ld a, BANK(CaughtPokeballGfx)
 	ld hl, CaughtPokeballGfx
 	ld de, vTilesSH tile $2e
@@ -434,7 +434,7 @@ LoadBallGraphics: ; 0x142fc
 	call FarCopyCGBPals
 	ret
 
-LoadBillboardGraphics_RedField: ; 0x14377
+QueueBillboardGraphics_RedField: ; 0x14377
 	ld a, [wInSpecialMode]
 	and a
 	jr nz, .asm_143b1
@@ -443,7 +443,7 @@ LoadBillboardGraphics_RedField: ; 0x14377
 	jr z, .asm_14393
 	ld a, [wNextBonusStage]
 	add $15
-	callba LoadBillboardTileData
+	callba QueueBillboardTileData
 	ret
 
 .asm_14393
@@ -451,11 +451,11 @@ LoadBillboardGraphics_RedField: ; 0x14377
 	and a
 	jr z, .asm_143a6
 	ld a, $1a
-	callba LoadBillboardTileData
+	callba QueueBillboardTileData
 	ret
 
 .asm_143a6
-	callba LoadMapBillboardTileData
+	callba QueueMapBillboardTileData
 	ret
 
 .asm_143b1
@@ -465,7 +465,7 @@ LoadBillboardGraphics_RedField: ; 0x14377
 	ld a, [wSpecialModeState]
 	cp $3
 	jr nz, .asm_143c9
-	callba LoadMapBillboardTileData
+	callba QueueMapBillboardTileData
 	ret
 
 .asm_143c9
@@ -476,5 +476,5 @@ LoadBillboardGraphics_RedField: ; 0x14377
 	ld a, [wMapMoveDirection]
 	add $12
 .asm_143d6
-	callba LoadBillboardTileData
+	callba QueueBillboardTileData
 	ret

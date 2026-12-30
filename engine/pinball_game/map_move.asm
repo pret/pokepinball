@@ -26,7 +26,7 @@ StartMapMoveMode: ; 0x301ec
 	jr z, .asm_3021b
 	ld a, [wMapMoveDirection]
 	add $12
-	call LoadBillboardTileData
+	call QueueBillboardTileData
 .asm_3021b
 	ld a, [wCurrentStage]
 	rst JumpTable  ; calls JumpToFuncInTable
@@ -106,9 +106,9 @@ Func_311b4: ; 0x311b4
 
 .asm_311e2
 	ld a, $2
-	callba _LoadDiglettGraphics
+	callba _QueueDiglettGraphics
 	ld a, $5
-	callba _LoadDiglettGraphics
+	callba _QueueDiglettGraphics
 	ld a, $6a
 	ld [wStageCollisionMap + $f0], a
 	ld a, $6b
@@ -137,8 +137,8 @@ Func_31234: ; 0x31234
 	bit 0, a
 	ret z
 	callba ClearAllRedIndicators
-	callba LoadSlotCaveCoverGraphics_RedField
-	callba LoadMapBillboardTileData
+	callba QueueSlotCaveCoverGraphics_RedField
+	callba QueueMapBillboardTileData
 	ret
 
 ChooseNextMap_RedField: ; 0x31282
@@ -264,7 +264,7 @@ Func_31326: ; 0x31326
 	ld [wIndicatorStates + 3], a
 	ld [wIndicatorStates + 4], a
 	ld a, $3
-	callba _LoadPsyduckOrPoliwagGraphics
+	callba _QueuePsyduckOrPoliwagGraphics
 	jr .asm_31382
 
 .asm_3134c
@@ -276,11 +276,11 @@ Func_31326: ; 0x31326
 	ld [wIndicatorStates + 2], a
 	ld [wIndicatorStates + 4], a
 	ld a, $1
-	callba _LoadPsyduckOrPoliwagGraphics
+	callba _QueuePsyduckOrPoliwagGraphics
 	ld a, $6
-	callba _LoadPsyduckOrPoliwagGraphics
+	callba _QueuePsyduckOrPoliwagGraphics
 	ld a, $7
-	callba LoadPsyduckOrPoliwagNumberGraphics
+	callba QueuePsyduckOrPoliwagNumberGraphics
 .asm_31382
 	ld a, [wCurrentStage]
 	bit 0, a
@@ -315,8 +315,8 @@ Func_313c3: ; 0x313c3
 	bit 0, a
 	ret z
 	callba Func_1c2cb
-	callba LoadSlotCaveCoverGraphics_BlueField
-	callba LoadMapBillboardTileData
+	callba QueueSlotCaveCoverGraphics_BlueField
+	callba QueueMapBillboardTileData
 	ret
 
 ChooseNextMap_BlueField: ; 0x3140b
@@ -504,8 +504,8 @@ UpdateMapMove_RedField: ; 0x3151f handle map move timer and fail when it expires
 	bit 0, a
 	jr z, .asm_31577 ;if on stage without flippers(the tops), jump
 	callba ClearAllRedIndicators ;clear indicators
-	callba LoadSlotCaveCoverGraphics_RedField
-	callba LoadMapBillboardTileData
+	callba QueueSlotCaveCoverGraphics_RedField
+	callba QueueMapBillboardTileData
 .asm_31577
 	callba StopTimer ;stop the timer
 	call FillBottomMessageBufferWithBlackTile
@@ -558,7 +558,7 @@ ResolveSucsessfulRedMapMove: ; 0x315d5
 	call PlaySong
 	rst AdvanceFrame
 	callba ChooseNextMap_RedField
-	callba LoadMapBillboardTileData
+	callba QueueMapBillboardTileData
 	lb de, $25, $25
 	call PlaySoundEffect
 	ld bc, ArrivedAtMapText
@@ -658,8 +658,8 @@ UpdateMapMove_BlueField: ; 0x3168c
 	bit 0, a
 	jr z, .asm_316ee
 	callba Func_1c2cb
-	callba LoadSlotCaveCoverGraphics_BlueField
-	callba LoadMapBillboardTileData
+	callba QueueSlotCaveCoverGraphics_BlueField
+	callba QueueMapBillboardTileData
 .asm_316ee
 	callba StopTimer
 	call FillBottomMessageBufferWithBlackTile
@@ -712,7 +712,7 @@ Func_3174c: ; 0x3174c
 	call PlaySong
 	rst AdvanceFrame
 	callba ChooseNextMap_BlueField
-	callba LoadMapBillboardTileData
+	callba QueueMapBillboardTileData
 	lb de, $25, $25
 	call PlaySoundEffect
 	ld bc, ArrivedAtMapText

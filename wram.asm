@@ -408,7 +408,7 @@ wBumperLightUpDuration:: ; 0xd4da
 	ds $1
 
 wWhichBumperGfx:: ; 0xd4db
-; Determines which bumper graphics will be loaded by LoadBumperGraphics_RedField and LoadBumperGraphics_BlueField
+; Determines which bumper graphics will be loaded by QueueBumperGraphics_RedField and QueueBumperGraphics_BlueField
 ; $0 = left bumper
 ; $1 = right bumper
 ; $FF = neither bumper

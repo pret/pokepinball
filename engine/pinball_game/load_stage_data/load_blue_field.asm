@@ -1,8 +1,8 @@
 _LoadStageDataBlueFieldTop: ; 0x1c165
-	call LoadPinballUpgradeTriggersGraphics_BlueField
+	call QueuePinballUpgradeTriggersGraphics_BlueField
 	call UpdateSpinnerChargeGraphics_BlueField
 	call LoadEvolutionTrinketGraphics_BlueField
-	call LoadSlotCaveCoverGraphics_BlueField
+	call QueueSlotCaveCoverGraphics_BlueField
 	callba LoadBallGraphics
 	ld a, $1
 	ld [wBlueStageForceFieldGfxNeedsLoading], a
@@ -13,17 +13,17 @@ _LoadStageDataBlueFieldTop: ; 0x1c165
 
 _LoadStageDataBlueFieldBottom: ; 0x1c191
 	call Func_1c1db
-	call LoadBillboardGraphics_BlueField
+	call QueueBillboardGraphics_BlueField
 	call Func_1c2cb
-	call LoadCAVELightsGraphics_BlueField
+	call QueueCAVELightsGraphics_BlueField
 	call LoadBillboardStatusBarGraphics_BlueField
 	call Func_1c305
 	call LoadEvolutionTrinketGraphics_BlueField
-	callba LoadAgainTextGraphics
+	callba QueueAgainTextGraphics
 	callba DrawBallSaverIcon
-	call LoadPsyduckOrPoliwagGraphics
-	call LoadBonusMultiplierRailingGraphics_BlueField
-	call LoadSlotCaveCoverGraphics_BlueField
+	call QueuePsyduckOrPoliwagGraphics
+	call QueueBonusMultiplierRailingGraphics_BlueField
+	call QueueSlotCaveCoverGraphics_BlueField
 	callba LoadBallGraphics
 	callba LoadTimerGraphics
 	call Func_1c203
@@ -61,18 +61,18 @@ Func_1c203: ; 0x1c203
 	ld [wd4c7], a
 	ret
 
-LoadBonusMultiplierRailingGraphics_BlueField: ; 0x1c21e
+QueueBonusMultiplierRailingGraphics_BlueField: ; 0x1c21e
 	ld a, $ff
 	ld [wd60e], a
 	ld [wd60f], a
 	ld a, [wBonusMultiplierTensDigit]
-	call _LoadBonusMultiplierRailingGraphics_BlueField
+	call _QueueBonusMultiplierRailingGraphics_BlueField
 	ld a, [wBonusMultiplierOnesDigit]
 	add $14
-	call _LoadBonusMultiplierRailingGraphics_BlueField
+	call _QueueBonusMultiplierRailingGraphics_BlueField
 	ret
 
-LoadPsyduckOrPoliwagGraphics: ; 0x1c235
+QueuePsyduckOrPoliwagGraphics: ; 0x1c235
 	ld a, [wLeftMapMovePoliwagAnimationCounter]
 	and a
 	jr z, .asm_1c249
@@ -86,9 +86,9 @@ LoadPsyduckOrPoliwagGraphics: ; 0x1c235
 .asm_1c249
 	xor a
 .asm_1c24a
-	call _LoadPsyduckOrPoliwagGraphics
+	call _QueuePsyduckOrPoliwagGraphics
 	ld a, [wLeftMapMoveCounter]
-	call LoadPsyduckOrPoliwagNumberGraphics
+	call QueuePsyduckOrPoliwagNumberGraphics
 	ldh a, [hGameBoyColorFlag]
 	and a
 	jr z, .asm_1c267
@@ -106,7 +106,7 @@ LoadPsyduckOrPoliwagGraphics: ; 0x1c235
 .asm_1c267
 	ld a, $8
 .asm_1c269
-	call LoadPsyduckOrPoliwagNumberGraphics
+	call QueuePsyduckOrPoliwagNumberGraphics
 	ld a, [wRightMapMovePsyduckFrame]
 	and a
 	jr z, .asm_1c295
@@ -134,10 +134,10 @@ LoadPsyduckOrPoliwagGraphics: ; 0x1c235
 .asm_1c295
 	ld a, $2
 .asm_1c297
-	call _LoadPsyduckOrPoliwagGraphics
+	call _QueuePsyduckOrPoliwagGraphics
 	ld a, [wRightMapMoveCounter]
 	add $4
-	call LoadPsyduckOrPoliwagNumberGraphics
+	call QueuePsyduckOrPoliwagNumberGraphics
 	ldh a, [hGameBoyColorFlag]
 	and a
 	jr z, .asm_1c2b7
@@ -155,15 +155,15 @@ LoadPsyduckOrPoliwagGraphics: ; 0x1c235
 .asm_1c2b7
 	ld a, $9
 .asm_1c2b9
-	call LoadPsyduckOrPoliwagNumberGraphics
+	call QueuePsyduckOrPoliwagNumberGraphics
 	ret
 
 .asm_1c2bd
 	ld a, $6
-	call _LoadPsyduckOrPoliwagGraphics
+	call _QueuePsyduckOrPoliwagGraphics
 	ld a, [wRightMapMoveCounter]
 	add $4
-	call LoadPsyduckOrPoliwagNumberGraphics
+	call QueuePsyduckOrPoliwagNumberGraphics
 	ret
 
 Func_1c2cb: ; 0x1c2cb
@@ -177,7 +177,7 @@ Func_1c2cb: ; 0x1c2cb
 	add hl, bc
 	ld a, [hl]
 	res 7, a
-	call LoadArrowIndicatorGraphics_BlueStage
+	call QueueArrowIndicatorGraphics_BlueStage
 	pop bc
 	inc c
 	ld a, c
@@ -198,7 +198,7 @@ Func_1c2cb: ; 0x1c2cb
 	ld d, a
 	pop af
 	add d
-	call LoadArrowIndicatorGraphics_BlueStage
+	call QueueArrowIndicatorGraphics_BlueStage
 	pop bc
 	inc c
 	ld a, c
@@ -373,7 +373,7 @@ LoadBillboardStatusBarGraphics_BlueField: ; 0x1c43c
 
 .asm_1c458
 	ld a, [wPreviousNumPokeballs]
-	call LoadPokeballsGraphics_BlueField
+	call QueuePokeballsGraphics_BlueField
 	ld a, BANK(CaughtPokeballGfx)
 	ld hl, CaughtPokeballGfx
 	ld de, vTilesSH tile $2e
@@ -428,7 +428,7 @@ Func_1c491: ; 0x1c491
 	pop bc
 	ret
 
-LoadBillboardGraphics_BlueField: ; 0x1c4b6
+QueueBillboardGraphics_BlueField: ; 0x1c4b6
 	ld a, [wInSpecialMode]
 	and a
 	jr nz, .asm_1c4f0
@@ -437,7 +437,7 @@ LoadBillboardGraphics_BlueField: ; 0x1c4b6
 	jr z, .asm_1c4d2
 	ld a, [wNextBonusStage]
 	add $15
-	callba LoadBillboardTileData
+	callba QueueBillboardTileData
 	ret
 
 .asm_1c4d2
@@ -445,11 +445,11 @@ LoadBillboardGraphics_BlueField: ; 0x1c4b6
 	and a
 	jr z, .asm_1c4e5
 	ld a, $1a
-	callba LoadBillboardTileData
+	callba QueueBillboardTileData
 	ret
 
 .asm_1c4e5
-	callba LoadMapBillboardTileData
+	callba QueueMapBillboardTileData
 	ret
 
 .asm_1c4f0
@@ -459,7 +459,7 @@ LoadBillboardGraphics_BlueField: ; 0x1c4b6
 	ld a, [wSpecialModeState]
 	cp $3
 	jr nz, .asm_1c508
-	callba LoadMapBillboardTileData
+	callba QueueMapBillboardTileData
 	ret
 
 .asm_1c508
@@ -470,5 +470,5 @@ LoadBillboardGraphics_BlueField: ; 0x1c4b6
 	ld a, [wMapMoveDirection]
 	add $12
 .asm_1c515
-	callba LoadBillboardTileData
+	callba QueueBillboardTileData
 	ret

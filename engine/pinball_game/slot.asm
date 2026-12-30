@@ -483,12 +483,12 @@ Func_f154: ; 0xf154
 	ld a, [wCurrentStage]
 	call CallInFollowingTable
 CallTable_f15a: ; 0xf15a
-	padded_dab _LoadBonusMultiplierRailingGraphics_RedField
-	padded_dab _LoadBonusMultiplierRailingGraphics_RedField
-	padded_dab _LoadBonusMultiplierRailingGraphics_RedField
-	padded_dab _LoadBonusMultiplierRailingGraphics_RedField
-	padded_dab _LoadBonusMultiplierRailingGraphics_BlueField
-	padded_dab _LoadBonusMultiplierRailingGraphics_BlueField
+	padded_dab _QueueBonusMultiplierRailingGraphics_RedField
+	padded_dab _QueueBonusMultiplierRailingGraphics_RedField
+	padded_dab _QueueBonusMultiplierRailingGraphics_RedField
+	padded_dab _QueueBonusMultiplierRailingGraphics_RedField
+	padded_dab _QueueBonusMultiplierRailingGraphics_BlueField
+	padded_dab _QueueBonusMultiplierRailingGraphics_BlueField
 
 SlotRewardGoToBonusStage: ; 0xf172
 	ld a, $1

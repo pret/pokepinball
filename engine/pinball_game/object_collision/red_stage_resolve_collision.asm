@@ -145,8 +145,8 @@ UpdateAgainText: ; 0x14733
 	ret z
 	; fall through
 
-LoadAgainTextGraphics: ; 0x14746
-; Loads the graphics that show whether or not the player has an Extra Ball.
+QueueAgainTextGraphics: ; 0x14746
+; Queues the graphics that show whether or not the player has an Extra Ball.
 	ld c, $0
 	ld a, [wExtraBalls]
 	and a
@@ -254,10 +254,10 @@ ResolveDiglettCollision: ; 0x147aa
 	ld a, $6b
 	ld [wStageCollisionMap + $110], a
 	ld a, $5
-	call _LoadDiglettGraphics
+	call _QueueDiglettGraphics
 	ld a, [wRightMapMoveCounter]
 	add $4
-	call LoadDiglettNumberGraphics
+	call QueueDiglettNumberGraphics
 	ld a, SPECIAL_COLLISION_RIGHT_DIGLETT
 	callba CheckSpecialModeColision
 	ld a, [wRightMapMoveCounter]
@@ -271,9 +271,9 @@ ResolveDiglettCollision: ; 0x147aa
 	ld a, $67
 	ld [wStageCollisionMap + $103], a
 	ld a, $2
-	call _LoadDiglettGraphics
+	call _QueueDiglettGraphics
 	ld a, [wLeftMapMoveCounter]
-	call LoadDiglettNumberGraphics
+	call QueueDiglettNumberGraphics
 	ld a, SPECIAL_COLLISION_LEFT_DIGLETT
 	callba CheckSpecialModeColision
 	ld a, [wLeftMapMoveCounter]
@@ -294,7 +294,7 @@ ResolveDiglettCollision: ; 0x147aa
 	sub $3
 	jr nz, .asm_1484d
 	ld [wLeftMapMoveCounter], a
-	call LoadDiglettNumberGraphics
+	call QueueDiglettNumberGraphics
 .asm_1484d
 	ld a, $64
 	ld [wStageCollisionMap + $e3], a
@@ -312,7 +312,7 @@ ResolveDiglettCollision: ; 0x147aa
 	jr nz, .asm_14872
 	ld [wRightMapMoveCounter], a
 	add $4
-	call LoadDiglettNumberGraphics
+	call QueueDiglettNumberGraphics
 .asm_14872
 	ld a, $68
 	ld [wStageCollisionMap + $f0], a
@@ -347,7 +347,7 @@ UpdateMapMoveCounters_RedFieldBottom: ; 0x14880
 	jr z, .checkRightMapMoveCounter
 	dec a
 	ld [wLeftMapMoveCounter], a
-	call LoadDiglettNumberGraphics
+	call QueueDiglettNumberGraphics
 .checkRightMapMoveCounter
 	ld hl, wRightMapMoveCounterFramesUntilDecrease
 	dec [hl]
@@ -371,7 +371,7 @@ UpdateMapMoveCounters_RedFieldBottom: ; 0x14880
 	dec a
 	ld [wRightMapMoveCounter], a
 	add $4
-	call LoadDiglettNumberGraphics
+	call QueueDiglettNumberGraphics
 .done
 	ret
 
@@ -489,7 +489,7 @@ UpdateDiglettAnimations: ; 0x14990
 	ld a, [wLeftMapMoveDiglettFrame]
 	xor $1
 	ld [wLeftMapMoveDiglettFrame], a
-	call _LoadDiglettGraphics
+	call _QueueDiglettGraphics
 .asm_149b6
 	ld a, [wRightDiglettAnimationController]
 	and a
@@ -511,7 +511,7 @@ UpdateDiglettAnimations: ; 0x14990
 	ld [wRightMapMoveDiglettFrame], a
 	add $3
 	; fall through
-_LoadDiglettGraphics: ; 0x149d9
+_QueueDiglettGraphics: ; 0x149d9
 	sla a
 	ld c, a
 	ld b, $0
@@ -531,7 +531,7 @@ _LoadDiglettGraphics: ; 0x149d9
 	call QueueGraphicsToLoad
 	ret
 
-LoadDiglettNumberGraphics: ; 0x149f5
+QueueDiglettNumberGraphics: ; 0x149f5
 	sla a
 	ld c, a
 	ld b, $0
@@ -769,7 +769,7 @@ ResolveCAVELightCollision_RedField: ; 0x151cb
 	and [hl]
 	inc hl
 	and [hl]
-	jr z, LoadCAVELightsGraphics_RedField
+	jr z, QueueCAVELightsGraphics_RedField
 	ld a, $1
 	ld [wCAVELightsBlinking], a
 	ld a, $80
@@ -780,28 +780,28 @@ ResolveCAVELightCollision_RedField: ; 0x151cb
 	call PlaySoundEffect
 	ld hl, wNumCAVECompletions
 	call Increment_Max100
-	jr LoadCAVELightsGraphics_RedField
+	jr QueueCAVELightsGraphics_RedField
 
 .asm_15229
 	call UpdateCAVELightsBlinking_RedField
 	ret z
 	; fall through
 
-LoadCAVELightsGraphics_RedField: ; 0x1522d
-; Loads the graphics for each of the 4 CAVE lights, depending on what their current toggled state is.
+QueueCAVELightsGraphics_RedField: ; 0x1522d
+; Queues the graphics for each of the 4 CAVE lights, depending on what their current toggled state is.
 	ld hl, wCAVELightStates + 3
 	ld b, $4
 .loop
 	ld a, [hld]
 	push hl
-	call LoadCAVELightGraphics_RedField
+	call QueueCAVELightGraphics_RedField
 	pop hl
 	dec b
 	jr nz, .loop
 	ret
 
-LoadCAVELightGraphics_RedField: ; 0x1523c
-; Loads a graphics for single CAVE light.
+QueueCAVELightGraphics_RedField: ; 0x1523c
+; Queues a graphics for single CAVE light.
 ; Input: a = toggle state for CAVE light
 	and a
 	jr z, .toggledOff
@@ -958,7 +958,7 @@ ResolveBallUpgradeTriggersCollision_RedField: ; 0x1535d
 	jr nz, .allTriggersOn
 	lb de, $00, $09
 	call PlaySoundEffect
-	jp LoadPinballUpgradeTriggersGraphics_RedField
+	jp QueuePinballUpgradeTriggersGraphics_RedField
 
 .allTriggersOn
 	ld a, $1
@@ -1014,14 +1014,14 @@ ResolveBallUpgradeTriggersCollision_RedField: ; 0x1535d
 	call LoadScrollingText
 .done
 	call TransitionPinballUpgrade
-	jr LoadPinballUpgradeTriggersGraphics_RedField
+	jr QueuePinballUpgradeTriggersGraphics_RedField
 
 .updatePinballUpgradeTriggersAnimation
 	call UpdatePinballUpgradeBlinkingAnimation_RedField
 	ret z
 
-LoadPinballUpgradeTriggersGraphics_RedField:
-; Loads the on or off graphics for each of the 3 pinball upgrade trigger dots, depending on their current toggle state.
+QueuePinballUpgradeTriggersGraphics_RedField:
+; Queues the on or off graphics for each of the 3 pinball upgrade trigger dots, depending on their current toggle state.
 	ld a, [wStageCollisionState]
 	bit 0, a
 	ret z
@@ -1030,14 +1030,14 @@ LoadPinballUpgradeTriggersGraphics_RedField:
 .loop
 	ld a, [hld]
 	push hl
-	call LoadPinballUpgradeTriggerGraphics_RedField
+	call QueuePinballUpgradeTriggerGraphics_RedField
 	pop hl
 	dec b
 	jr nz, .loop
 	ret
 
-LoadPinballUpgradeTriggerGraphics_RedField: ; 0x15465
-; Loads the on or off graphics for one of the 3 pinball upgrade trigger dots, depending on its current toggle state.
+QueuePinballUpgradeTriggerGraphics_RedField: ; 0x15465
+; Queues the on or off graphics for one of the 3 pinball upgrade trigger dots, depending on its current toggle state.
 ; Input: a = toggle state
 	and a
 	jr z, .toggledOff
@@ -1076,7 +1076,7 @@ LoadPinballUpgradeTriggerGraphics_RedField: ; 0x15465
 	pop bc
 	ret
 
-LoadDisabledPinballUpgradeTriggerGraphics_RedField: ; 0x15499
+QueueDisabledPinballUpgradeTriggerGraphics_RedField: ; 0x15499
 	ldh a, [hGameBoyColorFlag]
 	and a
 	ret nz
@@ -1084,7 +1084,7 @@ LoadDisabledPinballUpgradeTriggerGraphics_RedField: ; 0x15499
 .loop
 	push hl
 	xor a
-	call LoadPinballUpgradeTriggerGraphics_RedField
+	call QueuePinballUpgradeTriggerGraphics_RedField
 	pop hl
 	dec b
 	jr nz, .loop
@@ -1317,7 +1317,7 @@ HandleSecondaryLeftAlleyTrigger_RedField: ; 0x1587c
 	or $6
 	ld [wStageCollisionState], a
 	callba LoadStageCollisionAttributes
-	call LoadFieldStructureGraphics_RedField
+	call QueueFieldStructureGraphics_RedField
 	ret
 
 HandleThirdLeftAlleyTrigger_RedField: ; 0x158c0
@@ -1347,7 +1347,7 @@ HandleThirdLeftAlleyTrigger_RedField: ; 0x158c0
 	or $6
 	ld [wStageCollisionState], a
 	callba LoadStageCollisionAttributes
-	call LoadFieldStructureGraphics_RedField
+	call QueueFieldStructureGraphics_RedField
 	ret
 
 HandleSecondaryStaryuAlleyTrigger_RedField: ; 0x15904
@@ -1467,13 +1467,13 @@ UpdateFieldStructures_RedField: ; 0x159c9
 	; setting 7th bit of [wStageCollisionStateBitsToSet] to 1 will cause this method to be skipped, or in this case 0xff, but only the 7th bit matters
 	ld [wRedStageStructureBackup], a
 	callba LoadStageCollisionAttributes
-	call LoadFieldStructureGraphics_RedField
+	call QueueFieldStructureGraphics_RedField
 	ld a, $1
 	ld [wd580], a
 	call LoadTimerGraphics
 	ret
 
-LoadFieldStructureGraphics_RedField: ; 0x159f4
+QueueFieldStructureGraphics_RedField: ; 0x159f4
 ; Based on the current stage collision state, load the proper graphics.
 ; Things that change on the Red field are Ditto, the lightning bolt guard rail, and the roof over the 3 Voltorbs.
 	ldh a, [hLCDC]
@@ -1655,7 +1655,7 @@ LightUpBumper_RedField: ; 0x15fa6
 	ld [wWhichBumperGfx], a
 	sla a
 	inc a
-	jr LoadBumperGraphics_RedField
+	jr QueueBumperGraphics_RedField
 
 LoadBumpersGraphics_RedField: ; 0x15fb8
 	ld a, [wWhichBumperGfx]
@@ -1664,7 +1664,7 @@ LoadBumpersGraphics_RedField: ; 0x15fb8
 	sla a
 	; fall through
 
-LoadBumperGraphics_RedField: ; 0x15fc0
+QueueBumperGraphics_RedField: ; 0x15fc0
 	sla a
 	ld c, a
 	ld b, $0
@@ -2023,7 +2023,7 @@ ResolveSlotCollision_RedField: ; 0x16279
 .asm_16330
 	and a
 	ret nz
-	call LoadSlotCaveCoverGraphics_RedField
+	call QueueSlotCaveCoverGraphics_RedField
 	ld a, [wCatchEmOrEvolutionSlotRewardActive]
 	cp CATCHEM_MODE_SLOT_REWARD
 	ret nz
@@ -2136,8 +2136,8 @@ BonusStages_RedField:
 	db STAGE_DIGLETT_BONUS
 	db STAGE_SEEL_BONUS
 
-LoadSlotCaveCoverGraphics_RedField: ; 0x16425
-; Loads the graphics for the circular slot cave area.
+QueueSlotCaveCoverGraphics_RedField: ; 0x16425
+; Queues the graphics for the circular slot cave area.
 ; It looks like a cover that opens and closes.
 	ld a, [wCurrentStage]
 	and $1
@@ -2191,7 +2191,7 @@ OpenSlotCave_RedField: ; 0x164e3
 .asm_16506
 	ld hl, wCurrentStage
 	bit 0, [hl]
-	callba nz, LoadBillboardTileData
+	callba nz, QueueBillboardTileData
 	ld a, [wSlotIsOpen]
 	and a
 	ret nz
@@ -2201,7 +2201,7 @@ OpenSlotCave_RedField: ; 0x164e3
 	ld [wIndicatorStates + 4], a
 	ld a, [wCurrentStage]
 	bit 0, a
-	call nz, LoadSlotCaveCoverGraphics_RedField
+	call nz, QueueSlotCaveCoverGraphics_RedField
 	ret
 
 ResolveRedStagePinballLaunchCollision: ; 0x1652d
@@ -2293,7 +2293,7 @@ ChooseInitialMap_RedField: ; 0x1658f
 
 .ballStartKeyPressed
 	pop bc
-	callba LoadMapBillboardTileData
+	callba QueueMapBillboardTileData
 	ld bc, StartFromMapText
 	callba LoadScrollingMapNameText
 	ld a, [wCurrentMap]
@@ -2512,7 +2512,7 @@ ResolveStaryuCollision_Top: ; 0x16781
 	ld [wd502], a
 	ld a, $14
 	ld [wd503], a
-	call LoadStaryuGraphics_Top
+	call QueueStaryuGraphics_Top
 	ld a, SPECIAL_COLLISION_STARYU
 	callba CheckSpecialModeColision
 	ret
@@ -2528,7 +2528,7 @@ ResolveStaryuCollision_Top: ; 0x16781
 	ld a, [wd502]
 	res 1, a
 	ld [wd502], a
-	call LoadStaryuGraphics_Top
+	call QueueStaryuGraphics_Top
 	ld a, [wd502]
 	and $1
 	ld c, a
@@ -2537,13 +2537,13 @@ ResolveStaryuCollision_Top: ; 0x16781
 	or c
 	ld [wStageCollisionState], a
 	callba LoadStageCollisionAttributes
-	call LoadFieldStructureGraphics_RedField
+	call QueueFieldStructureGraphics_RedField
 	lb de, $00, $07
 	call PlaySoundEffect
 	ld a, [wStageCollisionState]
 	bit 0, a
-	jp nz, LoadPinballUpgradeTriggersGraphics_RedField
-	jp LoadDisabledPinballUpgradeTriggerGraphics_RedField
+	jp nz, QueuePinballUpgradeTriggersGraphics_RedField
+	jp QueueDisabledPinballUpgradeTriggerGraphics_RedField
 
 ResolveStaryuCollision_Bottom: ; 0x167ff
 	ld a, [wStaryuCollision]
@@ -2561,7 +2561,7 @@ ResolveStaryuCollision_Bottom: ; 0x167ff
 	ld [wd502], a
 	ld a, $14
 	ld [wd503], a
-	call LoadStaryuGraphics_Bottom
+	call QueueStaryuGraphics_Bottom
 	ld a, SPECIAL_COLLISION_STARYU
 	callba CheckSpecialModeColision
 	ret
@@ -2585,7 +2585,7 @@ ResolveStaryuCollision_Bottom: ; 0x167ff
 	call PlaySoundEffect
 	ret
 
-LoadStaryuGraphics_Top: ; 0x16859
+QueueStaryuGraphics_Top: ; 0x16859
 	ld a, [wd502]
 	sla a
 	ld c, a
@@ -2606,7 +2606,7 @@ LoadStaryuGraphics_Top: ; 0x16859
 	call QueueGraphicsToLoad
 	ret
 
-LoadStaryuGraphics_Bottom: ; 0x16878
+QueueStaryuGraphics_Bottom: ; 0x16878
 	ld a, [wd502]
 	and $1
 	sla a
@@ -2649,7 +2649,7 @@ UpdateArrowIndicators_RedField: ; 0x169a6
 	jr z, .asm_169c2
 	inc a
 .asm_169c2
-	call LoadArrowIndicatorGraphics_RedField
+	call QueueArrowIndicatorGraphics_RedField
 .asm_169c5
 	pop bc
 	inc c
@@ -2658,7 +2658,7 @@ UpdateArrowIndicators_RedField: ; 0x169a6
 	jr nz, .loop
 	ret
 
-LoadArrowIndicatorGraphics_RedField: ; 0x169cd
+QueueArrowIndicatorGraphics_RedField: ; 0x169cd
 	push af
 	sla c ;double offset
 	ld hl, TileDataPointers_169ed
@@ -2746,10 +2746,10 @@ ResolveRedStageBonusMultiplierCollision: ; 016d9d
 	ld bc, TenPoints
 	callba AddBigBCD6FromQueueWithBallMultiplier
 	ld a, [wBonusMultiplierTensDigit]
-	call _LoadBonusMultiplierRailingGraphics_RedField
+	call _QueueBonusMultiplierRailingGraphics_RedField
 	ld a, [wBonusMultiplierOnesDigit]
 	add $14
-	call _LoadBonusMultiplierRailingGraphics_RedField
+	call _QueueBonusMultiplierRailingGraphics_RedField
 	ret
 
 UpdateBonusMultiplierRailing_RedField: ; 0x16e51
@@ -2777,10 +2777,10 @@ UpdateBonusMultiplierRailing_RedField: ; 0x16e51
 	ld a, [wCurBonusMultiplier]
 	call GetBCDForNextBonusMultiplier_RedField
 	ld a, [wBonusMultiplierTensDigit]
-	call _LoadBonusMultiplierRailingGraphics_RedField
+	call _QueueBonusMultiplierRailingGraphics_RedField
 	ld a, [wBonusMultiplierOnesDigit]
 	add $14
-	call _LoadBonusMultiplierRailingGraphics_RedField
+	call _QueueBonusMultiplierRailingGraphics_RedField
 	ret
 
 .asm_16e8f
@@ -2801,14 +2801,14 @@ UpdateBonusMultiplierRailing_RedField: ; 0x16e51
 	ld a, [wBonusMultiplierTensDigit]
 	res 7, a
 	ld [wBonusMultiplierTensDigit], a
-	call _LoadBonusMultiplierRailingGraphics_RedField
+	call _QueueBonusMultiplierRailingGraphics_RedField
 	jr .asm_16ec1
 
 .asm_16eb6
 	ld a, [wBonusMultiplierTensDigit]
 	set 7, a
 	ld [wBonusMultiplierTensDigit], a
-	call _LoadBonusMultiplierRailingGraphics_RedField
+	call _QueueBonusMultiplierRailingGraphics_RedField
 .asm_16ec1
 	ld a, [wd611]
 	cp $2
@@ -2828,7 +2828,7 @@ UpdateBonusMultiplierRailing_RedField: ; 0x16e51
 	res 7, a
 	ld [wBonusMultiplierOnesDigit], a
 	add $14
-	call _LoadBonusMultiplierRailingGraphics_RedField
+	call _QueueBonusMultiplierRailingGraphics_RedField
 	ret
 
 .asm_16ee7
@@ -2836,7 +2836,7 @@ UpdateBonusMultiplierRailing_RedField: ; 0x16e51
 	set 7, a
 	ld [wBonusMultiplierOnesDigit], a
 	add $14
-	call _LoadBonusMultiplierRailingGraphics_RedField
+	call _QueueBonusMultiplierRailingGraphics_RedField
 	ret
 
 ShowBonusMultiplierMessage_RedField: ; 0x16ef5
@@ -2866,21 +2866,21 @@ ShowBonusMultiplierMessage_RedField: ; 0x16ef5
 	ld [hl], a
 	ret
 
-_LoadBonusMultiplierRailingGraphics_RedField: ; 0x16f28
+_QueueBonusMultiplierRailingGraphics_RedField: ; 0x16f28
 	push af
 	ldh a, [hGameBoyColorFlag]
 	and a
 	jr nz, .gameboyColor
 	pop af
-	call LoadBonusMultiplierRailingGraphics_RedField_Gameboy
+	call QueueBonusMultiplierRailingGraphics_RedField_Gameboy
 	ret
 
 .gameboyColor
 	pop af
-	call LoadBonusMultiplierRailingGraphics_RedField_GameboyColor
+	call QueueBonusMultiplierRailingGraphics_RedField_GameboyColor
 	ret
 
-LoadBonusMultiplierRailingGraphics_RedField_Gameboy: ; 0x16f38
+QueueBonusMultiplierRailingGraphics_RedField_Gameboy: ; 0x16f38
 	push af
 	res 7, a
 	ld hl, wd60e
@@ -2923,7 +2923,7 @@ LoadBonusMultiplierRailingGraphics_RedField_Gameboy: ; 0x16f38
 	call QueueGraphicsToLoad
 	ret
 
-LoadBonusMultiplierRailingGraphics_RedField_GameboyColor: ; 0x16f7b
+QueueBonusMultiplierRailingGraphics_RedField_GameboyColor: ; 0x16f7b
 	bit 7, a
 	jr z, .asm_16f83
 	res 7, a
@@ -2992,8 +2992,8 @@ UpdatePokeballs_RedField: ; 0x174d0
 	ret nc
 	; fall through
 
-LoadPokeballsGraphics_RedField: ; 0x174d4
-; Loads the graphics for the list of pokeballs underneath the billboard picture.
+QueuePokeballsGraphics_RedField: ; 0x174d4
+; Queues the graphics for the list of pokeballs underneath the billboard picture.
 	sla a
 	ld c, a
 	ld b, $0

@@ -169,7 +169,7 @@ ProgressEvolution: ; 0x20c76
 	ld bc, $0008
 	call Func_7dc
 .asm_20d25
-	callba LoadSlotCaveCoverGraphics_BlueField
+	callba QueueSlotCaveCoverGraphics_BlueField
 	ret
 
 CompleteEvolutionMode_BlueField: ; 0x20d30
@@ -252,7 +252,7 @@ CheckIfEvolutionModeTimerExpired_BlueField: ; 0x20da0
 	bit 0, a
 	jr z, .asm_20e1a
 	callba Func_1c2cb
-	callba LoadSlotCaveCoverGraphics_BlueField
+	callba QueueSlotCaveCoverGraphics_BlueField
 .asm_20e1a
 	callba StopTimer
 	call FillBottomMessageBufferWithBlackTile

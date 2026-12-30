@@ -142,7 +142,7 @@ ChooseInitialMap_BlueField: ; 0x1c839
 
 .ballStartKeyPressed
 	pop bc
-	callba LoadMapBillboardTileData
+	callba QueueMapBillboardTileData
 	ld bc, StartFromMapText
 	callba LoadScrollingMapNameText
 	ld a, [wCurrentMap]
@@ -553,7 +553,7 @@ LightUpBumper_BlueField: ; 0x1ce60
 	ld [wWhichBumperGfx], a
 	sla a
 	inc a
-	jr LoadBumperGraphics_BlueField
+	jr QueueBumperGraphics_BlueField
 
 LoadBumpersGraphics_BlueField: ; 1ce72
 	ld a, [wWhichBumperGfx]
@@ -562,7 +562,7 @@ LoadBumpersGraphics_BlueField: ; 1ce72
 	sla a
 	; fall through
 
-LoadBumperGraphics_BlueField: ; 0x1ce7a
+QueueBumperGraphics_BlueField: ; 0x1ce7a
 	sla a
 	ld c, a
 	ld b, $0
@@ -1172,7 +1172,7 @@ ResolveBonusMultiplierCollision_BlueField: ; 0x1d438
 .asm_1d45c
 	ld a, $29
 .asm_1d45e
-	call _LoadBonusMultiplierRailingGraphics_BlueField
+	call _QueueBonusMultiplierRailingGraphics_BlueField
 	ld a, $3c
 	ld [wBonusMultiplierRailingEndLightDuration], a
 	ld a, SPECIAL_COLLISION_LEFT_BONUS_MULTIPLIER
@@ -1199,7 +1199,7 @@ ResolveBonusMultiplierCollision_BlueField: ; 0x1d438
 .asm_1d497
 	ld a, $2b
 .asm_1d499
-	call _LoadBonusMultiplierRailingGraphics_BlueField
+	call _QueueBonusMultiplierRailingGraphics_BlueField
 	ld a, $1e
 	ld [wBonusMultiplierRailingEndLightDuration], a
 	ld a, SPECIAL_COLLISION_RIGHT_BONUS_MULTIPLIER
@@ -1238,10 +1238,10 @@ asm_1d4fa: ; 0x1d4fa
 	ld bc, TenPoints
 	callba AddBigBCD6FromQueueWithBallMultiplier
 	ld a, [wBonusMultiplierTensDigit]
-	call _LoadBonusMultiplierRailingGraphics_BlueField
+	call _QueueBonusMultiplierRailingGraphics_BlueField
 	ld a, [wBonusMultiplierOnesDigit]
 	add $14
-	call _LoadBonusMultiplierRailingGraphics_BlueField
+	call _QueueBonusMultiplierRailingGraphics_BlueField
 	ld a, 60
 	ld [wBonusMultiplierRailingEndLightDuration], a
 	ret
@@ -1271,10 +1271,10 @@ UpdateBonusMultiplierRailing_BlueField: ; 0x1d51b
 	ld a, [wCurBonusMultiplier]
 	call GetBCDForNextBonusMultiplier_BlueField
 	ld a, [wBonusMultiplierTensDigit]
-	call _LoadBonusMultiplierRailingGraphics_BlueField
+	call _QueueBonusMultiplierRailingGraphics_BlueField
 	ld a, [wBonusMultiplierOnesDigit]
 	add $14
-	call _LoadBonusMultiplierRailingGraphics_BlueField
+	call _QueueBonusMultiplierRailingGraphics_BlueField
 	ret
 
 .asm_1d559
@@ -1295,14 +1295,14 @@ UpdateBonusMultiplierRailing_BlueField: ; 0x1d51b
 	ld a, [wBonusMultiplierTensDigit]
 	res 7, a
 	ld [wBonusMultiplierTensDigit], a
-	call _LoadBonusMultiplierRailingGraphics_BlueField
+	call _QueueBonusMultiplierRailingGraphics_BlueField
 	jr .asm_1d58b
 
 .asm_1d580
 	ld a, [wBonusMultiplierTensDigit]
 	set 7, a
 	ld [wBonusMultiplierTensDigit], a
-	call _LoadBonusMultiplierRailingGraphics_BlueField
+	call _QueueBonusMultiplierRailingGraphics_BlueField
 .asm_1d58b
 	ld a, [wd611]
 	cp $2
@@ -1322,7 +1322,7 @@ UpdateBonusMultiplierRailing_BlueField: ; 0x1d51b
 	res 7, a
 	ld [wBonusMultiplierOnesDigit], a
 	add $14
-	call _LoadBonusMultiplierRailingGraphics_BlueField
+	call _QueueBonusMultiplierRailingGraphics_BlueField
 	ret
 
 .asm_1d5b1
@@ -1330,7 +1330,7 @@ UpdateBonusMultiplierRailing_BlueField: ; 0x1d51b
 	set 7, a
 	ld [wBonusMultiplierOnesDigit], a
 	add $14
-	call _LoadBonusMultiplierRailingGraphics_BlueField
+	call _QueueBonusMultiplierRailingGraphics_BlueField
 	ret
 
 ShowBonusMultiplierMessage_BlueField: ; 0x1d5bf
@@ -1360,21 +1360,21 @@ ShowBonusMultiplierMessage_BlueField: ; 0x1d5bf
 	ld [hl], a
 	ret
 
-_LoadBonusMultiplierRailingGraphics_BlueField: ; 0x1d5f2
+_QueueBonusMultiplierRailingGraphics_BlueField: ; 0x1d5f2
 	push af
 	ldh a, [hGameBoyColorFlag]
 	and a
 	jr nz, .gameboyColor
 	pop af
-	call LoadBonusMultiplierRailingGraphics_BlueField_Gameboy
+	call QueueBonusMultiplierRailingGraphics_BlueField_Gameboy
 	ret
 
 .gameboyColor
 	pop af
-	call LoadBonusMultiplierRailingGraphics_BlueField_GameboyColor
+	call QueueBonusMultiplierRailingGraphics_BlueField_GameboyColor
 	ret
 
-LoadBonusMultiplierRailingGraphics_BlueField_Gameboy: ; 0x1d602
+QueueBonusMultiplierRailingGraphics_BlueField_Gameboy: ; 0x1d602
 	push af
 	res 7, a
 	ld hl, wd60e
@@ -1417,7 +1417,7 @@ LoadBonusMultiplierRailingGraphics_BlueField_Gameboy: ; 0x1d602
 	call QueueGraphicsToLoad
 	ret
 
-LoadBonusMultiplierRailingGraphics_BlueField_GameboyColor: ; 0x1d645
+QueueBonusMultiplierRailingGraphics_BlueField_GameboyColor: ; 0x1d645
 	bit 7, a
 	jr z, .asm_1d64d
 	res 7, a
@@ -1489,16 +1489,16 @@ UpdateBonusMultiplierRailingLight: ; 0x1d692
 	and a
 	jr nz, .gameboy
 	ld a, $1e
-	call _LoadBonusMultiplierRailingGraphics_BlueField
+	call _QueueBonusMultiplierRailingGraphics_BlueField
 	ld a, $20
-	call _LoadBonusMultiplierRailingGraphics_BlueField
+	call _QueueBonusMultiplierRailingGraphics_BlueField
 	ret
 
 .gameboy
 	ld a, $2a
-	call _LoadBonusMultiplierRailingGraphics_BlueField
+	call _QueueBonusMultiplierRailingGraphics_BlueField
 	ld a, $28
-	call _LoadBonusMultiplierRailingGraphics_BlueField
+	call _QueueBonusMultiplierRailingGraphics_BlueField
 	ret
 
 INCLUDE "data/queued_tiledata/blue_field/bonus_multiplier_railings.asm"
@@ -1533,9 +1533,9 @@ ResolvePsyduckPoliwagCollision: ; 0x1dbd2
 	ld [wStageCollisionMap + $103], a
 .skipCollisionMapChange
 	ld a, $1
-	call _LoadPsyduckOrPoliwagGraphics
+	call _QueuePsyduckOrPoliwagGraphics
 	ld a, [wLeftMapMoveCounter]
-	call LoadPsyduckOrPoliwagNumberGraphics
+	call QueuePsyduckOrPoliwagNumberGraphics
 	ld a, [wLeftMapMoveCounter]
 	cp $3
 	ld a, SPECIAL_COLLISION_POLIWAG
@@ -1572,7 +1572,7 @@ ResolvePsyduckPoliwagCollision: ; 0x1dbd2
 	ld [wStageCollisionMap + $110], a
 .asm_1dc5c
 	ld a, $3
-	call _LoadPsyduckOrPoliwagGraphics
+	call _QueuePsyduckOrPoliwagGraphics
 	ld a, [wRightMapMoveCounter]
 	cp $3
 	ld a, SPECIAL_COLLISION_PSYDUCK
@@ -1640,7 +1640,7 @@ UpdatePoliwag: ; 0x1dc95
 .asm_1dcd7
 	ld a, $8
 .asm_1dcd9
-	call LoadPsyduckOrPoliwagNumberGraphics
+	call QueuePsyduckOrPoliwagNumberGraphics
 	ld a, [wLeftMapMoveCounter]
 	cp $3
 	ccf
@@ -1657,7 +1657,7 @@ UpdatePoliwag: ; 0x1dc95
 	and a
 	ret nz
 	ld a, $0
-	call _LoadPsyduckOrPoliwagGraphics
+	call _QueuePsyduckOrPoliwagGraphics
 	ld a, [wCurrentStage]
 	bit 0, a
 	jr z, .asm_1dd0c
@@ -1674,9 +1674,9 @@ UpdatePoliwag: ; 0x1dc95
 	ld a, [wLeftMapMoveCounter]
 	sub $3
 	ld [wLeftMapMoveCounter], a
-	call LoadPsyduckOrPoliwagNumberGraphics
+	call QueuePsyduckOrPoliwagNumberGraphics
 	ld a, $0
-	call _LoadPsyduckOrPoliwagGraphics
+	call _QueuePsyduckOrPoliwagGraphics
 	ld a, $0
 	ld [wPoliwagState], a
 	ret
@@ -1701,7 +1701,7 @@ UpdatePsyduck: ; 0x1dd2e
 
 .asm_1dd48
 	ld a, $2
-	call _LoadPsyduckOrPoliwagGraphics
+	call _QueuePsyduckOrPoliwagGraphics
 	ld a, $1
 	ld [wPsyduckState], a
 	ret
@@ -1709,10 +1709,10 @@ UpdatePsyduck: ; 0x1dd2e
 .asm_1dd53
 	ld a, [wRightMapMoveCounter]
 	add $4
-	call LoadPsyduckOrPoliwagNumberGraphics
+	call QueuePsyduckOrPoliwagNumberGraphics
 	ld a, [wRightMapMoveCounter]
 	add $3
-	call _LoadPsyduckOrPoliwagGraphics
+	call _QueuePsyduckOrPoliwagGraphics
 	ld a, $3
 	ld [wPsyduckState], a
 	ret
@@ -1743,9 +1743,9 @@ UpdatePsyduck: ; 0x1dd2e
 .asm_1dd89
 	ld a, $9
 .asm_1dd8b
-	call LoadPsyduckOrPoliwagNumberGraphics
+	call QueuePsyduckOrPoliwagNumberGraphics
 	ld a, $2
-	call _LoadPsyduckOrPoliwagGraphics
+	call _QueuePsyduckOrPoliwagGraphics
 	ld a, [wCurrentStage]
 	bit 0, a
 	jr z, .asm_1dda9
@@ -1763,9 +1763,9 @@ UpdatePsyduck: ; 0x1dd2e
 	sub $3
 	ld [wRightMapMoveCounter], a
 	ld a, $4
-	call LoadPsyduckOrPoliwagNumberGraphics
+	call QueuePsyduckOrPoliwagNumberGraphics
 	ld a, $2
-	call _LoadPsyduckOrPoliwagGraphics
+	call _QueuePsyduckOrPoliwagGraphics
 	ld a, $0
 	ld [wPsyduckState], a
 	ret
@@ -1818,7 +1818,7 @@ AddScorePsyduckOrPoliwag: ; 0x1de22
 	call PlaySoundEffect
 	ret
 
-_LoadPsyduckOrPoliwagGraphics: ; 0x1de4b
+_QueuePsyduckOrPoliwagGraphics: ; 0x1de4b
 	ld b, a
 	ld a, [wCurrentStage]
 	bit 0, a
@@ -1843,7 +1843,7 @@ _LoadPsyduckOrPoliwagGraphics: ; 0x1de4b
 	call QueueGraphicsToLoad
 	ret
 
-LoadPsyduckOrPoliwagNumberGraphics: ; 0x1de6f
+QueuePsyduckOrPoliwagNumberGraphics: ; 0x1de6f
 ; This is for the map move numbers that appears next to poliwag and psyduck.
 	ld b, a
 	ld a, [wCurrentStage]
@@ -1894,7 +1894,7 @@ UpdateMapMoveCounters_BlueFieldBottom: ; 0x1de93
 	jr z, .checkRightMapMoveCounter
 	dec a
 	ld [wLeftMapMoveCounter], a
-	call LoadPsyduckOrPoliwagNumberGraphics
+	call QueuePsyduckOrPoliwagNumberGraphics
 	ldh a, [hGameBoyColorFlag]
 	and a
 	jr z, .gameboy
@@ -1912,7 +1912,7 @@ UpdateMapMoveCounters_BlueFieldBottom: ; 0x1de93
 .gameboy
 	ld a, $8
 .asm_1decf
-	call LoadPsyduckOrPoliwagNumberGraphics
+	call QueuePsyduckOrPoliwagNumberGraphics
 .checkRightMapMoveCounter
 	ld hl, wRightMapMoveCounterFramesUntilDecrease
 	dec [hl]
@@ -1936,7 +1936,7 @@ UpdateMapMoveCounters_BlueFieldBottom: ; 0x1de93
 	dec a
 	ld [wRightMapMoveCounter], a
 	add $4
-	call LoadPsyduckOrPoliwagNumberGraphics
+	call QueuePsyduckOrPoliwagNumberGraphics
 	ldh a, [hGameBoyColorFlag]
 	and a
 	jr z, .gameboy_2
@@ -1954,7 +1954,7 @@ UpdateMapMoveCounters_BlueFieldBottom: ; 0x1de93
 .gameboy_2
 	ld a, $9
 .asm_1df11
-	call LoadPsyduckOrPoliwagNumberGraphics
+	call QueuePsyduckOrPoliwagNumberGraphics
 .done
 	ret
 
@@ -2066,7 +2066,7 @@ ResolveBallUpgradeTriggersCollision_BlueField: ; 0x1e356
 	jr nz, .allTriggersOn
 	lb de, $00, $09
 	call PlaySoundEffect
-	jp LoadPinballUpgradeTriggersGraphics_BlueField
+	jp QueuePinballUpgradeTriggersGraphics_BlueField
 
 .allTriggersOn
 	ld a, $1
@@ -2122,27 +2122,27 @@ ResolveBallUpgradeTriggersCollision_BlueField: ; 0x1e356
 	call LoadScrollingText
 .done
 	callba TransitionPinballUpgrade
-	jr LoadPinballUpgradeTriggersGraphics_BlueField
+	jr QueuePinballUpgradeTriggersGraphics_BlueField
 
 UpdatePinballUpgradeTriggers: ; 0x1e471
 	call UpdatePinballUpgradeBlinkingAnimation_BlueField
 	ret z
 	; fall through
-LoadPinballUpgradeTriggersGraphics_BlueField: ; 0x1e475
-; Loads the on or off graphics for each of the 3 pinball upgrade trigger dots, depending on their current toggle state.
+QueuePinballUpgradeTriggersGraphics_BlueField: ; 0x1e475
+; Queues the on or off graphics for each of the 3 pinball upgrade trigger dots, depending on their current toggle state.
 	ld hl, wBallUpgradeTriggerStates + 2
 	ld b, $3
 .loop
 	ld a, [hld]
 	push hl
-	call LoadPinballUpgradeTriggerGraphics_BlueField
+	call QueuePinballUpgradeTriggerGraphics_BlueField
 	pop hl
 	dec b
 	jr nz, .loop
 	ret
 
-LoadPinballUpgradeTriggerGraphics_BlueField: ; 0x1e484
-; Loads the on or off graphics for one of the 3 pinball upgrade trigger dots, depending on its current toggle state.
+QueuePinballUpgradeTriggerGraphics_BlueField: ; 0x1e484
+; Queues the on or off graphics for one of the 3 pinball upgrade trigger dots, depending on its current toggle state.
 ; Input: a = toggle state
 	and a
 	jr z, .toggledOff
@@ -2337,7 +2337,7 @@ ResolveCAVELightCollision_BlueField: ; 0x1e5c5
 	and [hl]
 	inc hl
 	and [hl]
-	jr z, LoadCAVELightsGraphics_BlueField
+	jr z, QueueCAVELightsGraphics_BlueField
 	ld a, $1
 	ld [wCAVELightsBlinking], a
 	ld a, $80
@@ -2348,28 +2348,28 @@ ResolveCAVELightCollision_BlueField: ; 0x1e5c5
 	call PlaySoundEffect
 	ld hl, wNumCAVECompletions
 	call Increment_Max100
-	jr LoadCAVELightsGraphics_BlueField
+	jr QueueCAVELightsGraphics_BlueField
 
 .noCollision
 	call UpdateCAVELightsBlinking_BlueField
 	ret z
 	; fall through
 
-LoadCAVELightsGraphics_BlueField: ; 0x1e627
-; Loads the graphics for each of the 4 CAVE lights, depending on what their current toggled state is.
+QueueCAVELightsGraphics_BlueField: ; 0x1e627
+; Queues the graphics for each of the 4 CAVE lights, depending on what their current toggled state is.
 	ld hl, wCAVELightStates + 3
 	ld b, $4
 .loop
 	ld a, [hld]
 	push hl
-	call LoadCAVELightGraphics_BlueField
+	call QueueCAVELightGraphics_BlueField
 	pop hl
 	dec b
 	jr nz, .loop
 	ret
 
-LoadCAVELightGraphics_BlueField: ; 0x1e636
-; Loads a graphics for single CAVE light.
+QueueCAVELightGraphics_BlueField: ; 0x1e636
+; Queues a graphics for single CAVE light.
 ; Input: a = toggle state for CAVE light
 	and a
 	jr z, .toggledOff
@@ -2576,7 +2576,7 @@ ResolveSlotCollision_BlueField: ; 0x1e757
 .asm_1e80e
 	and a
 	ret nz
-	call LoadSlotCaveCoverGraphics_BlueField
+	call QueueSlotCaveCoverGraphics_BlueField
 	ld a, [wCatchEmOrEvolutionSlotRewardActive]
 	cp CATCHEM_MODE_SLOT_REWARD
 	ret nz
@@ -2683,8 +2683,8 @@ BonusStages_BlueField:
 	db STAGE_DIGLETT_BONUS
 	db STAGE_SEEL_BONUS
 
-LoadSlotCaveCoverGraphics_BlueField: ; 0x1e8f6
-; Loads the graphics for the circular slot cave area.
+QueueSlotCaveCoverGraphics_BlueField: ; 0x1e8f6
+; Queues the graphics for the circular slot cave area.
 ; It looks like a cover that opens and closes.
 	ld a, [wCurrentStage]
 	and $1
@@ -2738,7 +2738,7 @@ OpenSlotCave_BlueField: ; 0x1e9c0
 .asm_1e9e3
 	ld hl, wCurrentStage
 	bit 0, [hl]
-	callba nz, LoadBillboardTileData
+	callba nz, QueueBillboardTileData
 	ld a, [wSlotIsOpen]
 	and a
 	ret nz
@@ -2748,7 +2748,7 @@ OpenSlotCave_BlueField: ; 0x1e9c0
 	ld [wIndicatorStates + 4], a
 	ld a, [wCurrentStage]
 	bit 0, a
-	call nz, LoadSlotCaveCoverGraphics_BlueField
+	call nz, QueueSlotCaveCoverGraphics_BlueField
 	ret
 
 ApplySlotForceField_BlueFieldBottom: ; 0x1ea0a
@@ -2913,7 +2913,7 @@ UpdateArrowIndicators_BlueField: ; 0x1ead4
 	jr z, .asm_1eaf5
 	inc a
 .asm_1eaf5
-	call LoadArrowIndicatorGraphics_BlueStage
+	call QueueArrowIndicatorGraphics_BlueStage
 .asm_1eaf8
 	pop bc
 	inc c
@@ -2957,7 +2957,7 @@ UpdateArrowIndicators_BlueField: ; 0x1ead4
 	ld d, a
 	pop af
 	add d
-	call LoadArrowIndicatorGraphics_BlueStage
+	call QueueArrowIndicatorGraphics_BlueStage
 	pop bc
 	inc c
 	ld a, c
@@ -2965,7 +2965,7 @@ UpdateArrowIndicators_BlueField: ; 0x1ead4
 	jr nz, .loop
 	ret
 
-LoadArrowIndicatorGraphics_BlueStage: ; 0x1eb41
+QueueArrowIndicatorGraphics_BlueStage: ; 0x1eb41
 	push af
 	sla c
 	ld hl, TileDataPointers_1eb61
@@ -3468,8 +3468,8 @@ UpdatePokeballs_BlueField: ; 0x1f261
 	ret nc
 	; fall through
 
-LoadPokeballsGraphics_BlueField: ; 0x1f265
-; Loads the graphics for the list of pokeballs underneath the billboard picture.
+QueuePokeballsGraphics_BlueField: ; 0x1f265
+; Queues the graphics for the list of pokeballs underneath the billboard picture.
 	sla a
 	ld c, a
 	ld b, $0
@@ -3528,7 +3528,7 @@ CloseSlotCave: ; 0x1f2ed
 	xor a
 	ld [wSlotIsOpen], a
 	ld [wIndicatorStates + 4], a
-	callba LoadSlotCaveCoverGraphics_BlueField ; this is in the same bank...
+	callba QueueSlotCaveCoverGraphics_BlueField ; this is in the same bank...
 	ret
 
 SetLeftAndRightAlleyArrowIndicatorStates_BlueField: ; 0x1f2ff

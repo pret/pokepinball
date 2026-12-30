@@ -674,7 +674,7 @@ MonAnimatedPicChunks: ; 0x103c6
 	dw vTilesOB tile $2c
 	dw $02c0
 
-LoadBillboardClearedTilemap: ; 0x10414
+QueueBillboardClearedTilemap: ; 0x10414
 	ld a, BANK(TileData_Billboard_Cleared)
 	ld bc, TileData_Billboard_Cleared
 	ld de, FillQueuedTileIds
@@ -697,7 +697,7 @@ TileData_Billboard_Cleared: ; 0x10420
 	db $80
 	db $00 ; terminator
 
-LoadBillboardTilemap: ; 0x10432
+QueueBillboardTilemap: ; 0x10432
 	ld a, BANK(TileData_Billboard_Normal)
 	ld bc, TileData_Billboard_Normal
 	ld de, LoadQueuedTileIds
@@ -1188,7 +1188,7 @@ CloseSlotCave_: ; 0x107b0
 	xor a
 	ld [wSlotIsOpen], a
 	ld [wIndicatorStates + 4], a
-	callba LoadSlotCaveCoverGraphics_RedField
+	callba QueueSlotCaveCoverGraphics_RedField
 	ret
 
 OpenSlotCave: ; 0x107c2
@@ -1328,7 +1328,7 @@ StartCatchEmMode_RedField: ; 0x10871
 	bit 0, a
 	jr nz, .asm_108d3
 	callba LoadStageCollisionAttributes
-	callba LoadFieldStructureGraphics_RedField
+	callba QueueFieldStructureGraphics_RedField
 	ret
 
 .asm_108d3
@@ -1348,8 +1348,8 @@ ConcludeCatchEmMode_RedField: ; 0x108f5
 	bit 0, a
 	ret z
 	callba ClearAllRedIndicators
-	call LoadBillboardTilemap
-	callba LoadMapBillboardTileData
+	call QueueBillboardTilemap
+	callba QueueMapBillboardTileData
 	ld a, Bank(StageSharedBonusSlotGlowGfx)
 	ld hl, StageSharedBonusSlotGlowGfx
 	ld de, vTilesOB tile $1a
@@ -1364,7 +1364,7 @@ ConcludeCatchEmMode_RedField: ; 0x108f5
 	ld a, BANK(BlankSaverSpaceTileDataRedField)
 	call QueueGraphicsToLoad
 	ld a, [wPreviousNumPokeballs]
-	callba LoadPokeballsGraphics_RedField
+	callba QueuePokeballsGraphics_RedField
 	ld hl, CaughtPokeballTileDataPointers
 	ld a, BANK(CaughtPokeballTileDataPointers)
 	call QueueGraphicsToLoad
@@ -1475,8 +1475,8 @@ ConcludeCatchEmMode_BlueField: ; 0x109fc
 	bit 0, a
 	ret z
 	callba Func_1c2cb
-	call LoadBillboardTilemap
-	callba LoadMapBillboardTileData
+	call QueueBillboardTilemap
+	callba QueueMapBillboardTileData
 	ld a, BANK(StageSharedBonusSlotGlowGfx)
 	ld hl, StageSharedBonusSlotGlowGfx
 	ld de, vTilesOB tile $1a
@@ -1491,7 +1491,7 @@ ConcludeCatchEmMode_BlueField: ; 0x109fc
 	ld a, BANK(BlankSaverSpaceTileDataBlueField)
 	call QueueGraphicsToLoad
 	ld a, [wPreviousNumPokeballs]
-	callba LoadPokeballsGraphics_RedField
+	callba QueuePokeballsGraphics_RedField
 	ld hl, CaughtPokeballTileDataPointersBlueField
 	ld a, BANK(CaughtPokeballTileDataPointersBlueField)
 	call QueueGraphicsToLoad

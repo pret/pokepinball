@@ -703,8 +703,8 @@ ConcludeEvolutionMode_RedField: ; 0x10fe3
 	bit 0, a
 	jp z, LoadRedFieldTopGraphics
 	callba ClearAllRedIndicators
-	callba LoadSlotCaveCoverGraphics_RedField
-	callba LoadMapBillboardTileData
+	callba QueueSlotCaveCoverGraphics_RedField
+	callba QueueMapBillboardTileData
 	ld a, BANK(StageSharedBonusSlotGlowGfx)
 	ld hl, StageSharedBonusSlotGlowGfx + $60
 	ld de, vTilesOB tile $20
@@ -723,7 +723,7 @@ ConcludeEvolutionMode_RedField: ; 0x10fe3
 	ld a, BANK(BlankSaverSpaceTileDataRedField)
 	call QueueGraphicsToLoad
 	ld a, [wPreviousNumPokeballs]
-	callba LoadPokeballsGraphics_RedField
+	callba QueuePokeballsGraphics_RedField
 	ld hl, CaughtPokeballTileDataPointers
 	ld a, BANK(CaughtPokeballTileDataPointers)
 	call QueueGraphicsToLoad
@@ -840,8 +840,8 @@ ConcludeEvolutionMode_BlueField: ; 0x11195
 	bit 0, a
 	jp z, LoadBlueFieldTopGraphics
 	callba Func_1c2cb
-	callba LoadSlotCaveCoverGraphics_BlueField
-	callba LoadMapBillboardTileData
+	callba QueueSlotCaveCoverGraphics_BlueField
+	callba QueueMapBillboardTileData
 	ld a, Bank(StageSharedBonusSlotGlowGfx)
 	ld hl, StageSharedBonusSlotGlowGfx + $60
 	ld de, vTilesOB tile $20
@@ -860,7 +860,7 @@ ConcludeEvolutionMode_BlueField: ; 0x11195
 	ld a, BANK(BlankSaverSpaceTileDataBlueField)
 	call QueueGraphicsToLoad
 	ld a, [wPreviousNumPokeballs]
-	callba LoadPokeballsGraphics_RedField
+	callba QueuePokeballsGraphics_RedField
 	ld hl, CaughtPokeballTileDataPointersBlueField
 	ld a, BANK(CaughtPokeballTileDataPointersBlueField)
 	call QueueGraphicsToLoad

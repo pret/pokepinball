@@ -238,7 +238,7 @@ UpdateBillboardPicIllumination: ; 0x10184
 	ldh [hBillboardPaletteMapPointer + 1], a
 	ld a, [hli]
 	ldh [hBillboardPaletteMapBank], a
-	ld de, wc000
+	ld de, wQueuedBillboardPicChunks
 	ld hl, wBillboardTilesIlluminationStates
 	ld c, $0
 .Loop24Times

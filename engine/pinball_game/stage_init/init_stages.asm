@@ -1,6 +1,6 @@
 InitializeCurrentStage: ; 0x8311
-	ld hl, wc000
-	ld bc, $0a00
+	ld hl, wRAM0Start
+	ld bc, wGraphicsQueueBatchFlags - wRAM0Start
 	call ClearData
 	ld a, $1
 	ldh [rVBK], a

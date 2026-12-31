@@ -74,7 +74,7 @@ Start: ; 0x150
 	jr c, .waitForVBlank2
 	xor a
 	ldh [rLCDC], a   ; Disable LCD Display
-	ld hl, wc000
+	ld hl, wRAM0Start
 	ld bc, $2000
 	call ClearData  ; Clear WRAM Bank 0
 	ld hl, vTilesOB
@@ -176,7 +176,7 @@ SoftReset:
 	ldh [rIF], a
 	ld bc, $2
 	call SGBWait1750
-	ld hl, wc000
+	ld hl, wRAM0Start
 	ld bc, $2000
 	call ClearData
 	ld hl, $8000
@@ -1770,7 +1770,7 @@ Func_1aa9: ; 0x1aa9
 	ld l, a
 	ld a, [wd867]
 	ld h, a
-	ld de, wc000
+	ld de, wPrinterTileBuffer
 	ld b, $2
 .asm_1ab6
 	ld c, $14
@@ -1840,7 +1840,7 @@ ENDR
 Func_1b3d: ; 0x1b3d
 	ld a, [wd86c]
 	ld [wd8dd], a
-	ld hl, wc000
+	ld hl, wPrinterTileBuffer
 	ld a, $1
 	call Func_1779
 	cp $ff

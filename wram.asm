@@ -48,7 +48,26 @@ ENDM
 
 SECTION "WRAM Bank 0", WRAM0
 
-wc000:: ; 0xc000
+wRAM0Start:: ; 0xc000
+
+; The first $280 bytes of WRAM are shared space used for different things during gameplay.
+; So, we use a UNION to represent each of the use cases.
+UNION
+; Pinball game
+
+wQueuedBillboardPicChunks:: ; 0xc000
+	ds 24 * (8 + 6)
+
+wQueuedMonAnimatedPicChunks:: ; 0xc150
+	ds $68
+
+wQueuedMonPalettesChunk:: ; 0xc1b8
+	ds $c8
+
+NEXTU
+; Pokedex screen
+
+wPokedexFontBufferPadding:: ; 0xc000
 	ds $10
 
 wPokedexFontBuffer:: ; 0xc010
@@ -56,11 +75,14 @@ wPokedexFontBuffer:: ; 0xc010
 ; This buffer is copied directly to VRAM tile data. There is room for 10 characters worth of the widest text character.
 	ds 10 * $20
 
-wQueuedMonAnimatedPicChunks:: ; 0xc150
-	ds $68
+NEXTU
+; High Scores screen
 
-wQueuedMonPalettesChunk:: ; 0xc1b8
-	ds $c8
+wPrinterTileBuffer:: ; 0xc000
+; Holds the graphics for the two rows of 20 tiles that are being sent to the Game Boy Printer.
+	ds 2 * 20 * $10
+
+ENDU
 
 wSendHighScoresTopBarTilemap:: ; 0xc280
 ; This is the tilemap data that is sent via infrared in the High Scores screen.

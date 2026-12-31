@@ -1,7 +1,7 @@
 Func_18000: ; 0x18000
 ; unused -- Stage init function for unused stage.
-	ld hl, wc000
-	ld bc, $0a00
+	ld hl, wRAM0Start
+	ld bc, wGraphicsQueueBatchFlags - wRAM0Start
 	call ClearData
 	ld a, $1
 	ldh [rVBK], a

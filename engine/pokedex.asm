@@ -2236,7 +2236,7 @@ Func_28e73: ; 0x28e73
 	; Specifically, the address should occur somewhere in `Func_28e9a` or `Func_29566`, basically,
 	; indicating how many memory locations we should zero out.
 	push hl
-	ld hl, wc000
+	ld hl, wPokedexFontBufferPadding
 	ld a, [wd860]
 	ret
 

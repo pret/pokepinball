@@ -2386,8 +2386,8 @@
 05:46fe UpdateBallSaverState.asm_146fe
 05:4707 DrawBallSaverIcon
 05:471c DrawBallSaverIcon.DrawIconOn
-05:472b BgTileData_1172b
-05:472f BgTileData_1472f
+05:472b BallSaverIconOffTileIds
+05:472f BallSaverIconOnTileIds
 05:4733 UpdateAgainText
 05:473d UpdateAgainText.asm_1473d
 05:4746 QueueAgainTextGraphics
@@ -3104,7 +3104,7 @@
 05:6f9f GetBCDForNextBonusMultiplier_RedField.asm_16f9f
 05:6fa6 GetBCDForNextBonusMultiplier_RedField.asm_16fa6
 05:6fac GetBCDForNextBonusMultiplier_RedField.asm_16fac
-05:6fc1 Data_16fc1
+05:6fc1 BCDPowersOfTwo_RedField
 05:6fc8 BonusMultiplierRailingTileDataPointers_16fc8
 05:6ff0 BonusMultiplierRailingTileData_16ff0
 05:6ff5 BonusMultiplierRailingTileData_16ff5
@@ -11466,7 +11466,7 @@
 3a:5500 MeowthCollisionAngles
 3a:5c80 MeowthJewelCollisionAngles
 3b:4000 BallPhysicsData_ec000
-3c:4000 BallPhysicsData_f0000
+3c:4000 SlotForceFieldData
 3c:6400 TiltRightOnlyForce
 3c:6800 TiltUpRightForce
 3c:6c00 TiltUpOnlyForce
@@ -11672,7 +11672,7 @@
 01:d519 wPikachuSaverAnimationFrameCounter
 01:d51a wPikachuSaverAnimationFrame
 01:d51b wPikachuSaverAnimationIndex
-01:d51c wd51c
+01:d51c wPikachuSaverState
 01:d51d wPikachuSaverSlotRewardActive
 01:d51e wd51e
 01:d51f wWhichBoardTrigger

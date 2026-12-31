@@ -1080,8 +1080,8 @@ BallPhysicsData_ec000:
 	INCBIN "data/collision/ball_physics_ec000.bin"
 
 SECTION "bank3c", ROMX
-BallPhysicsData_f0000:
-	INCBIN "data/collision/ball_physics_f0000.bin"
+SlotForceFieldData:
+	INCBIN "data/collision/slot_force_field_data.bin"
 
 TiltRightOnlyForce: ; 0xf2400
 	INCBIN "data/tilt/right_only"

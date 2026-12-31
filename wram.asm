@@ -597,7 +597,10 @@ wWhichPikachuSaverSide:: ; 0xd518
 wPikachuSaverAnimation:: ; 0xd519
 	animation wPikachuSaverAnimation
 
-wd51c:: ; 0xd51c
+wPikachuSaverState:: ; 0xd51c
+; 0 = idle
+; 1 = performing the save animation
+; 2 = performing the "not charged" animation
 	ds $1
 
 wPikachuSaverSlotRewardActive:: ; 0xd51d

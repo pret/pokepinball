@@ -734,7 +734,7 @@ ResolveBlueStagePikachuCollision: ; 0x1d0a1
 	jr z, .asm_1d110
 	xor a
 	ld [wWhichPikachu], a
-	ld a, [wd51c]
+	ld a, [wPikachuSaverState]
 	and a
 	jr nz, .asm_1d110
 	ld a, [wPikachuSaverSlotRewardActive]
@@ -759,7 +759,7 @@ ResolveBlueStagePikachuCollision: ; 0x1d0a1
 	ld [wPikachuSaverCharge], a
 .asm_1d0dc
 	ld a, $1
-	ld [wd51c], a
+	ld [wPikachuSaverState], a
 	xor a
 	ld [wBallXVelocity], a
 	ld [wBallXVelocity + 1], a
@@ -776,11 +776,11 @@ ResolveBlueStagePikachuCollision: ; 0x1d0a1
 	ld de, wPikachuSaverAnimation
 	call InitAnimation
 	ld a, $2
-	ld [wd51c], a
+	ld [wPikachuSaverState], a
 	lb de, $00, $3b
 	call PlaySoundEffect
 .asm_1d110
-	ld a, [wd51c]
+	ld a, [wPikachuSaverState]
 	and a
 	call z, SetPikachuSaverSide_BlueField
 	call UpdatePikachuSaverAnimation_BlueField
@@ -799,7 +799,7 @@ ResolveBlueStagePikachuCollision: ; 0x1d0a1
 	ret
 
 UpdatePikachuSaverAnimation_BlueField: ; 0x1d133
-	ld a, [wd51c]
+	ld a, [wPikachuSaverState]
 	cp $1
 	jr nz, .asm_1d1ae
 	ld hl, PikachuSaverAnimationData_BlueField
@@ -843,7 +843,7 @@ UpdatePikachuSaverAnimation_BlueField: ; 0x1d133
 	ld bc, FiveThousandPoints
 	callba AddBigBCD6FromQueueWithBallMultiplier
 	xor a
-	ld [wd51c], a
+	ld [wPikachuSaverState], a
 	ret
 
 .asm_1d1ae
@@ -857,7 +857,7 @@ UpdatePikachuSaverAnimation_BlueField: ; 0x1d133
 	cp $1
 	ret nz
 	xor a
-	ld [wd51c], a
+	ld [wPikachuSaverState], a
 	ret
 
 .asm_1d1c7
@@ -2817,10 +2817,10 @@ ApplySlotForceField_BlueFieldTop: ; 0x1ea3b
 
 _ApplySlotForceField_BlueField: ; 0x1ea6a
 ; Applies the force field to the pinball when near the slot cave opening.
-	ld bc, BallPhysicsData_f0000
+	ld bc, SlotForceFieldData
 	add hl, bc
 	ld de, wBallXVelocity
-	ld a, BANK(BallPhysicsData_f0000)
+	ld a, BANK(SlotForceFieldData)
 	call ReadByteFromBank
 	ld c, a
 	ld a, [de]
@@ -2828,7 +2828,7 @@ _ApplySlotForceField_BlueField: ; 0x1ea6a
 	ld [de], a
 	inc de
 	inc hl
-	ld a, BANK(BallPhysicsData_f0000)
+	ld a, BANK(SlotForceFieldData)
 	call ReadByteFromBank
 	ld b, a
 	ld a, [de]
@@ -2837,7 +2837,7 @@ _ApplySlotForceField_BlueField: ; 0x1ea6a
 	inc de
 	inc hl
 	push bc
-	ld a, BANK(BallPhysicsData_f0000)
+	ld a, BANK(SlotForceFieldData)
 	call ReadByteFromBank
 	ld c, a
 	ld a, [de]
@@ -2845,7 +2845,7 @@ _ApplySlotForceField_BlueField: ; 0x1ea6a
 	ld [de], a
 	inc de
 	inc hl
-	ld a, BANK(BallPhysicsData_f0000)
+	ld a, BANK(SlotForceFieldData)
 	call ReadByteFromBank
 	ld b, a
 	ld a, [de]

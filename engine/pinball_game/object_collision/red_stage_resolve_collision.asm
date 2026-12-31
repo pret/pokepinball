@@ -109,25 +109,25 @@ DrawBallSaverIcon: ; 0x14707
 	ld a, [wBallSaverIconOn]
 	and a
 	jr nz, .DrawIconOn
-	ld a, BANK(BgTileData_1172b)
-	ld hl, BgTileData_1172b
+	ld a, BANK(BallSaverIconOffTileIds)
+	ld hl, BallSaverIconOffTileIds
 	deCoord 8, 13, vBGMap
 	ld bc, $0004
 	call LoadOrCopyVRAMData
 	ret
 
 .DrawIconOn
-	ld a, BANK(BgTileData_1472f)
-	ld hl, BgTileData_1472f
+	ld a, BANK(BallSaverIconOnTileIds)
+	ld hl, BallSaverIconOnTileIds
 	deCoord 8, 13, vBGMap
 	ld bc, $0004
 	call LoadOrCopyVRAMData
 	ret
 
-BgTileData_1172b: ;BallSaverIconOffSprite
+BallSaverIconOffTileIds: ; 0x1472b
 	db $AA, $AB, $AC, $AD
 
-BgTileData_1472f: ;BallSaverIconOnSprite
+BallSaverIconOnTileIds: ; 0x1472f
 	db $B4, $B5, $B6, $B7
 
 UpdateAgainText: ; 0x14733
@@ -1864,10 +1864,10 @@ ApplySlotForceField_RedFieldTop: ; 0x161e0
 
 _ApplySlotForceField_RedField: ; 0x1620f
 ; Applies the force field to the pinball when near the slot cave opening.
-	ld bc, BallPhysicsData_f0000
+	ld bc, SlotForceFieldData
 	add hl, bc
 	ld de, wBallXVelocity
-	ld a, BANK(BallPhysicsData_f0000)
+	ld a, BANK(SlotForceFieldData)
 	call ReadByteFromBank
 	ld c, a
 	ld a, [de]
@@ -1875,7 +1875,7 @@ _ApplySlotForceField_RedField: ; 0x1620f
 	ld [de], a
 	inc de
 	inc hl
-	ld a, BANK(BallPhysicsData_f0000)
+	ld a, BANK(SlotForceFieldData)
 	call ReadByteFromBank
 	ld b, a
 	ld a, [de]
@@ -1884,7 +1884,7 @@ _ApplySlotForceField_RedField: ; 0x1620f
 	inc de
 	inc hl
 	push bc
-	ld a, BANK(BallPhysicsData_f0000)
+	ld a, BANK(SlotForceFieldData)
 	call ReadByteFromBank
 	ld c, a
 	ld a, [de]
@@ -1892,7 +1892,7 @@ _ApplySlotForceField_RedField: ; 0x1620f
 	ld [de], a
 	inc de
 	inc hl
-	ld a, BANK(BallPhysicsData_f0000)
+	ld a, BANK(SlotForceFieldData)
 	call ReadByteFromBank
 	ld b, a
 	ld a, [de]
@@ -2321,7 +2321,7 @@ ResolveRedStagePikachuCollision: ; 0x1660c
 	jr z, .asm_1667b
 	xor a
 	ld [wWhichPikachu], a
-	ld a, [wd51c]
+	ld a, [wPikachuSaverState]
 	and a
 	jr nz, .asm_1667b
 	ld a, [wPikachuSaverSlotRewardActive]
@@ -2346,7 +2346,7 @@ ResolveRedStagePikachuCollision: ; 0x1660c
 	ld [wPikachuSaverCharge], a
 .asm_16647
 	ld a, $1
-	ld [wd51c], a
+	ld [wPikachuSaverState], a
 	xor a
 	ld [wBallXVelocity], a
 	ld [wBallXVelocity + 1], a
@@ -2363,11 +2363,11 @@ ResolveRedStagePikachuCollision: ; 0x1660c
 	ld de, wPikachuSaverAnimation
 	call InitAnimation
 	ld a, $2
-	ld [wd51c], a
+	ld [wPikachuSaverState], a
 	lb de, $00, $3b
 	call PlaySoundEffect
 .asm_1667b
-	ld a, [wd51c]
+	ld a, [wPikachuSaverState]
 	and a
 	call z, SetPikachuSaverSide_RedField
 	call UpdatePikachuSaverAnimation_RedField
@@ -2386,7 +2386,7 @@ ResolveRedStagePikachuCollision: ; 0x1660c
 	ret
 
 UpdatePikachuSaverAnimation_RedField: ; 0x1669e
-	ld a, [wd51c]
+	ld a, [wPikachuSaverState]
 	cp $1
 	jr nz, .asm_16719
 	ld hl, PikachuSaverAnimationData_RedField
@@ -2430,7 +2430,7 @@ UpdatePikachuSaverAnimation_RedField: ; 0x1669e
 	ld bc, FiveThousandPoints
 	callba AddBigBCD6FromQueueWithBallMultiplier
 	xor a
-	ld [wd51c], a
+	ld [wPikachuSaverState], a
 	ret
 
 .asm_16719
@@ -2444,7 +2444,7 @@ UpdatePikachuSaverAnimation_RedField: ; 0x1669e
 	cp $1
 	ret nz
 	xor a
-	ld [wd51c], a
+	ld [wPikachuSaverState], a
 	ret
 
 .asm_16732
@@ -2957,7 +2957,7 @@ GetBCDForNextBonusMultiplier_RedField: ; 0x16f95
 .asm_16f9f
 	ld b, a
 	xor a
-	ld hl, Data_16fc1
+	ld hl, BCDPowersOfTwo_RedField
 	ld c, $7
 .asm_16fa6
 	bit 0, b
@@ -2978,7 +2978,7 @@ GetBCDForNextBonusMultiplier_RedField: ; 0x16f95
 	ld [wBonusMultiplierOnesDigit], a
 	ret
 
-Data_16fc1:
+BCDPowersOfTwo_RedField:
 ; BCD powers of 2
 	db $01
 	db $02

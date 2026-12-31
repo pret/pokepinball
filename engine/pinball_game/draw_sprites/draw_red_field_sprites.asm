@@ -335,7 +335,7 @@ DrawPikachuSavers_RedStage: ; 0x17e08
 	and a
 	ld a, [wWhichPikachuSaverSide]
 	jr z, .asm_17e33
-	ld a, [wd51c]
+	ld a, [wPikachuSaverState]
 	and a
 	jr nz, .asm_17e29
 	ldh a, [hFrameCounter]

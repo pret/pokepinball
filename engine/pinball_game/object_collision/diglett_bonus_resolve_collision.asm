@@ -352,12 +352,12 @@ QueueDiglettBonusGraphics: ; 0x19da8
 	ld b, $0  ; bc = (index * 6) + state - 1
 	sla c
 	rl b  ; bc = 2 * ((index * 6) + state - 1)
-	ld hl, DiglettTileDataPointers
+	ld hl, DiglettTileIdsPointers
 	add hl, bc
 	ld a, [hli]
 	ld h, [hl]
 	ld l, a
-	ld a, Bank(DiglettTileDataPointers)
+	ld a, Bank(DiglettTileIdsPointers)
 	call QueueGraphicsToLoad
 	pop bc
 	ret

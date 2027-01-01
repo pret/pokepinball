@@ -1,2203 +1,3010 @@
-DiglettTileDataPointers: ; 0x19f15
-	dw DiglettTileDataPointer_1a095
-	dw DiglettTileDataPointer_1a089
-	dw DiglettTileDataPointer_1a08c
-	dw DiglettTileDataPointer_1a089
-	dw DiglettTileDataPointer_1a08f
-	dw DiglettTileDataPointer_1a092
-	dw DiglettTileDataPointer_1a0a4
-	dw DiglettTileDataPointer_1a098
-	dw DiglettTileDataPointer_1a09b
-	dw DiglettTileDataPointer_1a098
-	dw DiglettTileDataPointer_1a09e
-	dw DiglettTileDataPointer_1a0a1
-	dw DiglettTileDataPointer_1a0b3
-	dw DiglettTileDataPointer_1a0a7
-	dw DiglettTileDataPointer_1a0aa
-	dw DiglettTileDataPointer_1a0a7
-	dw DiglettTileDataPointer_1a0ad
-	dw DiglettTileDataPointer_1a0b0
-	dw DiglettTileDataPointer_1a0c2
-	dw DiglettTileDataPointer_1a0b6
-	dw DiglettTileDataPointer_1a0b9
-	dw DiglettTileDataPointer_1a0b6
-	dw DiglettTileDataPointer_1a0bc
-	dw DiglettTileDataPointer_1a0bf
-	dw DiglettTileDataPointer_1a0d1
-	dw DiglettTileDataPointer_1a0c5
-	dw DiglettTileDataPointer_1a0c8
-	dw DiglettTileDataPointer_1a0c5
-	dw DiglettTileDataPointer_1a0cb
-	dw DiglettTileDataPointer_1a0ce
-	dw DiglettTileDataPointer_1a0e0
-	dw DiglettTileDataPointer_1a0d4
-	dw DiglettTileDataPointer_1a0d7
-	dw DiglettTileDataPointer_1a0d4
-	dw DiglettTileDataPointer_1a0da
-	dw DiglettTileDataPointer_1a0dd
-	dw DiglettTileDataPointer_1a0ef
-	dw DiglettTileDataPointer_1a0e3
-	dw DiglettTileDataPointer_1a0e6
-	dw DiglettTileDataPointer_1a0e3
-	dw DiglettTileDataPointer_1a0e9
-	dw DiglettTileDataPointer_1a0ec
-	dw DiglettTileDataPointer_1a0fe
-	dw DiglettTileDataPointer_1a0f2
-	dw DiglettTileDataPointer_1a0f5
-	dw DiglettTileDataPointer_1a0f2
-	dw DiglettTileDataPointer_1a0f8
-	dw DiglettTileDataPointer_1a0fb
-	dw DiglettTileDataPointer_1a10d
-	dw DiglettTileDataPointer_1a101
-	dw DiglettTileDataPointer_1a104
-	dw DiglettTileDataPointer_1a101
-	dw DiglettTileDataPointer_1a107
-	dw DiglettTileDataPointer_1a10a
-	dw DiglettTileDataPointer_1a11c
-	dw DiglettTileDataPointer_1a110
-	dw DiglettTileDataPointer_1a113
-	dw DiglettTileDataPointer_1a110
-	dw DiglettTileDataPointer_1a116
-	dw DiglettTileDataPointer_1a119
-	dw DiglettTileDataPointer_1a12b
-	dw DiglettTileDataPointer_1a11f
-	dw DiglettTileDataPointer_1a122
-	dw DiglettTileDataPointer_1a11f
-	dw DiglettTileDataPointer_1a125
-	dw DiglettTileDataPointer_1a128
-	dw DiglettTileDataPointer_1a13a
-	dw DiglettTileDataPointer_1a12e
-	dw DiglettTileDataPointer_1a131
-	dw DiglettTileDataPointer_1a12e
-	dw DiglettTileDataPointer_1a134
-	dw DiglettTileDataPointer_1a137
-	dw DiglettTileDataPointer_1a149
-	dw DiglettTileDataPointer_1a13d
-	dw DiglettTileDataPointer_1a140
-	dw DiglettTileDataPointer_1a13d
-	dw DiglettTileDataPointer_1a143
-	dw DiglettTileDataPointer_1a146
-	dw DiglettTileDataPointer_1a158
-	dw DiglettTileDataPointer_1a14c
-	dw DiglettTileDataPointer_1a14f
-	dw DiglettTileDataPointer_1a14c
-	dw DiglettTileDataPointer_1a152
-	dw DiglettTileDataPointer_1a155
-	dw DiglettTileDataPointer_1a167
-	dw DiglettTileDataPointer_1a15b
-	dw DiglettTileDataPointer_1a15e
-	dw DiglettTileDataPointer_1a15b
-	dw DiglettTileDataPointer_1a161
-	dw DiglettTileDataPointer_1a164
-	dw DiglettTileDataPointer_1a176
-	dw DiglettTileDataPointer_1a16a
-	dw DiglettTileDataPointer_1a16d
-	dw DiglettTileDataPointer_1a16a
-	dw DiglettTileDataPointer_1a170
-	dw DiglettTileDataPointer_1a173
-	dw DiglettTileDataPointer_1a185
-	dw DiglettTileDataPointer_1a179
-	dw DiglettTileDataPointer_1a17c
-	dw DiglettTileDataPointer_1a179
-	dw DiglettTileDataPointer_1a17f
-	dw DiglettTileDataPointer_1a182
-	dw DiglettTileDataPointer_1a194
-	dw DiglettTileDataPointer_1a188
-	dw DiglettTileDataPointer_1a18b
-	dw DiglettTileDataPointer_1a188
-	dw DiglettTileDataPointer_1a18e
-	dw DiglettTileDataPointer_1a191
-	dw DiglettTileDataPointer_1a1a3
-	dw DiglettTileDataPointer_1a197
-	dw DiglettTileDataPointer_1a19a
-	dw DiglettTileDataPointer_1a197
-	dw DiglettTileDataPointer_1a19d
-	dw DiglettTileDataPointer_1a1a0
-	dw DiglettTileDataPointer_1a1b2
-	dw DiglettTileDataPointer_1a1a6
-	dw DiglettTileDataPointer_1a1a9
-	dw DiglettTileDataPointer_1a1a6
-	dw DiglettTileDataPointer_1a1ac
-	dw DiglettTileDataPointer_1a1af
-	dw DiglettTileDataPointer_1a1c1
-	dw DiglettTileDataPointer_1a1b5
-	dw DiglettTileDataPointer_1a1b8
-	dw DiglettTileDataPointer_1a1b5
-	dw DiglettTileDataPointer_1a1bb
-	dw DiglettTileDataPointer_1a1be
-	dw DiglettTileDataPointer_1a1d0
-	dw DiglettTileDataPointer_1a1c4
-	dw DiglettTileDataPointer_1a1c7
-	dw DiglettTileDataPointer_1a1c4
-	dw DiglettTileDataPointer_1a1ca
-	dw DiglettTileDataPointer_1a1cd
-	dw DiglettTileDataPointer_1a1df
-	dw DiglettTileDataPointer_1a1d3
-	dw DiglettTileDataPointer_1a1d6
-	dw DiglettTileDataPointer_1a1d3
-	dw DiglettTileDataPointer_1a1d9
-	dw DiglettTileDataPointer_1a1dc
-	dw DiglettTileDataPointer_1a1ee
-	dw DiglettTileDataPointer_1a1e2
-	dw DiglettTileDataPointer_1a1e5
-	dw DiglettTileDataPointer_1a1e2
-	dw DiglettTileDataPointer_1a1e8
-	dw DiglettTileDataPointer_1a1eb
-	dw DiglettTileDataPointer_1a1fd
-	dw DiglettTileDataPointer_1a1f1
-	dw DiglettTileDataPointer_1a1f4
-	dw DiglettTileDataPointer_1a1f1
-	dw DiglettTileDataPointer_1a1f7
-	dw DiglettTileDataPointer_1a1fa
-	dw DiglettTileDataPointer_1a20c
-	dw DiglettTileDataPointer_1a200
-	dw DiglettTileDataPointer_1a203
-	dw DiglettTileDataPointer_1a200
-	dw DiglettTileDataPointer_1a206
-	dw DiglettTileDataPointer_1a209
-	dw DiglettTileDataPointer_1a21b
-	dw DiglettTileDataPointer_1a20f
-	dw DiglettTileDataPointer_1a212
-	dw DiglettTileDataPointer_1a20f
-	dw DiglettTileDataPointer_1a215
-	dw DiglettTileDataPointer_1a218
-	dw DiglettTileDataPointer_1a22a
-	dw DiglettTileDataPointer_1a21e
-	dw DiglettTileDataPointer_1a221
-	dw DiglettTileDataPointer_1a21e
-	dw DiglettTileDataPointer_1a224
-	dw DiglettTileDataPointer_1a227
-	dw DiglettTileDataPointer_1a239
-	dw DiglettTileDataPointer_1a22d
-	dw DiglettTileDataPointer_1a230
-	dw DiglettTileDataPointer_1a22d
-	dw DiglettTileDataPointer_1a233
-	dw DiglettTileDataPointer_1a236
-	dw DiglettTileDataPointer_1a248
-	dw DiglettTileDataPointer_1a23c
-	dw DiglettTileDataPointer_1a23f
-	dw DiglettTileDataPointer_1a23c
-	dw DiglettTileDataPointer_1a242
-	dw DiglettTileDataPointer_1a245
-	dw DiglettTileDataPointer_1a257
-	dw DiglettTileDataPointer_1a24b
-	dw DiglettTileDataPointer_1a24e
-	dw DiglettTileDataPointer_1a24b
-	dw DiglettTileDataPointer_1a251
-	dw DiglettTileDataPointer_1a254
+DiglettTileIdsPointers: ; 0x19f15
+; Tilemaps for each Diglett in each of its states.
+; Each Diglett has six states. States 1 and 3 share the same tilemap.
+; Diglett 0
+	dw DiglettTileIds_Diglett0_State0
+	dw DiglettTileIds_Diglett0_State1
+	dw DiglettTileIds_Diglett0_State2
+	dw DiglettTileIds_Diglett0_State1
+	dw DiglettTileIds_Diglett0_State4
+	dw DiglettTileIds_Diglett0_State5
+; Diglett 1
+	dw DiglettTileIds_Diglett1_State0
+	dw DiglettTileIds_Diglett1_State1
+	dw DiglettTileIds_Diglett1_State2
+	dw DiglettTileIds_Diglett1_State1
+	dw DiglettTileIds_Diglett1_State4
+	dw DiglettTileIds_Diglett1_State5
+; Diglett 2
+	dw DiglettTileIds_Diglett2_State0
+	dw DiglettTileIds_Diglett2_State1
+	dw DiglettTileIds_Diglett2_State2
+	dw DiglettTileIds_Diglett2_State1
+	dw DiglettTileIds_Diglett2_State4
+	dw DiglettTileIds_Diglett2_State5
+; Diglett 3
+	dw DiglettTileIds_Diglett3_State0
+	dw DiglettTileIds_Diglett3_State1
+	dw DiglettTileIds_Diglett3_State2
+	dw DiglettTileIds_Diglett3_State1
+	dw DiglettTileIds_Diglett3_State4
+	dw DiglettTileIds_Diglett3_State5
+; Diglett 4
+	dw DiglettTileIds_Diglett4_State0
+	dw DiglettTileIds_Diglett4_State1
+	dw DiglettTileIds_Diglett4_State2
+	dw DiglettTileIds_Diglett4_State1
+	dw DiglettTileIds_Diglett4_State4
+	dw DiglettTileIds_Diglett4_State5
+; Diglett 5
+	dw DiglettTileIds_Diglett5_State0
+	dw DiglettTileIds_Diglett5_State1
+	dw DiglettTileIds_Diglett5_State2
+	dw DiglettTileIds_Diglett5_State1
+	dw DiglettTileIds_Diglett5_State4
+	dw DiglettTileIds_Diglett5_State5
+; Diglett 6
+	dw DiglettTileIds_Diglett6_State0
+	dw DiglettTileIds_Diglett6_State1
+	dw DiglettTileIds_Diglett6_State2
+	dw DiglettTileIds_Diglett6_State1
+	dw DiglettTileIds_Diglett6_State4
+	dw DiglettTileIds_Diglett6_State5
+; Diglett 7
+	dw DiglettTileIds_Diglett7_State0
+	dw DiglettTileIds_Diglett7_State1
+	dw DiglettTileIds_Diglett7_State2
+	dw DiglettTileIds_Diglett7_State1
+	dw DiglettTileIds_Diglett7_State4
+	dw DiglettTileIds_Diglett7_State5
+; Diglett 8
+	dw DiglettTileIds_Diglett8_State0
+	dw DiglettTileIds_Diglett8_State1
+	dw DiglettTileIds_Diglett8_State2
+	dw DiglettTileIds_Diglett8_State1
+	dw DiglettTileIds_Diglett8_State4
+	dw DiglettTileIds_Diglett8_State5
+; Diglett 9
+	dw DiglettTileIds_Diglett9_State0
+	dw DiglettTileIds_Diglett9_State1
+	dw DiglettTileIds_Diglett9_State2
+	dw DiglettTileIds_Diglett9_State1
+	dw DiglettTileIds_Diglett9_State4
+	dw DiglettTileIds_Diglett9_State5
+; Diglett 10
+	dw DiglettTileIds_Diglett10_State0
+	dw DiglettTileIds_Diglett10_State1
+	dw DiglettTileIds_Diglett10_State2
+	dw DiglettTileIds_Diglett10_State1
+	dw DiglettTileIds_Diglett10_State4
+	dw DiglettTileIds_Diglett10_State5
+; Diglett 11
+	dw DiglettTileIds_Diglett11_State0
+	dw DiglettTileIds_Diglett11_State1
+	dw DiglettTileIds_Diglett11_State2
+	dw DiglettTileIds_Diglett11_State1
+	dw DiglettTileIds_Diglett11_State4
+	dw DiglettTileIds_Diglett11_State5
+; Diglett 12
+	dw DiglettTileIds_Diglett12_State0
+	dw DiglettTileIds_Diglett12_State1
+	dw DiglettTileIds_Diglett12_State2
+	dw DiglettTileIds_Diglett12_State1
+	dw DiglettTileIds_Diglett12_State4
+	dw DiglettTileIds_Diglett12_State5
+; Diglett 13
+	dw DiglettTileIds_Diglett13_State0
+	dw DiglettTileIds_Diglett13_State1
+	dw DiglettTileIds_Diglett13_State2
+	dw DiglettTileIds_Diglett13_State1
+	dw DiglettTileIds_Diglett13_State4
+	dw DiglettTileIds_Diglett13_State5
+; Diglett 14
+	dw DiglettTileIds_Diglett14_State0
+	dw DiglettTileIds_Diglett14_State1
+	dw DiglettTileIds_Diglett14_State2
+	dw DiglettTileIds_Diglett14_State1
+	dw DiglettTileIds_Diglett14_State4
+	dw DiglettTileIds_Diglett14_State5
+; Diglett 15
+	dw DiglettTileIds_Diglett15_State0
+	dw DiglettTileIds_Diglett15_State1
+	dw DiglettTileIds_Diglett15_State2
+	dw DiglettTileIds_Diglett15_State1
+	dw DiglettTileIds_Diglett15_State4
+	dw DiglettTileIds_Diglett15_State5
+; Diglett 16
+	dw DiglettTileIds_Diglett16_State0
+	dw DiglettTileIds_Diglett16_State1
+	dw DiglettTileIds_Diglett16_State2
+	dw DiglettTileIds_Diglett16_State1
+	dw DiglettTileIds_Diglett16_State4
+	dw DiglettTileIds_Diglett16_State5
+; Diglett 17
+	dw DiglettTileIds_Diglett17_State0
+	dw DiglettTileIds_Diglett17_State1
+	dw DiglettTileIds_Diglett17_State2
+	dw DiglettTileIds_Diglett17_State1
+	dw DiglettTileIds_Diglett17_State4
+	dw DiglettTileIds_Diglett17_State5
+; Diglett 18
+	dw DiglettTileIds_Diglett18_State0
+	dw DiglettTileIds_Diglett18_State1
+	dw DiglettTileIds_Diglett18_State2
+	dw DiglettTileIds_Diglett18_State1
+	dw DiglettTileIds_Diglett18_State4
+	dw DiglettTileIds_Diglett18_State5
+; Diglett 19
+	dw DiglettTileIds_Diglett19_State0
+	dw DiglettTileIds_Diglett19_State1
+	dw DiglettTileIds_Diglett19_State2
+	dw DiglettTileIds_Diglett19_State1
+	dw DiglettTileIds_Diglett19_State4
+	dw DiglettTileIds_Diglett19_State5
+; Diglett 20
+	dw DiglettTileIds_Diglett20_State0
+	dw DiglettTileIds_Diglett20_State1
+	dw DiglettTileIds_Diglett20_State2
+	dw DiglettTileIds_Diglett20_State1
+	dw DiglettTileIds_Diglett20_State4
+	dw DiglettTileIds_Diglett20_State5
+; Diglett 21
+	dw DiglettTileIds_Diglett21_State0
+	dw DiglettTileIds_Diglett21_State1
+	dw DiglettTileIds_Diglett21_State2
+	dw DiglettTileIds_Diglett21_State1
+	dw DiglettTileIds_Diglett21_State4
+	dw DiglettTileIds_Diglett21_State5
+; Diglett 22
+	dw DiglettTileIds_Diglett22_State0
+	dw DiglettTileIds_Diglett22_State1
+	dw DiglettTileIds_Diglett22_State2
+	dw DiglettTileIds_Diglett22_State1
+	dw DiglettTileIds_Diglett22_State4
+	dw DiglettTileIds_Diglett22_State5
+; Diglett 23
+	dw DiglettTileIds_Diglett23_State0
+	dw DiglettTileIds_Diglett23_State1
+	dw DiglettTileIds_Diglett23_State2
+	dw DiglettTileIds_Diglett23_State1
+	dw DiglettTileIds_Diglett23_State4
+	dw DiglettTileIds_Diglett23_State5
+; Diglett 24
+	dw DiglettTileIds_Diglett24_State0
+	dw DiglettTileIds_Diglett24_State1
+	dw DiglettTileIds_Diglett24_State2
+	dw DiglettTileIds_Diglett24_State1
+	dw DiglettTileIds_Diglett24_State4
+	dw DiglettTileIds_Diglett24_State5
+; Diglett 25
+	dw DiglettTileIds_Diglett25_State0
+	dw DiglettTileIds_Diglett25_State1
+	dw DiglettTileIds_Diglett25_State2
+	dw DiglettTileIds_Diglett25_State1
+	dw DiglettTileIds_Diglett25_State4
+	dw DiglettTileIds_Diglett25_State5
+; Diglett 26
+	dw DiglettTileIds_Diglett26_State0
+	dw DiglettTileIds_Diglett26_State1
+	dw DiglettTileIds_Diglett26_State2
+	dw DiglettTileIds_Diglett26_State1
+	dw DiglettTileIds_Diglett26_State4
+	dw DiglettTileIds_Diglett26_State5
+; Diglett 27
+	dw DiglettTileIds_Diglett27_State0
+	dw DiglettTileIds_Diglett27_State1
+	dw DiglettTileIds_Diglett27_State2
+	dw DiglettTileIds_Diglett27_State1
+	dw DiglettTileIds_Diglett27_State4
+	dw DiglettTileIds_Diglett27_State5
+; Diglett 28
+	dw DiglettTileIds_Diglett28_State0
+	dw DiglettTileIds_Diglett28_State1
+	dw DiglettTileIds_Diglett28_State2
+	dw DiglettTileIds_Diglett28_State1
+	dw DiglettTileIds_Diglett28_State4
+	dw DiglettTileIds_Diglett28_State5
+; Diglett 29
+	dw DiglettTileIds_Diglett29_State0
+	dw DiglettTileIds_Diglett29_State1
+	dw DiglettTileIds_Diglett29_State2
+	dw DiglettTileIds_Diglett29_State1
+	dw DiglettTileIds_Diglett29_State4
+	dw DiglettTileIds_Diglett29_State5
+; Diglett 30
+	dw DiglettTileIds_Diglett30_State0
+	dw DiglettTileIds_Diglett30_State1
+	dw DiglettTileIds_Diglett30_State2
+	dw DiglettTileIds_Diglett30_State1
+	dw DiglettTileIds_Diglett30_State4
+	dw DiglettTileIds_Diglett30_State5
 
-DiglettTileDataPointer_1a089: ; 0x1a089
-	dbw $01, DiglettTileData_1a25a
-DiglettTileDataPointer_1a08c: ; 0x1a08c
-	dbw $01, DiglettTileData_1a268
-DiglettTileDataPointer_1a08f: ; 0x1a08f
-	dbw $01, DiglettTileData_1a276
-DiglettTileDataPointer_1a092: ; 0x1a092
-	dbw $01, DiglettTileData_1a284
-DiglettTileDataPointer_1a095: ; 0x1a095
-	dbw $01, DiglettTileData_1a292
-DiglettTileDataPointer_1a098: ; 0x1a098
-	dbw $01, DiglettTileData_1a2a0
-DiglettTileDataPointer_1a09b: ; 0x1a09b
-	dbw $01, DiglettTileData_1a2ae
-DiglettTileDataPointer_1a09e: ; 0x1a09e
-	dbw $01, DiglettTileData_1a2bc
-DiglettTileDataPointer_1a0a1: ; 0x1a0a1
-	dbw $01, DiglettTileData_1a2ca
-DiglettTileDataPointer_1a0a4: ; 0x1a0a4
-	dbw $01, DiglettTileData_1a2d8
-DiglettTileDataPointer_1a0a7: ; 0x1a0a7
-	dbw $01, DiglettTileData_1a2e6
-DiglettTileDataPointer_1a0aa: ; 0x1a0aa
-	dbw $01, DiglettTileData_1a2f4
-DiglettTileDataPointer_1a0ad: ; 0x1a0ad
-	dbw $01, DiglettTileData_1a302
-DiglettTileDataPointer_1a0b0: ; 0x1a0b0
-	dbw $01, DiglettTileData_1a310
-DiglettTileDataPointer_1a0b3: ; 0x1a0b3
-	dbw $01, DiglettTileData_1a31e
-DiglettTileDataPointer_1a0b6: ; 0x1a0b6
-	dbw $01, DiglettTileData_1a32c
-DiglettTileDataPointer_1a0b9: ; 0x1a0b9
-	dbw $01, DiglettTileData_1a33a
-DiglettTileDataPointer_1a0bc: ; 0x1a0bc
-	dbw $01, DiglettTileData_1a348
-DiglettTileDataPointer_1a0bf: ; 0x1a0bf
-	dbw $01, DiglettTileData_1a356
-DiglettTileDataPointer_1a0c2: ; 0x1a0c2
-	dbw $01, DiglettTileData_1a364
-DiglettTileDataPointer_1a0c5: ; 0x1a0c5
-	dbw $01, DiglettTileData_1a372
-DiglettTileDataPointer_1a0c8: ; 0x1a0c8
-	dbw $01, DiglettTileData_1a380
-DiglettTileDataPointer_1a0cb: ; 0x1a0cb
-	dbw $01, DiglettTileData_1a38e
-DiglettTileDataPointer_1a0ce: ; 0x1a0ce
-	dbw $01, DiglettTileData_1a39c
-DiglettTileDataPointer_1a0d1: ; 0x1a0d1
-	dbw $01, DiglettTileData_1a3aa
-DiglettTileDataPointer_1a0d4: ; 0x1a0d4
-	dbw $01, DiglettTileData_1a3b8
-DiglettTileDataPointer_1a0d7: ; 0x1a0d7
-	dbw $01, DiglettTileData_1a3c6
-DiglettTileDataPointer_1a0da: ; 0x1a0da
-	dbw $01, DiglettTileData_1a3d4
-DiglettTileDataPointer_1a0dd: ; 0x1a0dd
-	dbw $01, DiglettTileData_1a3e2
-DiglettTileDataPointer_1a0e0: ; 0x1a0e0
-	dbw $01, DiglettTileData_1a3f0
-DiglettTileDataPointer_1a0e3: ; 0x1a0e3
-	dbw $01, DiglettTileData_1a3fe
-DiglettTileDataPointer_1a0e6: ; 0x1a0e6
-	dbw $01, DiglettTileData_1a40c
-DiglettTileDataPointer_1a0e9: ; 0x1a0e9
-	dbw $01, DiglettTileData_1a41a
-DiglettTileDataPointer_1a0ec: ; 0x1a0ec
-	dbw $01, DiglettTileData_1a428
-DiglettTileDataPointer_1a0ef: ; 0x1a0ef
-	dbw $01, DiglettTileData_1a436
-DiglettTileDataPointer_1a0f2: ; 0x1a0f2
-	dbw $01, DiglettTileData_1a444
-DiglettTileDataPointer_1a0f5: ; 0x1a0f5
-	dbw $01, DiglettTileData_1a452
-DiglettTileDataPointer_1a0f8: ; 0x1a0f8
-	dbw $01, DiglettTileData_1a460
-DiglettTileDataPointer_1a0fb: ; 0x1a0fb
-	dbw $01, DiglettTileData_1a46e
-DiglettTileDataPointer_1a0fe: ; 0x1a0fe
-	dbw $01, DiglettTileData_1a47c
-DiglettTileDataPointer_1a101: ; 0x1a101
-	dbw $01, DiglettTileData_1a48a
-DiglettTileDataPointer_1a104: ; 0x1a104
-	dbw $01, DiglettTileData_1a498
-DiglettTileDataPointer_1a107: ; 0x1a107
-	dbw $01, DiglettTileData_1a4a6
-DiglettTileDataPointer_1a10a: ; 0x1a10a
-	dbw $01, DiglettTileData_1a4b4
-DiglettTileDataPointer_1a10d: ; 0x1a10d
-	dbw $01, DiglettTileData_1a4c2
-DiglettTileDataPointer_1a110: ; 0x1a110
-	dbw $01, DiglettTileData_1a4d0
-DiglettTileDataPointer_1a113: ; 0x1a113
-	dbw $01, DiglettTileData_1a4de
-DiglettTileDataPointer_1a116: ; 0x1a116
-	dbw $01, DiglettTileData_1a4ec
-DiglettTileDataPointer_1a119: ; 0x1a119
-	dbw $01, DiglettTileData_1a4fa
-DiglettTileDataPointer_1a11c: ; 0x1a11c
-	dbw $01, DiglettTileData_1a508
-DiglettTileDataPointer_1a11f: ; 0x1a11f
-	dbw $01, DiglettTileData_1a516
-DiglettTileDataPointer_1a122: ; 0x1a122
-	dbw $01, DiglettTileData_1a524
-DiglettTileDataPointer_1a125: ; 0x1a125
-	dbw $01, DiglettTileData_1a532
-DiglettTileDataPointer_1a128: ; 0x1a128
-	dbw $01, DiglettTileData_1a540
-DiglettTileDataPointer_1a12b: ; 0x1a12b
-	dbw $01, DiglettTileData_1a54e
-DiglettTileDataPointer_1a12e: ; 0x1a12e
-	dbw $01, DiglettTileData_1a55c
-DiglettTileDataPointer_1a131: ; 0x1a131
-	dbw $01, DiglettTileData_1a56a
-DiglettTileDataPointer_1a134: ; 0x1a134
-	dbw $01, DiglettTileData_1a578
-DiglettTileDataPointer_1a137: ; 0x1a137
-	dbw $01, DiglettTileData_1a586
-DiglettTileDataPointer_1a13a: ; 0x1a13a
-	dbw $01, DiglettTileData_1a594
-DiglettTileDataPointer_1a13d: ; 0x1a13d
-	dbw $01, DiglettTileData_1a5a2
-DiglettTileDataPointer_1a140: ; 0x1a140
-	dbw $01, DiglettTileData_1a5b0
-DiglettTileDataPointer_1a143: ; 0x1a143
-	dbw $01, DiglettTileData_1a5be
-DiglettTileDataPointer_1a146: ; 0x1a146
-	dbw $01, DiglettTileData_1a5cc
-DiglettTileDataPointer_1a149: ; 0x1a149
-	dbw $01, DiglettTileData_1a5da
-DiglettTileDataPointer_1a14c: ; 0x1a14c
-	dbw $01, DiglettTileData_1a5e8
-DiglettTileDataPointer_1a14f: ; 0x1a14f
-	dbw $01, DiglettTileData_1a5f6
-DiglettTileDataPointer_1a152: ; 0x1a152
-	dbw $01, DiglettTileData_1a604
-DiglettTileDataPointer_1a155: ; 0x1a155
-	dbw $01, DiglettTileData_1a612
-DiglettTileDataPointer_1a158: ; 0x1a158
-	dbw $01, DiglettTileData_1a620
-DiglettTileDataPointer_1a15b: ; 0x1a15b
-	dbw $01, DiglettTileData_1a62e
-DiglettTileDataPointer_1a15e: ; 0x1a15e
-	dbw $01, DiglettTileData_1a63c
-DiglettTileDataPointer_1a161: ; 0x1a161
-	dbw $01, DiglettTileData_1a64a
-DiglettTileDataPointer_1a164: ; 0x1a164
-	dbw $01, DiglettTileData_1a658
-DiglettTileDataPointer_1a167: ; 0x1a167
-	dbw $01, DiglettTileData_1a666
-DiglettTileDataPointer_1a16a: ; 0x1a16a
-	dbw $01, DiglettTileData_1a674
-DiglettTileDataPointer_1a16d: ; 0x1a16d
-	dbw $01, DiglettTileData_1a682
-DiglettTileDataPointer_1a170: ; 0x1a170
-	dbw $01, DiglettTileData_1a690
-DiglettTileDataPointer_1a173: ; 0x1a173
-	dbw $01, DiglettTileData_1a69e
-DiglettTileDataPointer_1a176: ; 0x1a176
-	dbw $01, DiglettTileData_1a6ac
-DiglettTileDataPointer_1a179: ; 0x1a179
-	dbw $01, DiglettTileData_1a6ba
-DiglettTileDataPointer_1a17c: ; 0x1a17c
-	dbw $01, DiglettTileData_1a6c8
-DiglettTileDataPointer_1a17f: ; 0x1a17f
-	dbw $01, DiglettTileData_1a6d6
-DiglettTileDataPointer_1a182: ; 0x1a182
-	dbw $01, DiglettTileData_1a6e4
-DiglettTileDataPointer_1a185: ; 0x1a185
-	dbw $01, DiglettTileData_1a6f2
-DiglettTileDataPointer_1a188: ; 0x1a188
-	dbw $01, DiglettTileData_1a700
-DiglettTileDataPointer_1a18b: ; 0x1a18b
-	dbw $01, DiglettTileData_1a70e
-DiglettTileDataPointer_1a18e: ; 0x1a18e
-	dbw $01, DiglettTileData_1a71c
-DiglettTileDataPointer_1a191: ; 0x1a191
-	dbw $01, DiglettTileData_1a72a
-DiglettTileDataPointer_1a194: ; 0x1a194
-	dbw $01, DiglettTileData_1a738
-DiglettTileDataPointer_1a197: ; 0x1a197
-	dbw $01, DiglettTileData_1a746
-DiglettTileDataPointer_1a19a: ; 0x1a19a
-	dbw $01, DiglettTileData_1a754
-DiglettTileDataPointer_1a19d: ; 0x1a19d
-	dbw $01, DiglettTileData_1a762
-DiglettTileDataPointer_1a1a0: ; 0x1a1a0
-	dbw $01, DiglettTileData_1a770
-DiglettTileDataPointer_1a1a3: ; 0x1a1a3
-	dbw $01, DiglettTileData_1a77e
-DiglettTileDataPointer_1a1a6: ; 0x1a1a6
-	dbw $01, DiglettTileData_1a78c
-DiglettTileDataPointer_1a1a9: ; 0x1a1a9
-	dbw $01, DiglettTileData_1a79a
-DiglettTileDataPointer_1a1ac: ; 0x1a1ac
-	dbw $01, DiglettTileData_1a7a8
-DiglettTileDataPointer_1a1af: ; 0x1a1af
-	dbw $01, DiglettTileData_1a7b6
-DiglettTileDataPointer_1a1b2: ; 0x1a1b2
-	dbw $01, DiglettTileData_1a7c4
-DiglettTileDataPointer_1a1b5: ; 0x1a1b5
-	dbw $01, DiglettTileData_1a7d2
-DiglettTileDataPointer_1a1b8: ; 0x1a1b8
-	dbw $01, DiglettTileData_1a7e0
-DiglettTileDataPointer_1a1bb: ; 0x1a1bb
-	dbw $01, DiglettTileData_1a7ee
-DiglettTileDataPointer_1a1be: ; 0x1a1be
-	dbw $01, DiglettTileData_1a7fc
-DiglettTileDataPointer_1a1c1: ; 0x1a1c1
-	dbw $01, DiglettTileData_1a80a
-DiglettTileDataPointer_1a1c4: ; 0x1a1c4
-	dbw $01, DiglettTileData_1a818
-DiglettTileDataPointer_1a1c7: ; 0x1a1c7
-	dbw $01, DiglettTileData_1a826
-DiglettTileDataPointer_1a1ca: ; 0x1a1ca
-	dbw $01, DiglettTileData_1a834
-DiglettTileDataPointer_1a1cd: ; 0x1a1cd
-	dbw $01, DiglettTileData_1a842
-DiglettTileDataPointer_1a1d0: ; 0x1a1d0
-	dbw $01, DiglettTileData_1a850
-DiglettTileDataPointer_1a1d3: ; 0x1a1d3
-	dbw $01, DiglettTileData_1a85e
-DiglettTileDataPointer_1a1d6: ; 0x1a1d6
-	dbw $01, DiglettTileData_1a86c
-DiglettTileDataPointer_1a1d9: ; 0x1a1d9
-	dbw $01, DiglettTileData_1a87a
-DiglettTileDataPointer_1a1dc: ; 0x1a1dc
-	dbw $01, DiglettTileData_1a888
-DiglettTileDataPointer_1a1df: ; 0x1a1df
-	dbw $01, DiglettTileData_1a896
-DiglettTileDataPointer_1a1e2: ; 0x1a1e2
-	dbw $01, DiglettTileData_1a8a4
-DiglettTileDataPointer_1a1e5: ; 0x1a1e5
-	dbw $01, DiglettTileData_1a8b2
-DiglettTileDataPointer_1a1e8: ; 0x1a1e8
-	dbw $01, DiglettTileData_1a8c0
-DiglettTileDataPointer_1a1eb: ; 0x1a1eb
-	dbw $01, DiglettTileData_1a8ce
-DiglettTileDataPointer_1a1ee: ; 0x1a1ee
-	dbw $01, DiglettTileData_1a8dc
-DiglettTileDataPointer_1a1f1: ; 0x1a1f1
-	dbw $01, DiglettTileData_1a8ea
-DiglettTileDataPointer_1a1f4: ; 0x1a1f4
-	dbw $01, DiglettTileData_1a8f8
-DiglettTileDataPointer_1a1f7: ; 0x1a1f7
-	dbw $01, DiglettTileData_1a906
-DiglettTileDataPointer_1a1fa: ; 0x1a1fa
-	dbw $01, DiglettTileData_1a914
-DiglettTileDataPointer_1a1fd: ; 0x1a1fd
-	dbw $01, DiglettTileData_1a922
-DiglettTileDataPointer_1a200: ; 0x1a200
-	dbw $01, DiglettTileData_1a930
-DiglettTileDataPointer_1a203: ; 0x1a203
-	dbw $01, DiglettTileData_1a93e
-DiglettTileDataPointer_1a206: ; 0x1a206
-	dbw $01, DiglettTileData_1a94c
-DiglettTileDataPointer_1a209: ; 0x1a209
-	dbw $01, DiglettTileData_1a95a
-DiglettTileDataPointer_1a20c: ; 0x1a20c
-	dbw $01, DiglettTileData_1a968
-DiglettTileDataPointer_1a20f: ; 0x1a20f
-	dbw $01, DiglettTileData_1a976
-DiglettTileDataPointer_1a212: ; 0x1a212
-	dbw $01, DiglettTileData_1a984
-DiglettTileDataPointer_1a215: ; 0x1a215
-	dbw $01, DiglettTileData_1a992
-DiglettTileDataPointer_1a218: ; 0x1a218
-	dbw $01, DiglettTileData_1a9a0
-DiglettTileDataPointer_1a21b: ; 0x1a21b
-	dbw $01, DiglettTileData_1a9ae
-DiglettTileDataPointer_1a21e: ; 0x1a21e
-	dbw $01, DiglettTileData_1a9bc
-DiglettTileDataPointer_1a221: ; 0x1a221
-	dbw $01, DiglettTileData_1a9ca
-DiglettTileDataPointer_1a224: ; 0x1a224
-	dbw $01, DiglettTileData_1a9d8
-DiglettTileDataPointer_1a227: ; 0x1a227
-	dbw $01, DiglettTileData_1a9e6
-DiglettTileDataPointer_1a22a: ; 0x1a22a
-	dbw $01, DiglettTileData_1a9f4
-DiglettTileDataPointer_1a22d: ; 0x1a22d
-	dbw $01, DiglettTileData_1aa02
-DiglettTileDataPointer_1a230: ; 0x1a230
-	dbw $01, DiglettTileData_1aa10
-DiglettTileDataPointer_1a233: ; 0x1a233
-	dbw $01, DiglettTileData_1aa1e
-DiglettTileDataPointer_1a236: ; 0x1a236
-	dbw $01, DiglettTileData_1aa2c
-DiglettTileDataPointer_1a239: ; 0x1a239
-	dbw $01, DiglettTileData_1aa3a
-DiglettTileDataPointer_1a23c: ; 0x1a23c
-	dbw $01, DiglettTileData_1aa48
-DiglettTileDataPointer_1a23f: ; 0x1a23f
-	dbw $01, DiglettTileData_1aa56
-DiglettTileDataPointer_1a242: ; 0x1a242
-	dbw $01, DiglettTileData_1aa64
-DiglettTileDataPointer_1a245: ; 0x1a245
-	dbw $01, DiglettTileData_1aa72
-DiglettTileDataPointer_1a248: ; 0x1a248
-	dbw $01, DiglettTileData_1aa80
-DiglettTileDataPointer_1a24b: ; 0x1a24b
-	dbw $01, DiglettTileData_1aa8e
-DiglettTileDataPointer_1a24e: ; 0x1a24e
-	dbw $01, DiglettTileData_1aa9c
-DiglettTileDataPointer_1a251: ; 0x1a251
-	dbw $01, DiglettTileData_1aaaa
-DiglettTileDataPointer_1a254: ; 0x1a254
-	dbw $01, DiglettTileData_1aab8
-DiglettTileDataPointer_1a257: ; 0x1a257
-	dbw $01, DiglettTileData_1aac6
+DiglettTileIds_Diglett0_State1: ; 0x1a089
+	db $01
+	dw DiglettTileIds_Diglett0_State1_1
 
-DiglettTileData_1a25a: ; 0x1a25a
+DiglettTileIds_Diglett0_State2: ; 0x1a08c
+	db $01
+	dw DiglettTileIds_Diglett0_State2_1
+
+DiglettTileIds_Diglett0_State4: ; 0x1a08f
+	db $01
+	dw DiglettTileIds_Diglett0_State4_1
+
+DiglettTileIds_Diglett0_State5: ; 0x1a092
+	db $01
+	dw DiglettTileIds_Diglett0_State5_1
+
+DiglettTileIds_Diglett0_State0: ; 0x1a095
+	db $01
+	dw DiglettTileIds_Diglett0_State0_1
+
+DiglettTileIds_Diglett1_State1: ; 0x1a098
+	db $01
+	dw DiglettTileIds_Diglett1_State1_1
+
+DiglettTileIds_Diglett1_State2: ; 0x1a09b
+	db $01
+	dw DiglettTileIds_Diglett1_State2_1
+
+DiglettTileIds_Diglett1_State4: ; 0x1a09e
+	db $01
+	dw DiglettTileIds_Diglett1_State4_1
+
+DiglettTileIds_Diglett1_State5: ; 0x1a0a1
+	db $01
+	dw DiglettTileIds_Diglett1_State5_1
+
+DiglettTileIds_Diglett1_State0: ; 0x1a0a4
+	db $01
+	dw DiglettTileIds_Diglett1_State0_1
+
+DiglettTileIds_Diglett2_State1: ; 0x1a0a7
+	db $01
+	dw DiglettTileIds_Diglett2_State1_1
+
+DiglettTileIds_Diglett2_State2: ; 0x1a0aa
+	db $01
+	dw DiglettTileIds_Diglett2_State2_1
+
+DiglettTileIds_Diglett2_State4: ; 0x1a0ad
+	db $01
+	dw DiglettTileIds_Diglett2_State4_1
+
+DiglettTileIds_Diglett2_State5: ; 0x1a0b0
+	db $01
+	dw DiglettTileIds_Diglett2_State5_1
+
+DiglettTileIds_Diglett2_State0: ; 0x1a0b3
+	db $01
+	dw DiglettTileIds_Diglett2_State0_1
+
+DiglettTileIds_Diglett3_State1: ; 0x1a0b6
+	db $01
+	dw DiglettTileIds_Diglett3_State1_1
+
+DiglettTileIds_Diglett3_State2: ; 0x1a0b9
+	db $01
+	dw DiglettTileIds_Diglett3_State2_1
+
+DiglettTileIds_Diglett3_State4: ; 0x1a0bc
+	db $01
+	dw DiglettTileIds_Diglett3_State4_1
+
+DiglettTileIds_Diglett3_State5: ; 0x1a0bf
+	db $01
+	dw DiglettTileIds_Diglett3_State5_1
+
+DiglettTileIds_Diglett3_State0: ; 0x1a0c2
+	db $01
+	dw DiglettTileIds_Diglett3_State0_1
+
+DiglettTileIds_Diglett4_State1: ; 0x1a0c5
+	db $01
+	dw DiglettTileIds_Diglett4_State1_1
+
+DiglettTileIds_Diglett4_State2: ; 0x1a0c8
+	db $01
+	dw DiglettTileIds_Diglett4_State2_1
+
+DiglettTileIds_Diglett4_State4: ; 0x1a0cb
+	db $01
+	dw DiglettTileIds_Diglett4_State4_1
+
+DiglettTileIds_Diglett4_State5: ; 0x1a0ce
+	db $01
+	dw DiglettTileIds_Diglett4_State5_1
+
+DiglettTileIds_Diglett4_State0: ; 0x1a0d1
+	db $01
+	dw DiglettTileIds_Diglett4_State0_1
+
+DiglettTileIds_Diglett5_State1: ; 0x1a0d4
+	db $01
+	dw DiglettTileIds_Diglett5_State1_1
+
+DiglettTileIds_Diglett5_State2: ; 0x1a0d7
+	db $01
+	dw DiglettTileIds_Diglett5_State2_1
+
+DiglettTileIds_Diglett5_State4: ; 0x1a0da
+	db $01
+	dw DiglettTileIds_Diglett5_State4_1
+
+DiglettTileIds_Diglett5_State5: ; 0x1a0dd
+	db $01
+	dw DiglettTileIds_Diglett5_State5_1
+
+DiglettTileIds_Diglett5_State0: ; 0x1a0e0
+	db $01
+	dw DiglettTileIds_Diglett5_State0_1
+
+DiglettTileIds_Diglett6_State1: ; 0x1a0e3
+	db $01
+	dw DiglettTileIds_Diglett6_State1_1
+
+DiglettTileIds_Diglett6_State2: ; 0x1a0e6
+	db $01
+	dw DiglettTileIds_Diglett6_State2_1
+
+DiglettTileIds_Diglett6_State4: ; 0x1a0e9
+	db $01
+	dw DiglettTileIds_Diglett6_State4_1
+
+DiglettTileIds_Diglett6_State5: ; 0x1a0ec
+	db $01
+	dw DiglettTileIds_Diglett6_State5_1
+
+DiglettTileIds_Diglett6_State0: ; 0x1a0ef
+	db $01
+	dw DiglettTileIds_Diglett6_State0_1
+
+DiglettTileIds_Diglett7_State1: ; 0x1a0f2
+	db $01
+	dw DiglettTileIds_Diglett7_State1_1
+
+DiglettTileIds_Diglett7_State2: ; 0x1a0f5
+	db $01
+	dw DiglettTileIds_Diglett7_State2_1
+
+DiglettTileIds_Diglett7_State4: ; 0x1a0f8
+	db $01
+	dw DiglettTileIds_Diglett7_State4_1
+
+DiglettTileIds_Diglett7_State5: ; 0x1a0fb
+	db $01
+	dw DiglettTileIds_Diglett7_State5_1
+
+DiglettTileIds_Diglett7_State0: ; 0x1a0fe
+	db $01
+	dw DiglettTileIds_Diglett7_State0_1
+
+DiglettTileIds_Diglett8_State1: ; 0x1a101
+	db $01
+	dw DiglettTileIds_Diglett8_State1_1
+
+DiglettTileIds_Diglett8_State2: ; 0x1a104
+	db $01
+	dw DiglettTileIds_Diglett8_State2_1
+
+DiglettTileIds_Diglett8_State4: ; 0x1a107
+	db $01
+	dw DiglettTileIds_Diglett8_State4_1
+
+DiglettTileIds_Diglett8_State5: ; 0x1a10a
+	db $01
+	dw DiglettTileIds_Diglett8_State5_1
+
+DiglettTileIds_Diglett8_State0: ; 0x1a10d
+	db $01
+	dw DiglettTileIds_Diglett8_State0_1
+
+DiglettTileIds_Diglett9_State1: ; 0x1a110
+	db $01
+	dw DiglettTileIds_Diglett9_State1_1
+
+DiglettTileIds_Diglett9_State2: ; 0x1a113
+	db $01
+	dw DiglettTileIds_Diglett9_State2_1
+
+DiglettTileIds_Diglett9_State4: ; 0x1a116
+	db $01
+	dw DiglettTileIds_Diglett9_State4_1
+
+DiglettTileIds_Diglett9_State5: ; 0x1a119
+	db $01
+	dw DiglettTileIds_Diglett9_State5_1
+
+DiglettTileIds_Diglett9_State0: ; 0x1a11c
+	db $01
+	dw DiglettTileIds_Diglett9_State0_1
+
+DiglettTileIds_Diglett10_State1: ; 0x1a11f
+	db $01
+	dw DiglettTileIds_Diglett10_State1_1
+
+DiglettTileIds_Diglett10_State2: ; 0x1a122
+	db $01
+	dw DiglettTileIds_Diglett10_State2_1
+
+DiglettTileIds_Diglett10_State4: ; 0x1a125
+	db $01
+	dw DiglettTileIds_Diglett10_State4_1
+
+DiglettTileIds_Diglett10_State5: ; 0x1a128
+	db $01
+	dw DiglettTileIds_Diglett10_State5_1
+
+DiglettTileIds_Diglett10_State0: ; 0x1a12b
+	db $01
+	dw DiglettTileIds_Diglett10_State0_1
+
+DiglettTileIds_Diglett11_State1: ; 0x1a12e
+	db $01
+	dw DiglettTileIds_Diglett11_State1_1
+
+DiglettTileIds_Diglett11_State2: ; 0x1a131
+	db $01
+	dw DiglettTileIds_Diglett11_State2_1
+
+DiglettTileIds_Diglett11_State4: ; 0x1a134
+	db $01
+	dw DiglettTileIds_Diglett11_State4_1
+
+DiglettTileIds_Diglett11_State5: ; 0x1a137
+	db $01
+	dw DiglettTileIds_Diglett11_State5_1
+
+DiglettTileIds_Diglett11_State0: ; 0x1a13a
+	db $01
+	dw DiglettTileIds_Diglett11_State0_1
+
+DiglettTileIds_Diglett12_State1: ; 0x1a13d
+	db $01
+	dw DiglettTileIds_Diglett12_State1_1
+
+DiglettTileIds_Diglett12_State2: ; 0x1a140
+	db $01
+	dw DiglettTileIds_Diglett12_State2_1
+
+DiglettTileIds_Diglett12_State4: ; 0x1a143
+	db $01
+	dw DiglettTileIds_Diglett12_State4_1
+
+DiglettTileIds_Diglett12_State5: ; 0x1a146
+	db $01
+	dw DiglettTileIds_Diglett12_State5_1
+
+DiglettTileIds_Diglett12_State0: ; 0x1a149
+	db $01
+	dw DiglettTileIds_Diglett12_State0_1
+
+DiglettTileIds_Diglett13_State1: ; 0x1a14c
+	db $01
+	dw DiglettTileIds_Diglett13_State1_1
+
+DiglettTileIds_Diglett13_State2: ; 0x1a14f
+	db $01
+	dw DiglettTileIds_Diglett13_State2_1
+
+DiglettTileIds_Diglett13_State4: ; 0x1a152
+	db $01
+	dw DiglettTileIds_Diglett13_State4_1
+
+DiglettTileIds_Diglett13_State5: ; 0x1a155
+	db $01
+	dw DiglettTileIds_Diglett13_State5_1
+
+DiglettTileIds_Diglett13_State0: ; 0x1a158
+	db $01
+	dw DiglettTileIds_Diglett13_State0_1
+
+DiglettTileIds_Diglett14_State1: ; 0x1a15b
+	db $01
+	dw DiglettTileIds_Diglett14_State1_1
+
+DiglettTileIds_Diglett14_State2: ; 0x1a15e
+	db $01
+	dw DiglettTileIds_Diglett14_State2_1
+
+DiglettTileIds_Diglett14_State4: ; 0x1a161
+	db $01
+	dw DiglettTileIds_Diglett14_State4_1
+
+DiglettTileIds_Diglett14_State5: ; 0x1a164
+	db $01
+	dw DiglettTileIds_Diglett14_State5_1
+
+DiglettTileIds_Diglett14_State0: ; 0x1a167
+	db $01
+	dw DiglettTileIds_Diglett14_State0_1
+
+DiglettTileIds_Diglett15_State1: ; 0x1a16a
+	db $01
+	dw DiglettTileIds_Diglett15_State1_1
+
+DiglettTileIds_Diglett15_State2: ; 0x1a16d
+	db $01
+	dw DiglettTileIds_Diglett15_State2_1
+
+DiglettTileIds_Diglett15_State4: ; 0x1a170
+	db $01
+	dw DiglettTileIds_Diglett15_State4_1
+
+DiglettTileIds_Diglett15_State5: ; 0x1a173
+	db $01
+	dw DiglettTileIds_Diglett15_State5_1
+
+DiglettTileIds_Diglett15_State0: ; 0x1a176
+	db $01
+	dw DiglettTileIds_Diglett15_State0_1
+
+DiglettTileIds_Diglett16_State1: ; 0x1a179
+	db $01
+	dw DiglettTileIds_Diglett16_State1_1
+
+DiglettTileIds_Diglett16_State2: ; 0x1a17c
+	db $01
+	dw DiglettTileIds_Diglett16_State2_1
+
+DiglettTileIds_Diglett16_State4: ; 0x1a17f
+	db $01
+	dw DiglettTileIds_Diglett16_State4_1
+
+DiglettTileIds_Diglett16_State5: ; 0x1a182
+	db $01
+	dw DiglettTileIds_Diglett16_State5_1
+
+DiglettTileIds_Diglett16_State0: ; 0x1a185
+	db $01
+	dw DiglettTileIds_Diglett16_State0_1
+
+DiglettTileIds_Diglett17_State1: ; 0x1a188
+	db $01
+	dw DiglettTileIds_Diglett17_State1_1
+
+DiglettTileIds_Diglett17_State2: ; 0x1a18b
+	db $01
+	dw DiglettTileIds_Diglett17_State2_1
+
+DiglettTileIds_Diglett17_State4: ; 0x1a18e
+	db $01
+	dw DiglettTileIds_Diglett17_State4_1
+
+DiglettTileIds_Diglett17_State5: ; 0x1a191
+	db $01
+	dw DiglettTileIds_Diglett17_State5_1
+
+DiglettTileIds_Diglett17_State0: ; 0x1a194
+	db $01
+	dw DiglettTileIds_Diglett17_State0_1
+
+DiglettTileIds_Diglett18_State1: ; 0x1a197
+	db $01
+	dw DiglettTileIds_Diglett18_State1_1
+
+DiglettTileIds_Diglett18_State2: ; 0x1a19a
+	db $01
+	dw DiglettTileIds_Diglett18_State2_1
+
+DiglettTileIds_Diglett18_State4: ; 0x1a19d
+	db $01
+	dw DiglettTileIds_Diglett18_State4_1
+
+DiglettTileIds_Diglett18_State5: ; 0x1a1a0
+	db $01
+	dw DiglettTileIds_Diglett18_State5_1
+
+DiglettTileIds_Diglett18_State0: ; 0x1a1a3
+	db $01
+	dw DiglettTileIds_Diglett18_State0_1
+
+DiglettTileIds_Diglett19_State1: ; 0x1a1a6
+	db $01
+	dw DiglettTileIds_Diglett19_State1_1
+
+DiglettTileIds_Diglett19_State2: ; 0x1a1a9
+	db $01
+	dw DiglettTileIds_Diglett19_State2_1
+
+DiglettTileIds_Diglett19_State4: ; 0x1a1ac
+	db $01
+	dw DiglettTileIds_Diglett19_State4_1
+
+DiglettTileIds_Diglett19_State5: ; 0x1a1af
+	db $01
+	dw DiglettTileIds_Diglett19_State5_1
+
+DiglettTileIds_Diglett19_State0: ; 0x1a1b2
+	db $01
+	dw DiglettTileIds_Diglett19_State0_1
+
+DiglettTileIds_Diglett20_State1: ; 0x1a1b5
+	db $01
+	dw DiglettTileIds_Diglett20_State1_1
+
+DiglettTileIds_Diglett20_State2: ; 0x1a1b8
+	db $01
+	dw DiglettTileIds_Diglett20_State2_1
+
+DiglettTileIds_Diglett20_State4: ; 0x1a1bb
+	db $01
+	dw DiglettTileIds_Diglett20_State4_1
+
+DiglettTileIds_Diglett20_State5: ; 0x1a1be
+	db $01
+	dw DiglettTileIds_Diglett20_State5_1
+
+DiglettTileIds_Diglett20_State0: ; 0x1a1c1
+	db $01
+	dw DiglettTileIds_Diglett20_State0_1
+
+DiglettTileIds_Diglett21_State1: ; 0x1a1c4
+	db $01
+	dw DiglettTileIds_Diglett21_State1_1
+
+DiglettTileIds_Diglett21_State2: ; 0x1a1c7
+	db $01
+	dw DiglettTileIds_Diglett21_State2_1
+
+DiglettTileIds_Diglett21_State4: ; 0x1a1ca
+	db $01
+	dw DiglettTileIds_Diglett21_State4_1
+
+DiglettTileIds_Diglett21_State5: ; 0x1a1cd
+	db $01
+	dw DiglettTileIds_Diglett21_State5_1
+
+DiglettTileIds_Diglett21_State0: ; 0x1a1d0
+	db $01
+	dw DiglettTileIds_Diglett21_State0_1
+
+DiglettTileIds_Diglett22_State1: ; 0x1a1d3
+	db $01
+	dw DiglettTileIds_Diglett22_State1_1
+
+DiglettTileIds_Diglett22_State2: ; 0x1a1d6
+	db $01
+	dw DiglettTileIds_Diglett22_State2_1
+
+DiglettTileIds_Diglett22_State4: ; 0x1a1d9
+	db $01
+	dw DiglettTileIds_Diglett22_State4_1
+
+DiglettTileIds_Diglett22_State5: ; 0x1a1dc
+	db $01
+	dw DiglettTileIds_Diglett22_State5_1
+
+DiglettTileIds_Diglett22_State0: ; 0x1a1df
+	db $01
+	dw DiglettTileIds_Diglett22_State0_1
+
+DiglettTileIds_Diglett23_State1: ; 0x1a1e2
+	db $01
+	dw DiglettTileIds_Diglett23_State1_1
+
+DiglettTileIds_Diglett23_State2: ; 0x1a1e5
+	db $01
+	dw DiglettTileIds_Diglett23_State2_1
+
+DiglettTileIds_Diglett23_State4: ; 0x1a1e8
+	db $01
+	dw DiglettTileIds_Diglett23_State4_1
+
+DiglettTileIds_Diglett23_State5: ; 0x1a1eb
+	db $01
+	dw DiglettTileIds_Diglett23_State5_1
+
+DiglettTileIds_Diglett23_State0: ; 0x1a1ee
+	db $01
+	dw DiglettTileIds_Diglett23_State0_1
+
+DiglettTileIds_Diglett24_State1: ; 0x1a1f1
+	db $01
+	dw DiglettTileIds_Diglett24_State1_1
+
+DiglettTileIds_Diglett24_State2: ; 0x1a1f4
+	db $01
+	dw DiglettTileIds_Diglett24_State2_1
+
+DiglettTileIds_Diglett24_State4: ; 0x1a1f7
+	db $01
+	dw DiglettTileIds_Diglett24_State4_1
+
+DiglettTileIds_Diglett24_State5: ; 0x1a1fa
+	db $01
+	dw DiglettTileIds_Diglett24_State5_1
+
+DiglettTileIds_Diglett24_State0: ; 0x1a1fd
+	db $01
+	dw DiglettTileIds_Diglett24_State0_1
+
+DiglettTileIds_Diglett25_State1: ; 0x1a200
+	db $01
+	dw DiglettTileIds_Diglett25_State1_1
+
+DiglettTileIds_Diglett25_State2: ; 0x1a203
+	db $01
+	dw DiglettTileIds_Diglett25_State2_1
+
+DiglettTileIds_Diglett25_State4: ; 0x1a206
+	db $01
+	dw DiglettTileIds_Diglett25_State4_1
+
+DiglettTileIds_Diglett25_State5: ; 0x1a209
+	db $01
+	dw DiglettTileIds_Diglett25_State5_1
+
+DiglettTileIds_Diglett25_State0: ; 0x1a20c
+	db $01
+	dw DiglettTileIds_Diglett25_State0_1
+
+DiglettTileIds_Diglett26_State1: ; 0x1a20f
+	db $01
+	dw DiglettTileIds_Diglett26_State1_1
+
+DiglettTileIds_Diglett26_State2: ; 0x1a212
+	db $01
+	dw DiglettTileIds_Diglett26_State2_1
+
+DiglettTileIds_Diglett26_State4: ; 0x1a215
+	db $01
+	dw DiglettTileIds_Diglett26_State4_1
+
+DiglettTileIds_Diglett26_State5: ; 0x1a218
+	db $01
+	dw DiglettTileIds_Diglett26_State5_1
+
+DiglettTileIds_Diglett26_State0: ; 0x1a21b
+	db $01
+	dw DiglettTileIds_Diglett26_State0_1
+
+DiglettTileIds_Diglett27_State1: ; 0x1a21e
+	db $01
+	dw DiglettTileIds_Diglett27_State1_1
+
+DiglettTileIds_Diglett27_State2: ; 0x1a221
+	db $01
+	dw DiglettTileIds_Diglett27_State2_1
+
+DiglettTileIds_Diglett27_State4: ; 0x1a224
+	db $01
+	dw DiglettTileIds_Diglett27_State4_1
+
+DiglettTileIds_Diglett27_State5: ; 0x1a227
+	db $01
+	dw DiglettTileIds_Diglett27_State5_1
+
+DiglettTileIds_Diglett27_State0: ; 0x1a22a
+	db $01
+	dw DiglettTileIds_Diglett27_State0_1
+
+DiglettTileIds_Diglett28_State1: ; 0x1a22d
+	db $01
+	dw DiglettTileIds_Diglett28_State1_1
+
+DiglettTileIds_Diglett28_State2: ; 0x1a230
+	db $01
+	dw DiglettTileIds_Diglett28_State2_1
+
+DiglettTileIds_Diglett28_State4: ; 0x1a233
+	db $01
+	dw DiglettTileIds_Diglett28_State4_1
+
+DiglettTileIds_Diglett28_State5: ; 0x1a236
+	db $01
+	dw DiglettTileIds_Diglett28_State5_1
+
+DiglettTileIds_Diglett28_State0: ; 0x1a239
+	db $01
+	dw DiglettTileIds_Diglett28_State0_1
+
+DiglettTileIds_Diglett29_State1: ; 0x1a23c
+	db $01
+	dw DiglettTileIds_Diglett29_State1_1
+
+DiglettTileIds_Diglett29_State2: ; 0x1a23f
+	db $01
+	dw DiglettTileIds_Diglett29_State2_1
+
+DiglettTileIds_Diglett29_State4: ; 0x1a242
+	db $01
+	dw DiglettTileIds_Diglett29_State4_1
+
+DiglettTileIds_Diglett29_State5: ; 0x1a245
+	db $01
+	dw DiglettTileIds_Diglett29_State5_1
+
+DiglettTileIds_Diglett29_State0: ; 0x1a248
+	db $01
+	dw DiglettTileIds_Diglett29_State0_1
+
+DiglettTileIds_Diglett30_State1: ; 0x1a24b
+	db $01
+	dw DiglettTileIds_Diglett30_State1_1
+
+DiglettTileIds_Diglett30_State2: ; 0x1a24e
+	db $01
+	dw DiglettTileIds_Diglett30_State2_1
+
+DiglettTileIds_Diglett30_State4: ; 0x1a251
+	db $01
+	dw DiglettTileIds_Diglett30_State4_1
+
+DiglettTileIds_Diglett30_State5: ; 0x1a254
+	db $01
+	dw DiglettTileIds_Diglett30_State5_1
+
+DiglettTileIds_Diglett30_State0: ; 0x1a257
+	db $01
+	dw DiglettTileIds_Diglett30_State0_1
+
+DiglettTileIds_Diglett0_State1_1: ; 0x1a25a
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9861
+
+	db $02 ; number of tiles
+	dw vBGMap + $61
 	db $35, $36
-	db $02
-	dw $9881
+
+	db $02 ; number of tiles
+	dw vBGMap + $81
 	db $37, $38
-	db $00  ; terminator
 
-DiglettTileData_1a268: ; 0x1a268
+	db $00 ; terminator
+
+DiglettTileIds_Diglett0_State2_1: ; 0x1a268
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9861
+
+	db $02 ; number of tiles
+	dw vBGMap + $61
 	db $39, $3A
-	db $02
-	dw $9881
+
+	db $02 ; number of tiles
+	dw vBGMap + $81
 	db $3B, $3C
-	db $00  ; terminator
 
-DiglettTileData_1a276: ; 0x1a276
+	db $00 ; terminator
+
+DiglettTileIds_Diglett0_State4_1: ; 0x1a276
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9861
+
+	db $02 ; number of tiles
+	dw vBGMap + $61
 	db $3D, $3E
-	db $02
-	dw $9881
+
+	db $02 ; number of tiles
+	dw vBGMap + $81
 	db $3F, $40
-	db $00  ; terminator
 
-DiglettTileData_1a284: ; 0x1a284
+	db $00 ; terminator
+
+DiglettTileIds_Diglett0_State5_1: ; 0x1a284
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9861
+
+	db $02 ; number of tiles
+	dw vBGMap + $61
 	db $41, $42
-	db $02
-	dw $9881
+
+	db $02 ; number of tiles
+	dw vBGMap + $81
 	db $43, $44
-	db $00  ; terminator
 
-DiglettTileData_1a292: ; 0x1a292
+	db $00 ; terminator
+
+DiglettTileIds_Diglett0_State0_1: ; 0x1a292
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9861
+
+	db $02 ; number of tiles
+	dw vBGMap + $61
 	db $45, $46
-	db $02
-	dw $9881
-	db $47, $48
-	db $00  ; terminator
 
-DiglettTileData_1a2a0: ; 0x1a2a0
+	db $02 ; number of tiles
+	dw vBGMap + $81
+	db $47, $48
+
+	db $00 ; terminator
+
+DiglettTileIds_Diglett1_State1_1: ; 0x1a2a0
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98A1
+
+	db $02 ; number of tiles
+	dw vBGMap + $A1
 	db $35, $36
-	db $02
-	dw $98C1
+
+	db $02 ; number of tiles
+	dw vBGMap + $C1
 	db $37, $38
-	db $00  ; terminator
 
-DiglettTileData_1a2ae: ; 0x1a2ae
+	db $00 ; terminator
+
+DiglettTileIds_Diglett1_State2_1: ; 0x1a2ae
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98A1
+
+	db $02 ; number of tiles
+	dw vBGMap + $A1
 	db $39, $3A
-	db $02
-	dw $98C1
+
+	db $02 ; number of tiles
+	dw vBGMap + $C1
 	db $3B, $3C
-	db $00  ; terminator
 
-DiglettTileData_1a2bc: ; 0x1a2bc
+	db $00 ; terminator
+
+DiglettTileIds_Diglett1_State4_1: ; 0x1a2bc
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98A1
+
+	db $02 ; number of tiles
+	dw vBGMap + $A1
 	db $3D, $3E
-	db $02
-	dw $98C1
+
+	db $02 ; number of tiles
+	dw vBGMap + $C1
 	db $3F, $40
-	db $00  ; terminator
 
-DiglettTileData_1a2ca: ; 0x1a2ca
+	db $00 ; terminator
+
+DiglettTileIds_Diglett1_State5_1: ; 0x1a2ca
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98A1
+
+	db $02 ; number of tiles
+	dw vBGMap + $A1
 	db $41, $42
-	db $02
-	dw $98C1
+
+	db $02 ; number of tiles
+	dw vBGMap + $C1
 	db $43, $44
-	db $00  ; terminator
 
-DiglettTileData_1a2d8: ; 0x1a2d8
+	db $00 ; terminator
+
+DiglettTileIds_Diglett1_State0_1: ; 0x1a2d8
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98A1
+
+	db $02 ; number of tiles
+	dw vBGMap + $A1
 	db $45, $46
-	db $02
-	dw $98C1
-	db $47, $48
-	db $00  ; terminator
 
-DiglettTileData_1a2e6: ; 0x1a2e6
+	db $02 ; number of tiles
+	dw vBGMap + $C1
+	db $47, $48
+
+	db $00 ; terminator
+
+DiglettTileIds_Diglett2_State1_1: ; 0x1a2e6
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98E1
+
+	db $02 ; number of tiles
+	dw vBGMap + $E1
 	db $35, $36
-	db $02
-	dw $9901
+
+	db $02 ; number of tiles
+	dw vBGMap + $101
 	db $37, $38
-	db $00  ; terminator
 
-DiglettTileData_1a2f4: ; 0x1a2f4
+	db $00 ; terminator
+
+DiglettTileIds_Diglett2_State2_1: ; 0x1a2f4
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98E1
+
+	db $02 ; number of tiles
+	dw vBGMap + $E1
 	db $39, $3A
-	db $02
-	dw $9901
+
+	db $02 ; number of tiles
+	dw vBGMap + $101
 	db $3B, $3C
-	db $00  ; terminator
 
-DiglettTileData_1a302: ; 0x1a302
+	db $00 ; terminator
+
+DiglettTileIds_Diglett2_State4_1: ; 0x1a302
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98E1
+
+	db $02 ; number of tiles
+	dw vBGMap + $E1
 	db $3D, $3E
-	db $02
-	dw $9901
+
+	db $02 ; number of tiles
+	dw vBGMap + $101
 	db $3F, $40
-	db $00  ; terminator
 
-DiglettTileData_1a310: ; 0x1a310
+	db $00 ; terminator
+
+DiglettTileIds_Diglett2_State5_1: ; 0x1a310
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98E1
+
+	db $02 ; number of tiles
+	dw vBGMap + $E1
 	db $41, $42
-	db $02
-	dw $9901
+
+	db $02 ; number of tiles
+	dw vBGMap + $101
 	db $43, $44
-	db $00  ; terminator
 
-DiglettTileData_1a31e: ; 0x1a31e
+	db $00 ; terminator
+
+DiglettTileIds_Diglett2_State0_1: ; 0x1a31e
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98E1
+
+	db $02 ; number of tiles
+	dw vBGMap + $E1
 	db $45, $46
-	db $02
-	dw $9901
-	db $47, $48
-	db $00  ; terminator
 
-DiglettTileData_1a32c: ; 0x1a32c
+	db $02 ; number of tiles
+	dw vBGMap + $101
+	db $47, $48
+
+	db $00 ; terminator
+
+DiglettTileIds_Diglett3_State1_1: ; 0x1a32c
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9883
+
+	db $02 ; number of tiles
+	dw vBGMap + $83
 	db $35, $36
-	db $02
-	dw $98A3
+
+	db $02 ; number of tiles
+	dw vBGMap + $A3
 	db $37, $38
-	db $00  ; terminator
 
-DiglettTileData_1a33a: ; 0x1a33a
+	db $00 ; terminator
+
+DiglettTileIds_Diglett3_State2_1: ; 0x1a33a
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9883
+
+	db $02 ; number of tiles
+	dw vBGMap + $83
 	db $39, $3A
-	db $02
-	dw $98A3
+
+	db $02 ; number of tiles
+	dw vBGMap + $A3
 	db $3B, $3C
-	db $00  ; terminator
 
-DiglettTileData_1a348: ; 0x1a348
+	db $00 ; terminator
+
+DiglettTileIds_Diglett3_State4_1: ; 0x1a348
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9883
+
+	db $02 ; number of tiles
+	dw vBGMap + $83
 	db $3D, $3E
-	db $02
-	dw $98A3
+
+	db $02 ; number of tiles
+	dw vBGMap + $A3
 	db $3F, $40
-	db $00  ; terminator
 
-DiglettTileData_1a356: ; 0x1a356
+	db $00 ; terminator
+
+DiglettTileIds_Diglett3_State5_1: ; 0x1a356
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9883
+
+	db $02 ; number of tiles
+	dw vBGMap + $83
 	db $41, $42
-	db $02
-	dw $98A3
+
+	db $02 ; number of tiles
+	dw vBGMap + $A3
 	db $43, $44
-	db $00  ; terminator
 
-DiglettTileData_1a364: ; 0x1a364
+	db $00 ; terminator
+
+DiglettTileIds_Diglett3_State0_1: ; 0x1a364
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9883
+
+	db $02 ; number of tiles
+	dw vBGMap + $83
 	db $45, $46
-	db $02
-	dw $98A3
-	db $47, $48
-	db $00  ; terminator
 
-DiglettTileData_1a372: ; 0x1a372
+	db $02 ; number of tiles
+	dw vBGMap + $A3
+	db $47, $48
+
+	db $00 ; terminator
+
+DiglettTileIds_Diglett4_State1_1: ; 0x1a372
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98C3
+
+	db $02 ; number of tiles
+	dw vBGMap + $C3
 	db $35, $36
-	db $02
-	dw $98E3
+
+	db $02 ; number of tiles
+	dw vBGMap + $E3
 	db $37, $38
-	db $00  ; terminator
 
-DiglettTileData_1a380: ; 0x1a380
+	db $00 ; terminator
+
+DiglettTileIds_Diglett4_State2_1: ; 0x1a380
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98C3
+
+	db $02 ; number of tiles
+	dw vBGMap + $C3
 	db $39, $3A
-	db $02
-	dw $98E3
+
+	db $02 ; number of tiles
+	dw vBGMap + $E3
 	db $3B, $3C
-	db $00  ; terminator
 
-DiglettTileData_1a38e: ; 0x1a38e
+	db $00 ; terminator
+
+DiglettTileIds_Diglett4_State4_1: ; 0x1a38e
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98C3
+
+	db $02 ; number of tiles
+	dw vBGMap + $C3
 	db $3D, $3E
-	db $02
-	dw $98E3
+
+	db $02 ; number of tiles
+	dw vBGMap + $E3
 	db $3F, $40
-	db $00  ; terminator
 
-DiglettTileData_1a39c: ; 0x1a39c
+	db $00 ; terminator
+
+DiglettTileIds_Diglett4_State5_1: ; 0x1a39c
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98C3
+
+	db $02 ; number of tiles
+	dw vBGMap + $C3
 	db $41, $42
-	db $02
-	dw $98E3
+
+	db $02 ; number of tiles
+	dw vBGMap + $E3
 	db $43, $44
-	db $00  ; terminator
 
-DiglettTileData_1a3aa: ; 0x1a3aa
+	db $00 ; terminator
+
+DiglettTileIds_Diglett4_State0_1: ; 0x1a3aa
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98C3
+
+	db $02 ; number of tiles
+	dw vBGMap + $C3
 	db $45, $46
-	db $02
-	dw $98E3
-	db $47, $48
-	db $00  ; terminator
 
-DiglettTileData_1a3b8: ; 0x1a3b8
+	db $02 ; number of tiles
+	dw vBGMap + $E3
+	db $47, $48
+
+	db $00 ; terminator
+
+DiglettTileIds_Diglett5_State1_1: ; 0x1a3b8
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9903
+
+	db $02 ; number of tiles
+	dw vBGMap + $103
 	db $35, $36
-	db $02
-	dw $9923
+
+	db $02 ; number of tiles
+	dw vBGMap + $123
 	db $37, $38
-	db $00  ; terminator
 
-DiglettTileData_1a3c6: ; 0x1a3c6
+	db $00 ; terminator
+
+DiglettTileIds_Diglett5_State2_1: ; 0x1a3c6
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9903
+
+	db $02 ; number of tiles
+	dw vBGMap + $103
 	db $39, $3A
-	db $02
-	dw $9923
+
+	db $02 ; number of tiles
+	dw vBGMap + $123
 	db $3B, $3C
-	db $00  ; terminator
 
-DiglettTileData_1a3d4: ; 0x1a3d4
+	db $00 ; terminator
+
+DiglettTileIds_Diglett5_State4_1: ; 0x1a3d4
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9903
+
+	db $02 ; number of tiles
+	dw vBGMap + $103
 	db $3D, $3E
-	db $02
-	dw $9923
+
+	db $02 ; number of tiles
+	dw vBGMap + $123
 	db $3F, $40
-	db $00  ; terminator
 
-DiglettTileData_1a3e2: ; 0x1a3e2
+	db $00 ; terminator
+
+DiglettTileIds_Diglett5_State5_1: ; 0x1a3e2
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9903
+
+	db $02 ; number of tiles
+	dw vBGMap + $103
 	db $41, $42
-	db $02
-	dw $9923
+
+	db $02 ; number of tiles
+	dw vBGMap + $123
 	db $43, $44
-	db $00  ; terminator
 
-DiglettTileData_1a3f0: ; 0x1a3f0
+	db $00 ; terminator
+
+DiglettTileIds_Diglett5_State0_1: ; 0x1a3f0
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9903
+
+	db $02 ; number of tiles
+	dw vBGMap + $103
 	db $45, $46
-	db $02
-	dw $9923
-	db $47, $48
-	db $00  ; terminator
 
-DiglettTileData_1a3fe: ; 0x1a3fe
+	db $02 ; number of tiles
+	dw vBGMap + $123
+	db $47, $48
+
+	db $00 ; terminator
+
+DiglettTileIds_Diglett6_State1_1: ; 0x1a3fe
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9865
+
+	db $02 ; number of tiles
+	dw vBGMap + $65
 	db $35, $36
-	db $02
-	dw $9885
+
+	db $02 ; number of tiles
+	dw vBGMap + $85
 	db $37, $38
-	db $00  ; terminator
 
-DiglettTileData_1a40c: ; 0x1a40c
+	db $00 ; terminator
+
+DiglettTileIds_Diglett6_State2_1: ; 0x1a40c
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9865
+
+	db $02 ; number of tiles
+	dw vBGMap + $65
 	db $39, $3A
-	db $02
-	dw $9885
+
+	db $02 ; number of tiles
+	dw vBGMap + $85
 	db $3B, $3C
-	db $00  ; terminator
 
-DiglettTileData_1a41a: ; 0x1a41a
+	db $00 ; terminator
+
+DiglettTileIds_Diglett6_State4_1: ; 0x1a41a
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9865
+
+	db $02 ; number of tiles
+	dw vBGMap + $65
 	db $3D, $3E
-	db $02
-	dw $9885
+
+	db $02 ; number of tiles
+	dw vBGMap + $85
 	db $3F, $40
-	db $00  ; terminator
 
-DiglettTileData_1a428: ; 0x1a428
+	db $00 ; terminator
+
+DiglettTileIds_Diglett6_State5_1: ; 0x1a428
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9865
+
+	db $02 ; number of tiles
+	dw vBGMap + $65
 	db $41, $42
-	db $02
-	dw $9885
+
+	db $02 ; number of tiles
+	dw vBGMap + $85
 	db $43, $44
-	db $00  ; terminator
 
-DiglettTileData_1a436: ; 0x1a436
+	db $00 ; terminator
+
+DiglettTileIds_Diglett6_State0_1: ; 0x1a436
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9865
+
+	db $02 ; number of tiles
+	dw vBGMap + $65
 	db $45, $46
-	db $02
-	dw $9885
-	db $47, $48
-	db $00  ; terminator
 
-DiglettTileData_1a444: ; 0x1a444
+	db $02 ; number of tiles
+	dw vBGMap + $85
+	db $47, $48
+
+	db $00 ; terminator
+
+DiglettTileIds_Diglett7_State1_1: ; 0x1a444
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98A5
+
+	db $02 ; number of tiles
+	dw vBGMap + $A5
 	db $35, $36
-	db $02
-	dw $98C5
+
+	db $02 ; number of tiles
+	dw vBGMap + $C5
 	db $37, $38
-	db $00  ; terminator
 
-DiglettTileData_1a452: ; 0x1a452
+	db $00 ; terminator
+
+DiglettTileIds_Diglett7_State2_1: ; 0x1a452
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98A5
+
+	db $02 ; number of tiles
+	dw vBGMap + $A5
 	db $39, $3A
-	db $02
-	dw $98C5
+
+	db $02 ; number of tiles
+	dw vBGMap + $C5
 	db $3B, $3C
-	db $00  ; terminator
 
-DiglettTileData_1a460: ; 0x1a460
+	db $00 ; terminator
+
+DiglettTileIds_Diglett7_State4_1: ; 0x1a460
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98A5
+
+	db $02 ; number of tiles
+	dw vBGMap + $A5
 	db $3D, $3E
-	db $02
-	dw $98C5
+
+	db $02 ; number of tiles
+	dw vBGMap + $C5
 	db $3F, $40
-	db $00  ; terminator
 
-DiglettTileData_1a46e: ; 0x1a46e
+	db $00 ; terminator
+
+DiglettTileIds_Diglett7_State5_1: ; 0x1a46e
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98A5
+
+	db $02 ; number of tiles
+	dw vBGMap + $A5
 	db $41, $42
-	db $02
-	dw $98C5
+
+	db $02 ; number of tiles
+	dw vBGMap + $C5
 	db $43, $44
-	db $00  ; terminator
 
-DiglettTileData_1a47c: ; 0x1a47c
+	db $00 ; terminator
+
+DiglettTileIds_Diglett7_State0_1: ; 0x1a47c
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98A5
+
+	db $02 ; number of tiles
+	dw vBGMap + $A5
 	db $45, $46
-	db $02
-	dw $98C5
-	db $47, $48
-	db $00  ; terminator
 
-DiglettTileData_1a48a: ; 0x1a48a
+	db $02 ; number of tiles
+	dw vBGMap + $C5
+	db $47, $48
+
+	db $00 ; terminator
+
+DiglettTileIds_Diglett8_State1_1: ; 0x1a48a
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98E5
+
+	db $02 ; number of tiles
+	dw vBGMap + $E5
 	db $35, $36
-	db $02
-	dw $9905
+
+	db $02 ; number of tiles
+	dw vBGMap + $105
 	db $37, $38
-	db $00  ; terminator
 
-DiglettTileData_1a498: ; 0x1a498
+	db $00 ; terminator
+
+DiglettTileIds_Diglett8_State2_1: ; 0x1a498
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98E5
+
+	db $02 ; number of tiles
+	dw vBGMap + $E5
 	db $39, $3A
-	db $02
-	dw $9905
+
+	db $02 ; number of tiles
+	dw vBGMap + $105
 	db $3B, $3C
-	db $00  ; terminator
 
-DiglettTileData_1a4a6: ; 0x1a4a6
+	db $00 ; terminator
+
+DiglettTileIds_Diglett8_State4_1: ; 0x1a4a6
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98E5
+
+	db $02 ; number of tiles
+	dw vBGMap + $E5
 	db $3D, $3E
-	db $02
-	dw $9905
+
+	db $02 ; number of tiles
+	dw vBGMap + $105
 	db $3F, $40
-	db $00  ; terminator
 
-DiglettTileData_1a4b4: ; 0x1a4b4
+	db $00 ; terminator
+
+DiglettTileIds_Diglett8_State5_1: ; 0x1a4b4
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98E5
+
+	db $02 ; number of tiles
+	dw vBGMap + $E5
 	db $41, $42
-	db $02
-	dw $9905
+
+	db $02 ; number of tiles
+	dw vBGMap + $105
 	db $43, $44
-	db $00  ; terminator
 
-DiglettTileData_1a4c2: ; 0x1a4c2
+	db $00 ; terminator
+
+DiglettTileIds_Diglett8_State0_1: ; 0x1a4c2
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98E5
+
+	db $02 ; number of tiles
+	dw vBGMap + $E5
 	db $45, $46
-	db $02
-	dw $9905
-	db $47, $48
-	db $00  ; terminator
 
-DiglettTileData_1a4d0: ; 0x1a4d0
+	db $02 ; number of tiles
+	dw vBGMap + $105
+	db $47, $48
+
+	db $00 ; terminator
+
+DiglettTileIds_Diglett9_State1_1: ; 0x1a4d0
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9925
+
+	db $02 ; number of tiles
+	dw vBGMap + $125
 	db $35, $36
-	db $02
-	dw $9945
+
+	db $02 ; number of tiles
+	dw vBGMap + $145
 	db $37, $38
-	db $00  ; terminator
 
-DiglettTileData_1a4de: ; 0x1a4de
+	db $00 ; terminator
+
+DiglettTileIds_Diglett9_State2_1: ; 0x1a4de
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9925
+
+	db $02 ; number of tiles
+	dw vBGMap + $125
 	db $39, $3A
-	db $02
-	dw $9945
+
+	db $02 ; number of tiles
+	dw vBGMap + $145
 	db $3B, $3C
-	db $00  ; terminator
 
-DiglettTileData_1a4ec: ; 0x1a4ec
+	db $00 ; terminator
+
+DiglettTileIds_Diglett9_State4_1: ; 0x1a4ec
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9925
+
+	db $02 ; number of tiles
+	dw vBGMap + $125
 	db $3D, $3E
-	db $02
-	dw $9945
+
+	db $02 ; number of tiles
+	dw vBGMap + $145
 	db $3F, $40
-	db $00  ; terminator
 
-DiglettTileData_1a4fa: ; 0x1a4fa
+	db $00 ; terminator
+
+DiglettTileIds_Diglett9_State5_1: ; 0x1a4fa
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9925
+
+	db $02 ; number of tiles
+	dw vBGMap + $125
 	db $41, $42
-	db $02
-	dw $9945
+
+	db $02 ; number of tiles
+	dw vBGMap + $145
 	db $43, $44
-	db $00  ; terminator
 
-DiglettTileData_1a508: ; 0x1a508
+	db $00 ; terminator
+
+DiglettTileIds_Diglett9_State0_1: ; 0x1a508
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9925
+
+	db $02 ; number of tiles
+	dw vBGMap + $125
 	db $45, $46
-	db $02
-	dw $9945
-	db $47, $48
-	db $00  ; terminator
 
-DiglettTileData_1a516: ; 0x1a516
+	db $02 ; number of tiles
+	dw vBGMap + $145
+	db $47, $48
+
+	db $00 ; terminator
+
+DiglettTileIds_Diglett10_State1_1: ; 0x1a516
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9887
+
+	db $02 ; number of tiles
+	dw vBGMap + $87
 	db $35, $36
-	db $02
-	dw $98A7
+
+	db $02 ; number of tiles
+	dw vBGMap + $A7
 	db $37, $38
-	db $00  ; terminator
 
-DiglettTileData_1a524: ; 0x1a524
+	db $00 ; terminator
+
+DiglettTileIds_Diglett10_State2_1: ; 0x1a524
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9887
+
+	db $02 ; number of tiles
+	dw vBGMap + $87
 	db $39, $3A
-	db $02
-	dw $98A7
+
+	db $02 ; number of tiles
+	dw vBGMap + $A7
 	db $3B, $3C
-	db $00  ; terminator
 
-DiglettTileData_1a532: ; 0x1a532
+	db $00 ; terminator
+
+DiglettTileIds_Diglett10_State4_1: ; 0x1a532
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9887
+
+	db $02 ; number of tiles
+	dw vBGMap + $87
 	db $3D, $3E
-	db $02
-	dw $98A7
+
+	db $02 ; number of tiles
+	dw vBGMap + $A7
 	db $3F, $40
-	db $00  ; terminator
 
-DiglettTileData_1a540: ; 0x1a540
+	db $00 ; terminator
+
+DiglettTileIds_Diglett10_State5_1: ; 0x1a540
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9887
+
+	db $02 ; number of tiles
+	dw vBGMap + $87
 	db $41, $42
-	db $02
-	dw $98A7
+
+	db $02 ; number of tiles
+	dw vBGMap + $A7
 	db $43, $44
-	db $00  ; terminator
 
-DiglettTileData_1a54e: ; 0x1a54e
+	db $00 ; terminator
+
+DiglettTileIds_Diglett10_State0_1: ; 0x1a54e
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9887
+
+	db $02 ; number of tiles
+	dw vBGMap + $87
 	db $45, $46
-	db $02
-	dw $98A7
-	db $47, $48
-	db $00  ; terminator
 
-DiglettTileData_1a55c: ; 0x1a55c
+	db $02 ; number of tiles
+	dw vBGMap + $A7
+	db $47, $48
+
+	db $00 ; terminator
+
+DiglettTileIds_Diglett11_State1_1: ; 0x1a55c
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98C7
+
+	db $02 ; number of tiles
+	dw vBGMap + $C7
 	db $35, $36
-	db $02
-	dw $98E7
+
+	db $02 ; number of tiles
+	dw vBGMap + $E7
 	db $37, $38
-	db $00  ; terminator
 
-DiglettTileData_1a56a: ; 0x1a56a
+	db $00 ; terminator
+
+DiglettTileIds_Diglett11_State2_1: ; 0x1a56a
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98C7
+
+	db $02 ; number of tiles
+	dw vBGMap + $C7
 	db $39, $3A
-	db $02
-	dw $98E7
+
+	db $02 ; number of tiles
+	dw vBGMap + $E7
 	db $3B, $3C
-	db $00  ; terminator
 
-DiglettTileData_1a578: ; 0x1a578
+	db $00 ; terminator
+
+DiglettTileIds_Diglett11_State4_1: ; 0x1a578
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98C7
+
+	db $02 ; number of tiles
+	dw vBGMap + $C7
 	db $3D, $3E
-	db $02
-	dw $98E7
+
+	db $02 ; number of tiles
+	dw vBGMap + $E7
 	db $3F, $40
-	db $00  ; terminator
 
-DiglettTileData_1a586: ; 0x1a586
+	db $00 ; terminator
+
+DiglettTileIds_Diglett11_State5_1: ; 0x1a586
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98C7
+
+	db $02 ; number of tiles
+	dw vBGMap + $C7
 	db $41, $42
-	db $02
-	dw $98E7
+
+	db $02 ; number of tiles
+	dw vBGMap + $E7
 	db $43, $44
-	db $00  ; terminator
 
-DiglettTileData_1a594: ; 0x1a594
+	db $00 ; terminator
+
+DiglettTileIds_Diglett11_State0_1: ; 0x1a594
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98C7
+
+	db $02 ; number of tiles
+	dw vBGMap + $C7
 	db $45, $46
-	db $02
-	dw $98E7
-	db $47, $48
-	db $00  ; terminator
 
-DiglettTileData_1a5a2: ; 0x1a5a2
+	db $02 ; number of tiles
+	dw vBGMap + $E7
+	db $47, $48
+
+	db $00 ; terminator
+
+DiglettTileIds_Diglett12_State1_1: ; 0x1a5a2
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9907
+
+	db $02 ; number of tiles
+	dw vBGMap + $107
 	db $35, $36
-	db $02
-	dw $9927
+
+	db $02 ; number of tiles
+	dw vBGMap + $127
 	db $37, $38
-	db $00  ; terminator
 
-DiglettTileData_1a5b0: ; 0x1a5b0
+	db $00 ; terminator
+
+DiglettTileIds_Diglett12_State2_1: ; 0x1a5b0
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9907
+
+	db $02 ; number of tiles
+	dw vBGMap + $107
 	db $39, $3A
-	db $02
-	dw $9927
+
+	db $02 ; number of tiles
+	dw vBGMap + $127
 	db $3B, $3C
-	db $00  ; terminator
 
-DiglettTileData_1a5be: ; 0x1a5be
+	db $00 ; terminator
+
+DiglettTileIds_Diglett12_State4_1: ; 0x1a5be
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9907
+
+	db $02 ; number of tiles
+	dw vBGMap + $107
 	db $3D, $3E
-	db $02
-	dw $9927
+
+	db $02 ; number of tiles
+	dw vBGMap + $127
 	db $3F, $40
-	db $00  ; terminator
 
-DiglettTileData_1a5cc: ; 0x1a5cc
+	db $00 ; terminator
+
+DiglettTileIds_Diglett12_State5_1: ; 0x1a5cc
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9907
+
+	db $02 ; number of tiles
+	dw vBGMap + $107
 	db $41, $42
-	db $02
-	dw $9927
+
+	db $02 ; number of tiles
+	dw vBGMap + $127
 	db $43, $44
-	db $00  ; terminator
 
-DiglettTileData_1a5da: ; 0x1a5da
+	db $00 ; terminator
+
+DiglettTileIds_Diglett12_State0_1: ; 0x1a5da
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9907
+
+	db $02 ; number of tiles
+	dw vBGMap + $107
 	db $45, $46
-	db $02
-	dw $9927
-	db $47, $48
-	db $00  ; terminator
 
-DiglettTileData_1a5e8: ; 0x1a5e8
+	db $02 ; number of tiles
+	dw vBGMap + $127
+	db $47, $48
+
+	db $00 ; terminator
+
+DiglettTileIds_Diglett13_State1_1: ; 0x1a5e8
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9947
+
+	db $02 ; number of tiles
+	dw vBGMap + $147
 	db $35, $36
-	db $02
-	dw $9967
+
+	db $02 ; number of tiles
+	dw vBGMap + $167
 	db $37, $38
-	db $00  ; terminator
 
-DiglettTileData_1a5f6: ; 0x1a5f6
+	db $00 ; terminator
+
+DiglettTileIds_Diglett13_State2_1: ; 0x1a5f6
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9947
+
+	db $02 ; number of tiles
+	dw vBGMap + $147
 	db $39, $3A
-	db $02
-	dw $9967
+
+	db $02 ; number of tiles
+	dw vBGMap + $167
 	db $3B, $3C
-	db $00  ; terminator
 
-DiglettTileData_1a604: ; 0x1a604
+	db $00 ; terminator
+
+DiglettTileIds_Diglett13_State4_1: ; 0x1a604
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9947
+
+	db $02 ; number of tiles
+	dw vBGMap + $147
 	db $3D, $3E
-	db $02
-	dw $9967
+
+	db $02 ; number of tiles
+	dw vBGMap + $167
 	db $3F, $40
-	db $00  ; terminator
 
-DiglettTileData_1a612: ; 0x1a612
+	db $00 ; terminator
+
+DiglettTileIds_Diglett13_State5_1: ; 0x1a612
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9947
+
+	db $02 ; number of tiles
+	dw vBGMap + $147
 	db $41, $42
-	db $02
-	dw $9967
+
+	db $02 ; number of tiles
+	dw vBGMap + $167
 	db $43, $44
-	db $00  ; terminator
 
-DiglettTileData_1a620: ; 0x1a620
+	db $00 ; terminator
+
+DiglettTileIds_Diglett13_State0_1: ; 0x1a620
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9947
+
+	db $02 ; number of tiles
+	dw vBGMap + $147
 	db $45, $46
-	db $02
-	dw $9967
-	db $47, $48
-	db $00  ; terminator
 
-DiglettTileData_1a62e: ; 0x1a62e
+	db $02 ; number of tiles
+	dw vBGMap + $167
+	db $47, $48
+
+	db $00 ; terminator
+
+DiglettTileIds_Diglett14_State1_1: ; 0x1a62e
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98A9
+
+	db $02 ; number of tiles
+	dw vBGMap + $A9
 	db $35, $36
-	db $02
-	dw $98C9
+
+	db $02 ; number of tiles
+	dw vBGMap + $C9
 	db $37, $38
-	db $00  ; terminator
 
-DiglettTileData_1a63c: ; 0x1a63c
+	db $00 ; terminator
+
+DiglettTileIds_Diglett14_State2_1: ; 0x1a63c
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98A9
+
+	db $02 ; number of tiles
+	dw vBGMap + $A9
 	db $39, $3A
-	db $02
-	dw $98C9
+
+	db $02 ; number of tiles
+	dw vBGMap + $C9
 	db $3B, $3C
-	db $00  ; terminator
 
-DiglettTileData_1a64a: ; 0x1a64a
+	db $00 ; terminator
+
+DiglettTileIds_Diglett14_State4_1: ; 0x1a64a
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98A9
+
+	db $02 ; number of tiles
+	dw vBGMap + $A9
 	db $3D, $3E
-	db $02
-	dw $98C9
+
+	db $02 ; number of tiles
+	dw vBGMap + $C9
 	db $3F, $40
-	db $00  ; terminator
 
-DiglettTileData_1a658: ; 0x1a658
+	db $00 ; terminator
+
+DiglettTileIds_Diglett14_State5_1: ; 0x1a658
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98A9
+
+	db $02 ; number of tiles
+	dw vBGMap + $A9
 	db $41, $42
-	db $02
-	dw $98C9
+
+	db $02 ; number of tiles
+	dw vBGMap + $C9
 	db $43, $44
-	db $00  ; terminator
 
-DiglettTileData_1a666: ; 0x1a666
+	db $00 ; terminator
+
+DiglettTileIds_Diglett14_State0_1: ; 0x1a666
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98A9
+
+	db $02 ; number of tiles
+	dw vBGMap + $A9
 	db $45, $46
-	db $02
-	dw $98C9
-	db $47, $48
-	db $00  ; terminator
 
-DiglettTileData_1a674: ; 0x1a674
+	db $02 ; number of tiles
+	dw vBGMap + $C9
+	db $47, $48
+
+	db $00 ; terminator
+
+DiglettTileIds_Diglett15_State1_1: ; 0x1a674
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98E9
+
+	db $02 ; number of tiles
+	dw vBGMap + $E9
 	db $35, $36
-	db $02
-	dw $9909
+
+	db $02 ; number of tiles
+	dw vBGMap + $109
 	db $37, $38
-	db $00  ; terminator
 
-DiglettTileData_1a682: ; 0x1a682
+	db $00 ; terminator
+
+DiglettTileIds_Diglett15_State2_1: ; 0x1a682
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98E9
+
+	db $02 ; number of tiles
+	dw vBGMap + $E9
 	db $39, $3A
-	db $02
-	dw $9909
+
+	db $02 ; number of tiles
+	dw vBGMap + $109
 	db $3B, $3C
-	db $00  ; terminator
 
-DiglettTileData_1a690: ; 0x1a690
+	db $00 ; terminator
+
+DiglettTileIds_Diglett15_State4_1: ; 0x1a690
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98E9
+
+	db $02 ; number of tiles
+	dw vBGMap + $E9
 	db $3D, $3E
-	db $02
-	dw $9909
+
+	db $02 ; number of tiles
+	dw vBGMap + $109
 	db $3F, $40
-	db $00  ; terminator
 
-DiglettTileData_1a69e: ; 0x1a69e
+	db $00 ; terminator
+
+DiglettTileIds_Diglett15_State5_1: ; 0x1a69e
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98E9
+
+	db $02 ; number of tiles
+	dw vBGMap + $E9
 	db $41, $42
-	db $02
-	dw $9909
+
+	db $02 ; number of tiles
+	dw vBGMap + $109
 	db $43, $44
-	db $00  ; terminator
 
-DiglettTileData_1a6ac: ; 0x1a6ac
+	db $00 ; terminator
+
+DiglettTileIds_Diglett15_State0_1: ; 0x1a6ac
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98E9
+
+	db $02 ; number of tiles
+	dw vBGMap + $E9
 	db $45, $46
-	db $02
-	dw $9909
-	db $47, $48
-	db $00  ; terminator
 
-DiglettTileData_1a6ba: ; 0x1a6ba
+	db $02 ; number of tiles
+	dw vBGMap + $109
+	db $47, $48
+
+	db $00 ; terminator
+
+DiglettTileIds_Diglett16_State1_1: ; 0x1a6ba
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9929
+
+	db $02 ; number of tiles
+	dw vBGMap + $129
 	db $35, $36
-	db $02
-	dw $9949
+
+	db $02 ; number of tiles
+	dw vBGMap + $149
 	db $37, $38
-	db $00  ; terminator
 
-DiglettTileData_1a6c8: ; 0x1a6c8
+	db $00 ; terminator
+
+DiglettTileIds_Diglett16_State2_1: ; 0x1a6c8
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9929
+
+	db $02 ; number of tiles
+	dw vBGMap + $129
 	db $39, $3A
-	db $02
-	dw $9949
+
+	db $02 ; number of tiles
+	dw vBGMap + $149
 	db $3B, $3C
-	db $00  ; terminator
 
-DiglettTileData_1a6d6: ; 0x1a6d6
+	db $00 ; terminator
+
+DiglettTileIds_Diglett16_State4_1: ; 0x1a6d6
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9929
+
+	db $02 ; number of tiles
+	dw vBGMap + $129
 	db $3D, $3E
-	db $02
-	dw $9949
+
+	db $02 ; number of tiles
+	dw vBGMap + $149
 	db $3F, $40
-	db $00  ; terminator
 
-DiglettTileData_1a6e4: ; 0x1a6e4
+	db $00 ; terminator
+
+DiglettTileIds_Diglett16_State5_1: ; 0x1a6e4
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9929
+
+	db $02 ; number of tiles
+	dw vBGMap + $129
 	db $41, $42
-	db $02
-	dw $9949
+
+	db $02 ; number of tiles
+	dw vBGMap + $149
 	db $43, $44
-	db $00  ; terminator
 
-DiglettTileData_1a6f2: ; 0x1a6f2
+	db $00 ; terminator
+
+DiglettTileIds_Diglett16_State0_1: ; 0x1a6f2
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9929
+
+	db $02 ; number of tiles
+	dw vBGMap + $129
 	db $45, $46
-	db $02
-	dw $9949
-	db $47, $48
-	db $00  ; terminator
 
-DiglettTileData_1a700: ; 0x1a700
+	db $02 ; number of tiles
+	dw vBGMap + $149
+	db $47, $48
+
+	db $00 ; terminator
+
+DiglettTileIds_Diglett17_State1_1: ; 0x1a700
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $988B
+
+	db $02 ; number of tiles
+	dw vBGMap + $8B
 	db $35, $36
-	db $02
-	dw $98AB
+
+	db $02 ; number of tiles
+	dw vBGMap + $AB
 	db $37, $38
-	db $00  ; terminator
 
-DiglettTileData_1a70e: ; 0x1a70e
+	db $00 ; terminator
+
+DiglettTileIds_Diglett17_State2_1: ; 0x1a70e
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $988B
+
+	db $02 ; number of tiles
+	dw vBGMap + $8B
 	db $39, $3A
-	db $02
-	dw $98AB
+
+	db $02 ; number of tiles
+	dw vBGMap + $AB
 	db $3B, $3C
-	db $00  ; terminator
 
-DiglettTileData_1a71c: ; 0x1a71c
+	db $00 ; terminator
+
+DiglettTileIds_Diglett17_State4_1: ; 0x1a71c
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $988B
+
+	db $02 ; number of tiles
+	dw vBGMap + $8B
 	db $3D, $3E
-	db $02
-	dw $98AB
+
+	db $02 ; number of tiles
+	dw vBGMap + $AB
 	db $3F, $40
-	db $00  ; terminator
 
-DiglettTileData_1a72a: ; 0x1a72a
+	db $00 ; terminator
+
+DiglettTileIds_Diglett17_State5_1: ; 0x1a72a
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $988B
+
+	db $02 ; number of tiles
+	dw vBGMap + $8B
 	db $41, $42
-	db $02
-	dw $98AB
+
+	db $02 ; number of tiles
+	dw vBGMap + $AB
 	db $43, $44
-	db $00  ; terminator
 
-DiglettTileData_1a738: ; 0x1a738
+	db $00 ; terminator
+
+DiglettTileIds_Diglett17_State0_1: ; 0x1a738
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $988B
+
+	db $02 ; number of tiles
+	dw vBGMap + $8B
 	db $45, $46
-	db $02
-	dw $98AB
-	db $47, $48
-	db $00  ; terminator
 
-DiglettTileData_1a746: ; 0x1a746
+	db $02 ; number of tiles
+	dw vBGMap + $AB
+	db $47, $48
+
+	db $00 ; terminator
+
+DiglettTileIds_Diglett18_State1_1: ; 0x1a746
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98CB
+
+	db $02 ; number of tiles
+	dw vBGMap + $CB
 	db $35, $36
-	db $02
-	dw $98EB
+
+	db $02 ; number of tiles
+	dw vBGMap + $EB
 	db $37, $38
-	db $00  ; terminator
 
-DiglettTileData_1a754: ; 0x1a754
+	db $00 ; terminator
+
+DiglettTileIds_Diglett18_State2_1: ; 0x1a754
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98CB
+
+	db $02 ; number of tiles
+	dw vBGMap + $CB
 	db $39, $3A
-	db $02
-	dw $98EB
+
+	db $02 ; number of tiles
+	dw vBGMap + $EB
 	db $3B, $3C
-	db $00  ; terminator
 
-DiglettTileData_1a762: ; 0x1a762
+	db $00 ; terminator
+
+DiglettTileIds_Diglett18_State4_1: ; 0x1a762
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98CB
+
+	db $02 ; number of tiles
+	dw vBGMap + $CB
 	db $3D, $3E
-	db $02
-	dw $98EB
+
+	db $02 ; number of tiles
+	dw vBGMap + $EB
 	db $3F, $40
-	db $00  ; terminator
 
-DiglettTileData_1a770: ; 0x1a770
+	db $00 ; terminator
+
+DiglettTileIds_Diglett18_State5_1: ; 0x1a770
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98CB
+
+	db $02 ; number of tiles
+	dw vBGMap + $CB
 	db $41, $42
-	db $02
-	dw $98EB
+
+	db $02 ; number of tiles
+	dw vBGMap + $EB
 	db $43, $44
-	db $00  ; terminator
 
-DiglettTileData_1a77e: ; 0x1a77e
+	db $00 ; terminator
+
+DiglettTileIds_Diglett18_State0_1: ; 0x1a77e
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98CB
+
+	db $02 ; number of tiles
+	dw vBGMap + $CB
 	db $45, $46
-	db $02
-	dw $98EB
-	db $47, $48
-	db $00  ; terminator
 
-DiglettTileData_1a78c: ; 0x1a78c
+	db $02 ; number of tiles
+	dw vBGMap + $EB
+	db $47, $48
+
+	db $00 ; terminator
+
+DiglettTileIds_Diglett19_State1_1: ; 0x1a78c
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $990B
+
+	db $02 ; number of tiles
+	dw vBGMap + $10B
 	db $35, $36
-	db $02
-	dw $992B
+
+	db $02 ; number of tiles
+	dw vBGMap + $12B
 	db $37, $38
-	db $00  ; terminator
 
-DiglettTileData_1a79a: ; 0x1a79a
+	db $00 ; terminator
+
+DiglettTileIds_Diglett19_State2_1: ; 0x1a79a
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $990B
+
+	db $02 ; number of tiles
+	dw vBGMap + $10B
 	db $39, $3A
-	db $02
-	dw $992B
+
+	db $02 ; number of tiles
+	dw vBGMap + $12B
 	db $3B, $3C
-	db $00  ; terminator
 
-DiglettTileData_1a7a8: ; 0x1a7a8
+	db $00 ; terminator
+
+DiglettTileIds_Diglett19_State4_1: ; 0x1a7a8
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $990B
+
+	db $02 ; number of tiles
+	dw vBGMap + $10B
 	db $3D, $3E
-	db $02
-	dw $992B
+
+	db $02 ; number of tiles
+	dw vBGMap + $12B
 	db $3F, $40
-	db $00  ; terminator
 
-DiglettTileData_1a7b6: ; 0x1a7b6
+	db $00 ; terminator
+
+DiglettTileIds_Diglett19_State5_1: ; 0x1a7b6
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $990B
+
+	db $02 ; number of tiles
+	dw vBGMap + $10B
 	db $41, $42
-	db $02
-	dw $992B
+
+	db $02 ; number of tiles
+	dw vBGMap + $12B
 	db $43, $44
-	db $00  ; terminator
 
-DiglettTileData_1a7c4: ; 0x1a7c4
+	db $00 ; terminator
+
+DiglettTileIds_Diglett19_State0_1: ; 0x1a7c4
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $990B
+
+	db $02 ; number of tiles
+	dw vBGMap + $10B
 	db $45, $46
-	db $02
-	dw $992B
-	db $47, $48
-	db $00  ; terminator
 
-DiglettTileData_1a7d2: ; 0x1a7d2
+	db $02 ; number of tiles
+	dw vBGMap + $12B
+	db $47, $48
+
+	db $00 ; terminator
+
+DiglettTileIds_Diglett20_State1_1: ; 0x1a7d2
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $994B
+
+	db $02 ; number of tiles
+	dw vBGMap + $14B
 	db $35, $36
-	db $02
-	dw $996B
+
+	db $02 ; number of tiles
+	dw vBGMap + $16B
 	db $37, $38
-	db $00  ; terminator
 
-DiglettTileData_1a7e0: ; 0x1a7e0
+	db $00 ; terminator
+
+DiglettTileIds_Diglett20_State2_1: ; 0x1a7e0
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $994B
+
+	db $02 ; number of tiles
+	dw vBGMap + $14B
 	db $39, $3A
-	db $02
-	dw $996B
+
+	db $02 ; number of tiles
+	dw vBGMap + $16B
 	db $3B, $3C
-	db $00  ; terminator
 
-DiglettTileData_1a7ee: ; 0x1a7ee
+	db $00 ; terminator
+
+DiglettTileIds_Diglett20_State4_1: ; 0x1a7ee
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $994B
+
+	db $02 ; number of tiles
+	dw vBGMap + $14B
 	db $3D, $3E
-	db $02
-	dw $996B
+
+	db $02 ; number of tiles
+	dw vBGMap + $16B
 	db $3F, $40
-	db $00  ; terminator
 
-DiglettTileData_1a7fc: ; 0x1a7fc
+	db $00 ; terminator
+
+DiglettTileIds_Diglett20_State5_1: ; 0x1a7fc
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $994B
+
+	db $02 ; number of tiles
+	dw vBGMap + $14B
 	db $41, $42
-	db $02
-	dw $996B
+
+	db $02 ; number of tiles
+	dw vBGMap + $16B
 	db $43, $44
-	db $00  ; terminator
 
-DiglettTileData_1a80a: ; 0x1a80a
+	db $00 ; terminator
+
+DiglettTileIds_Diglett20_State0_1: ; 0x1a80a
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $994B
+
+	db $02 ; number of tiles
+	dw vBGMap + $14B
 	db $45, $46
-	db $02
-	dw $996B
-	db $47, $48
-	db $00  ; terminator
 
-DiglettTileData_1a818: ; 0x1a818
+	db $02 ; number of tiles
+	dw vBGMap + $16B
+	db $47, $48
+
+	db $00 ; terminator
+
+DiglettTileIds_Diglett21_State1_1: ; 0x1a818
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $986D
+
+	db $02 ; number of tiles
+	dw vBGMap + $6D
 	db $35, $36
-	db $02
-	dw $988D
+
+	db $02 ; number of tiles
+	dw vBGMap + $8D
 	db $37, $38
-	db $00  ; terminator
 
-DiglettTileData_1a826: ; 0x1a826
+	db $00 ; terminator
+
+DiglettTileIds_Diglett21_State2_1: ; 0x1a826
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $986D
+
+	db $02 ; number of tiles
+	dw vBGMap + $6D
 	db $39, $3A
-	db $02
-	dw $988D
+
+	db $02 ; number of tiles
+	dw vBGMap + $8D
 	db $3B, $3C
-	db $00  ; terminator
 
-DiglettTileData_1a834: ; 0x1a834
+	db $00 ; terminator
+
+DiglettTileIds_Diglett21_State4_1: ; 0x1a834
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $986D
+
+	db $02 ; number of tiles
+	dw vBGMap + $6D
 	db $3D, $3E
-	db $02
-	dw $988D
+
+	db $02 ; number of tiles
+	dw vBGMap + $8D
 	db $3F, $40
-	db $00  ; terminator
 
-DiglettTileData_1a842: ; 0x1a842
+	db $00 ; terminator
+
+DiglettTileIds_Diglett21_State5_1: ; 0x1a842
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $986D
+
+	db $02 ; number of tiles
+	dw vBGMap + $6D
 	db $41, $42
-	db $02
-	dw $988D
+
+	db $02 ; number of tiles
+	dw vBGMap + $8D
 	db $43, $44
-	db $00  ; terminator
 
-DiglettTileData_1a850: ; 0x1a850
+	db $00 ; terminator
+
+DiglettTileIds_Diglett21_State0_1: ; 0x1a850
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $986D
+
+	db $02 ; number of tiles
+	dw vBGMap + $6D
 	db $45, $46
-	db $02
-	dw $988D
-	db $47, $48
-	db $00  ; terminator
 
-DiglettTileData_1a85e: ; 0x1a85e
+	db $02 ; number of tiles
+	dw vBGMap + $8D
+	db $47, $48
+
+	db $00 ; terminator
+
+DiglettTileIds_Diglett22_State1_1: ; 0x1a85e
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98AD
+
+	db $02 ; number of tiles
+	dw vBGMap + $AD
 	db $35, $36
-	db $02
-	dw $98CD
+
+	db $02 ; number of tiles
+	dw vBGMap + $CD
 	db $37, $38
-	db $00  ; terminator
 
-DiglettTileData_1a86c: ; 0x1a86c
+	db $00 ; terminator
+
+DiglettTileIds_Diglett22_State2_1: ; 0x1a86c
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98AD
+
+	db $02 ; number of tiles
+	dw vBGMap + $AD
 	db $39, $3A
-	db $02
-	dw $98CD
+
+	db $02 ; number of tiles
+	dw vBGMap + $CD
 	db $3B, $3C
-	db $00  ; terminator
 
-DiglettTileData_1a87a: ; 0x1a87a
+	db $00 ; terminator
+
+DiglettTileIds_Diglett22_State4_1: ; 0x1a87a
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98AD
+
+	db $02 ; number of tiles
+	dw vBGMap + $AD
 	db $3D, $3E
-	db $02
-	dw $98CD
+
+	db $02 ; number of tiles
+	dw vBGMap + $CD
 	db $3F, $40
-	db $00  ; terminator
 
-DiglettTileData_1a888: ; 0x1a888
+	db $00 ; terminator
+
+DiglettTileIds_Diglett22_State5_1: ; 0x1a888
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98AD
+
+	db $02 ; number of tiles
+	dw vBGMap + $AD
 	db $41, $42
-	db $02
-	dw $98CD
+
+	db $02 ; number of tiles
+	dw vBGMap + $CD
 	db $43, $44
-	db $00  ; terminator
 
-DiglettTileData_1a896: ; 0x1a896
+	db $00 ; terminator
+
+DiglettTileIds_Diglett22_State0_1: ; 0x1a896
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98AD
+
+	db $02 ; number of tiles
+	dw vBGMap + $AD
 	db $45, $46
-	db $02
-	dw $98CD
-	db $47, $48
-	db $00  ; terminator
 
-DiglettTileData_1a8a4: ; 0x1a8a4
+	db $02 ; number of tiles
+	dw vBGMap + $CD
+	db $47, $48
+
+	db $00 ; terminator
+
+DiglettTileIds_Diglett23_State1_1: ; 0x1a8a4
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98ED
+
+	db $02 ; number of tiles
+	dw vBGMap + $ED
 	db $35, $36
-	db $02
-	dw $990D
+
+	db $02 ; number of tiles
+	dw vBGMap + $10D
 	db $37, $38
-	db $00  ; terminator
 
-DiglettTileData_1a8b2: ; 0x1a8b2
+	db $00 ; terminator
+
+DiglettTileIds_Diglett23_State2_1: ; 0x1a8b2
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98ED
+
+	db $02 ; number of tiles
+	dw vBGMap + $ED
 	db $39, $3A
-	db $02
-	dw $990D
+
+	db $02 ; number of tiles
+	dw vBGMap + $10D
 	db $3B, $3C
-	db $00  ; terminator
 
-DiglettTileData_1a8c0: ; 0x1a8c0
+	db $00 ; terminator
+
+DiglettTileIds_Diglett23_State4_1: ; 0x1a8c0
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98ED
+
+	db $02 ; number of tiles
+	dw vBGMap + $ED
 	db $3D, $3E
-	db $02
-	dw $990D
+
+	db $02 ; number of tiles
+	dw vBGMap + $10D
 	db $3F, $40
-	db $00  ; terminator
 
-DiglettTileData_1a8ce: ; 0x1a8ce
+	db $00 ; terminator
+
+DiglettTileIds_Diglett23_State5_1: ; 0x1a8ce
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98ED
+
+	db $02 ; number of tiles
+	dw vBGMap + $ED
 	db $41, $42
-	db $02
-	dw $990D
+
+	db $02 ; number of tiles
+	dw vBGMap + $10D
 	db $43, $44
-	db $00  ; terminator
 
-DiglettTileData_1a8dc: ; 0x1a8dc
+	db $00 ; terminator
+
+DiglettTileIds_Diglett23_State0_1: ; 0x1a8dc
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98ED
+
+	db $02 ; number of tiles
+	dw vBGMap + $ED
 	db $45, $46
-	db $02
-	dw $990D
-	db $47, $48
-	db $00  ; terminator
 
-DiglettTileData_1a8ea: ; 0x1a8ea
+	db $02 ; number of tiles
+	dw vBGMap + $10D
+	db $47, $48
+
+	db $00 ; terminator
+
+DiglettTileIds_Diglett24_State1_1: ; 0x1a8ea
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $992D
+
+	db $02 ; number of tiles
+	dw vBGMap + $12D
 	db $35, $36
-	db $02
-	dw $994D
+
+	db $02 ; number of tiles
+	dw vBGMap + $14D
 	db $37, $38
-	db $00  ; terminator
 
-DiglettTileData_1a8f8: ; 0x1a8f8
+	db $00 ; terminator
+
+DiglettTileIds_Diglett24_State2_1: ; 0x1a8f8
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $992D
+
+	db $02 ; number of tiles
+	dw vBGMap + $12D
 	db $39, $3A
-	db $02
-	dw $994D
+
+	db $02 ; number of tiles
+	dw vBGMap + $14D
 	db $3B, $3C
-	db $00  ; terminator
 
-DiglettTileData_1a906: ; 0x1a906
+	db $00 ; terminator
+
+DiglettTileIds_Diglett24_State4_1: ; 0x1a906
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $992D
+
+	db $02 ; number of tiles
+	dw vBGMap + $12D
 	db $3D, $3E
-	db $02
-	dw $994D
+
+	db $02 ; number of tiles
+	dw vBGMap + $14D
 	db $3F, $40
-	db $00  ; terminator
 
-DiglettTileData_1a914: ; 0x1a914
+	db $00 ; terminator
+
+DiglettTileIds_Diglett24_State5_1: ; 0x1a914
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $992D
+
+	db $02 ; number of tiles
+	dw vBGMap + $12D
 	db $41, $42
-	db $02
-	dw $994D
+
+	db $02 ; number of tiles
+	dw vBGMap + $14D
 	db $43, $44
-	db $00  ; terminator
 
-DiglettTileData_1a922: ; 0x1a922
+	db $00 ; terminator
+
+DiglettTileIds_Diglett24_State0_1: ; 0x1a922
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $992D
+
+	db $02 ; number of tiles
+	dw vBGMap + $12D
 	db $45, $46
-	db $02
-	dw $994D
-	db $47, $48
-	db $00  ; terminator
 
-DiglettTileData_1a930: ; 0x1a930
+	db $02 ; number of tiles
+	dw vBGMap + $14D
+	db $47, $48
+
+	db $00 ; terminator
+
+DiglettTileIds_Diglett25_State1_1: ; 0x1a930
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $988F
+
+	db $02 ; number of tiles
+	dw vBGMap + $8F
 	db $35, $36
-	db $02
-	dw $98AF
+
+	db $02 ; number of tiles
+	dw vBGMap + $AF
 	db $37, $38
-	db $00  ; terminator
 
-DiglettTileData_1a93e: ; 0x1a93e
+	db $00 ; terminator
+
+DiglettTileIds_Diglett25_State2_1: ; 0x1a93e
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $988F
+
+	db $02 ; number of tiles
+	dw vBGMap + $8F
 	db $39, $3A
-	db $02
-	dw $98AF
+
+	db $02 ; number of tiles
+	dw vBGMap + $AF
 	db $3B, $3C
-	db $00  ; terminator
 
-DiglettTileData_1a94c: ; 0x1a94c
+	db $00 ; terminator
+
+DiglettTileIds_Diglett25_State4_1: ; 0x1a94c
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $988F
+
+	db $02 ; number of tiles
+	dw vBGMap + $8F
 	db $3D, $3E
-	db $02
-	dw $98AF
+
+	db $02 ; number of tiles
+	dw vBGMap + $AF
 	db $3F, $40
-	db $00  ; terminator
 
-DiglettTileData_1a95a: ; 0x1a95a
+	db $00 ; terminator
+
+DiglettTileIds_Diglett25_State5_1: ; 0x1a95a
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $988F
+
+	db $02 ; number of tiles
+	dw vBGMap + $8F
 	db $41, $42
-	db $02
-	dw $98AF
+
+	db $02 ; number of tiles
+	dw vBGMap + $AF
 	db $43, $44
-	db $00  ; terminator
 
-DiglettTileData_1a968: ; 0x1a968
+	db $00 ; terminator
+
+DiglettTileIds_Diglett25_State0_1: ; 0x1a968
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $988F
+
+	db $02 ; number of tiles
+	dw vBGMap + $8F
 	db $45, $46
-	db $02
-	dw $98AF
-	db $47, $48
-	db $00  ; terminator
 
-DiglettTileData_1a976: ; 0x1a976
+	db $02 ; number of tiles
+	dw vBGMap + $AF
+	db $47, $48
+
+	db $00 ; terminator
+
+DiglettTileIds_Diglett26_State1_1: ; 0x1a976
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98CF
+
+	db $02 ; number of tiles
+	dw vBGMap + $CF
 	db $35, $36
-	db $02
-	dw $98EF
+
+	db $02 ; number of tiles
+	dw vBGMap + $EF
 	db $37, $38
-	db $00  ; terminator
 
-DiglettTileData_1a984: ; 0x1a984
+	db $00 ; terminator
+
+DiglettTileIds_Diglett26_State2_1: ; 0x1a984
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98CF
+
+	db $02 ; number of tiles
+	dw vBGMap + $CF
 	db $39, $3A
-	db $02
-	dw $98EF
+
+	db $02 ; number of tiles
+	dw vBGMap + $EF
 	db $3B, $3C
-	db $00  ; terminator
 
-DiglettTileData_1a992: ; 0x1a992
+	db $00 ; terminator
+
+DiglettTileIds_Diglett26_State4_1: ; 0x1a992
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98CF
+
+	db $02 ; number of tiles
+	dw vBGMap + $CF
 	db $3D, $3E
-	db $02
-	dw $98EF
+
+	db $02 ; number of tiles
+	dw vBGMap + $EF
 	db $3F, $40
-	db $00  ; terminator
 
-DiglettTileData_1a9a0: ; 0x1a9a0
+	db $00 ; terminator
+
+DiglettTileIds_Diglett26_State5_1: ; 0x1a9a0
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98CF
+
+	db $02 ; number of tiles
+	dw vBGMap + $CF
 	db $41, $42
-	db $02
-	dw $98EF
+
+	db $02 ; number of tiles
+	dw vBGMap + $EF
 	db $43, $44
-	db $00  ; terminator
 
-DiglettTileData_1a9ae: ; 0x1a9ae
+	db $00 ; terminator
+
+DiglettTileIds_Diglett26_State0_1: ; 0x1a9ae
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98CF
+
+	db $02 ; number of tiles
+	dw vBGMap + $CF
 	db $45, $46
-	db $02
-	dw $98EF
-	db $47, $48
-	db $00  ; terminator
 
-DiglettTileData_1a9bc: ; 0x1a9bc
+	db $02 ; number of tiles
+	dw vBGMap + $EF
+	db $47, $48
+
+	db $00 ; terminator
+
+DiglettTileIds_Diglett27_State1_1: ; 0x1a9bc
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $990F
+
+	db $02 ; number of tiles
+	dw vBGMap + $10F
 	db $35, $36
-	db $02
-	dw $992F
+
+	db $02 ; number of tiles
+	dw vBGMap + $12F
 	db $37, $38
-	db $00  ; terminator
 
-DiglettTileData_1a9ca: ; 0x1a9ca
+	db $00 ; terminator
+
+DiglettTileIds_Diglett27_State2_1: ; 0x1a9ca
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $990F
+
+	db $02 ; number of tiles
+	dw vBGMap + $10F
 	db $39, $3A
-	db $02
-	dw $992F
+
+	db $02 ; number of tiles
+	dw vBGMap + $12F
 	db $3B, $3C
-	db $00  ; terminator
 
-DiglettTileData_1a9d8: ; 0x1a9d8
+	db $00 ; terminator
+
+DiglettTileIds_Diglett27_State4_1: ; 0x1a9d8
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $990F
+
+	db $02 ; number of tiles
+	dw vBGMap + $10F
 	db $3D, $3E
-	db $02
-	dw $992F
+
+	db $02 ; number of tiles
+	dw vBGMap + $12F
 	db $3F, $40
-	db $00  ; terminator
 
-DiglettTileData_1a9e6: ; 0x1a9e6
+	db $00 ; terminator
+
+DiglettTileIds_Diglett27_State5_1: ; 0x1a9e6
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $990F
+
+	db $02 ; number of tiles
+	dw vBGMap + $10F
 	db $41, $42
-	db $02
-	dw $992F
+
+	db $02 ; number of tiles
+	dw vBGMap + $12F
 	db $43, $44
-	db $00  ; terminator
 
-DiglettTileData_1a9f4: ; 0x1a9f4
+	db $00 ; terminator
+
+DiglettTileIds_Diglett27_State0_1: ; 0x1a9f4
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $990F
+
+	db $02 ; number of tiles
+	dw vBGMap + $10F
 	db $45, $46
-	db $02
-	dw $992F
-	db $47, $48
-	db $00  ; terminator
 
-DiglettTileData_1aa02: ; 0x1aa02
+	db $02 ; number of tiles
+	dw vBGMap + $12F
+	db $47, $48
+
+	db $00 ; terminator
+
+DiglettTileIds_Diglett28_State1_1: ; 0x1aa02
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9871
+
+	db $02 ; number of tiles
+	dw vBGMap + $71
 	db $35, $36
-	db $02
-	dw $9891
+
+	db $02 ; number of tiles
+	dw vBGMap + $91
 	db $37, $38
-	db $00  ; terminator
 
-DiglettTileData_1aa10: ; 0x1aa10
+	db $00 ; terminator
+
+DiglettTileIds_Diglett28_State2_1: ; 0x1aa10
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9871
+
+	db $02 ; number of tiles
+	dw vBGMap + $71
 	db $39, $3A
-	db $02
-	dw $9891
+
+	db $02 ; number of tiles
+	dw vBGMap + $91
 	db $3B, $3C
-	db $00  ; terminator
 
-DiglettTileData_1aa1e: ; 0x1aa1e
+	db $00 ; terminator
+
+DiglettTileIds_Diglett28_State4_1: ; 0x1aa1e
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9871
+
+	db $02 ; number of tiles
+	dw vBGMap + $71
 	db $3D, $3E
-	db $02
-	dw $9891
+
+	db $02 ; number of tiles
+	dw vBGMap + $91
 	db $3F, $40
-	db $00  ; terminator
 
-DiglettTileData_1aa2c: ; 0x1aa2c
+	db $00 ; terminator
+
+DiglettTileIds_Diglett28_State5_1: ; 0x1aa2c
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9871
+
+	db $02 ; number of tiles
+	dw vBGMap + $71
 	db $41, $42
-	db $02
-	dw $9891
+
+	db $02 ; number of tiles
+	dw vBGMap + $91
 	db $43, $44
-	db $00  ; terminator
 
-DiglettTileData_1aa3a: ; 0x1aa3a
+	db $00 ; terminator
+
+DiglettTileIds_Diglett28_State0_1: ; 0x1aa3a
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $9871
+
+	db $02 ; number of tiles
+	dw vBGMap + $71
 	db $45, $46
-	db $02
-	dw $9891
-	db $47, $48
-	db $00  ; terminator
 
-DiglettTileData_1aa48: ; 0x1aa48
+	db $02 ; number of tiles
+	dw vBGMap + $91
+	db $47, $48
+
+	db $00 ; terminator
+
+DiglettTileIds_Diglett29_State1_1: ; 0x1aa48
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98B1
+
+	db $02 ; number of tiles
+	dw vBGMap + $B1
 	db $35, $36
-	db $02
-	dw $98D1
+
+	db $02 ; number of tiles
+	dw vBGMap + $D1
 	db $37, $38
-	db $00  ; terminator
 
-DiglettTileData_1aa56: ; 0x1aa56
+	db $00 ; terminator
+
+DiglettTileIds_Diglett29_State2_1: ; 0x1aa56
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98B1
+
+	db $02 ; number of tiles
+	dw vBGMap + $B1
 	db $39, $3A
-	db $02
-	dw $98D1
+
+	db $02 ; number of tiles
+	dw vBGMap + $D1
 	db $3B, $3C
-	db $00  ; terminator
 
-DiglettTileData_1aa64: ; 0x1aa64
+	db $00 ; terminator
+
+DiglettTileIds_Diglett29_State4_1: ; 0x1aa64
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98B1
+
+	db $02 ; number of tiles
+	dw vBGMap + $B1
 	db $3D, $3E
-	db $02
-	dw $98D1
+
+	db $02 ; number of tiles
+	dw vBGMap + $D1
 	db $3F, $40
-	db $00  ; terminator
 
-DiglettTileData_1aa72: ; 0x1aa72
+	db $00 ; terminator
+
+DiglettTileIds_Diglett29_State5_1: ; 0x1aa72
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98B1
+
+	db $02 ; number of tiles
+	dw vBGMap + $B1
 	db $41, $42
-	db $02
-	dw $98D1
+
+	db $02 ; number of tiles
+	dw vBGMap + $D1
 	db $43, $44
-	db $00  ; terminator
 
-DiglettTileData_1aa80: ; 0x1aa80
+	db $00 ; terminator
+
+DiglettTileIds_Diglett29_State0_1: ; 0x1aa80
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98B1
+
+	db $02 ; number of tiles
+	dw vBGMap + $B1
 	db $45, $46
-	db $02
-	dw $98D1
-	db $47, $48
-	db $00  ; terminator
 
-DiglettTileData_1aa8e: ; 0x1aa8e
+	db $02 ; number of tiles
+	dw vBGMap + $D1
+	db $47, $48
+
+	db $00 ; terminator
+
+DiglettTileIds_Diglett30_State1_1: ; 0x1aa8e
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98F1
+
+	db $02 ; number of tiles
+	dw vBGMap + $F1
 	db $35, $36
-	db $02
-	dw $9911
+
+	db $02 ; number of tiles
+	dw vBGMap + $111
 	db $37, $38
-	db $00  ; terminator
 
-DiglettTileData_1aa9c: ; 0x1aa9c
+	db $00 ; terminator
+
+DiglettTileIds_Diglett30_State2_1: ; 0x1aa9c
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98F1
+
+	db $02 ; number of tiles
+	dw vBGMap + $F1
 	db $39, $3A
-	db $02
-	dw $9911
+
+	db $02 ; number of tiles
+	dw vBGMap + $111
 	db $3B, $3C
-	db $00  ; terminator
 
-DiglettTileData_1aaaa: ; 0x1aaaa
+	db $00 ; terminator
+
+DiglettTileIds_Diglett30_State4_1: ; 0x1aaaa
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98F1
+
+	db $02 ; number of tiles
+	dw vBGMap + $F1
 	db $3D, $3E
-	db $02
-	dw $9911
+
+	db $02 ; number of tiles
+	dw vBGMap + $111
 	db $3F, $40
-	db $00  ; terminator
 
-DiglettTileData_1aab8: ; 0x1aab8
+	db $00 ; terminator
+
+DiglettTileIds_Diglett30_State5_1: ; 0x1aab8
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98F1
+
+	db $02 ; number of tiles
+	dw vBGMap + $F1
 	db $41, $42
-	db $02
-	dw $9911
-	db $43, $44
-	db $00  ; terminator
 
-DiglettTileData_1aac6: ; 0x1aac6
+	db $02 ; number of tiles
+	dw vBGMap + $111
+	db $43, $44
+
+	db $00 ; terminator
+
+DiglettTileIds_Diglett30_State0_1: ; 0x1aac6
 	dw LoadQueuedTileIds
 	db $04 ; total number of tiles
-	db $02
-	dw $98F1
+
+	db $02 ; number of tiles
+	dw vBGMap + $F1
 	db $45, $46
-	db $02
-	dw $9911
+
+	db $02 ; number of tiles
+	dw vBGMap + $111
 	db $47, $48
-	db $00  ; terminator
+
+	db $00 ; terminator

@@ -1,126 +1,130 @@
-BonusMultiplierRailingTileDataPointers_16fc8:
-	dw BonusMultiplierRailingTileData_16ff0
-	dw BonusMultiplierRailingTileData_16ff5
-	dw BonusMultiplierRailingTileData_16ffa
-	dw BonusMultiplierRailingTileData_16fff
-	dw BonusMultiplierRailingTileData_17004
-	dw BonusMultiplierRailingTileData_17009
-	dw BonusMultiplierRailingTileData_1700e
-	dw BonusMultiplierRailingTileData_17013
-	dw BonusMultiplierRailingTileData_17018
-	dw BonusMultiplierRailingTileData_1701d
-	dw BonusMultiplierRailingTileData_17022
-	dw BonusMultiplierRailingTileData_17027
-	dw BonusMultiplierRailingTileData_1702c
-	dw BonusMultiplierRailingTileData_17031
-	dw BonusMultiplierRailingTileData_17036
-	dw BonusMultiplierRailingTileData_1703b
-	dw BonusMultiplierRailingTileData_17040
-	dw BonusMultiplierRailingTileData_17045
-	dw BonusMultiplierRailingTileData_1704a
-	dw BonusMultiplierRailingTileData_1704f
+BonusMultiplierRailingTileGfxPointers_RedField_GameBoy:
+; Loads the tile graphics for the digit shown on a bonus multiplier railing.
+; Indexed by:
+;   0 - 9:   left railing digit (tens)
+;   10 - 19: right railing digit (ones)
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_0
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_1
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_2
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_3
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_4
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_5
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_6
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_7
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_8
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_9
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_10
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_11
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_12
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_13
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_14
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_15
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_16
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_17
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_18
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_19
 
-BonusMultiplierRailingTileData_16ff0: ; 0x16ff0
+BonusMultiplierRailingTileGfx_RedField_GameBoy_0: ; 0x16ff0
 	db $02
-	dw BonusMultiplierRailingTileData_17054
-	dw BonusMultiplierRailingTileData_1705e
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_0_1
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_0_2
 
-BonusMultiplierRailingTileData_16ff5: ; 0x16ff5
+BonusMultiplierRailingTileGfx_RedField_GameBoy_1: ; 0x16ff5
 	db $02
-	dw BonusMultiplierRailingTileData_17068
-	dw BonusMultiplierRailingTileData_17072
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_1_1
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_1_2
 
-BonusMultiplierRailingTileData_16ffa: ; 0x16ffa
+BonusMultiplierRailingTileGfx_RedField_GameBoy_2: ; 0x16ffa
 	db $02
-	dw BonusMultiplierRailingTileData_1707c
-	dw BonusMultiplierRailingTileData_17086
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_2_1
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_2_2
 
-BonusMultiplierRailingTileData_16fff: ; 0x16fff
+BonusMultiplierRailingTileGfx_RedField_GameBoy_3: ; 0x16fff
 	db $02
-	dw BonusMultiplierRailingTileData_17090
-	dw BonusMultiplierRailingTileData_1709a
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_3_1
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_3_2
 
-BonusMultiplierRailingTileData_17004: ; 0x17004
+BonusMultiplierRailingTileGfx_RedField_GameBoy_4: ; 0x17004
 	db $02
-	dw BonusMultiplierRailingTileData_170a4
-	dw BonusMultiplierRailingTileData_170ae
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_4_1
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_4_2
 
-BonusMultiplierRailingTileData_17009: ; 0x17009
+BonusMultiplierRailingTileGfx_RedField_GameBoy_5: ; 0x17009
 	db $02
-	dw BonusMultiplierRailingTileData_170b8
-	dw BonusMultiplierRailingTileData_170c2
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_5_1
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_5_2
 
-BonusMultiplierRailingTileData_1700e: ; 0x1700e
+BonusMultiplierRailingTileGfx_RedField_GameBoy_6: ; 0x1700e
 	db $02
-	dw BonusMultiplierRailingTileData_170cc
-	dw BonusMultiplierRailingTileData_170d6
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_6_1
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_6_2
 
-BonusMultiplierRailingTileData_17013: ; 0x17013
+BonusMultiplierRailingTileGfx_RedField_GameBoy_7: ; 0x17013
 	db $02
-	dw BonusMultiplierRailingTileData_170e0
-	dw BonusMultiplierRailingTileData_170ea
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_7_1
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_7_2
 
-BonusMultiplierRailingTileData_17018: ; 0x17018
+BonusMultiplierRailingTileGfx_RedField_GameBoy_8: ; 0x17018
 	db $02
-	dw BonusMultiplierRailingTileData_170f4
-	dw BonusMultiplierRailingTileData_170fe
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_8_1
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_8_2
 
-BonusMultiplierRailingTileData_1701d: ; 0x1701d
+BonusMultiplierRailingTileGfx_RedField_GameBoy_9: ; 0x1701d
 	db $02
-	dw BonusMultiplierRailingTileData_17108
-	dw BonusMultiplierRailingTileData_17112
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_9_1
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_9_2
 
-BonusMultiplierRailingTileData_17022: ; 0x17022
+BonusMultiplierRailingTileGfx_RedField_GameBoy_10: ; 0x17022
 	db $02
-	dw BonusMultiplierRailingTileData_1711c
-	dw BonusMultiplierRailingTileData_17126
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_10_1
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_10_2
 
-BonusMultiplierRailingTileData_17027: ; 0x17027
+BonusMultiplierRailingTileGfx_RedField_GameBoy_11: ; 0x17027
 	db $02
-	dw BonusMultiplierRailingTileData_17130
-	dw BonusMultiplierRailingTileData_1713a
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_11_1
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_11_2
 
-BonusMultiplierRailingTileData_1702c: ; 0x1702c
+BonusMultiplierRailingTileGfx_RedField_GameBoy_12: ; 0x1702c
 	db $02
-	dw BonusMultiplierRailingTileData_17144
-	dw BonusMultiplierRailingTileData_1714e
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_12_1
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_12_2
 
-BonusMultiplierRailingTileData_17031: ; 0x17031
+BonusMultiplierRailingTileGfx_RedField_GameBoy_13: ; 0x17031
 	db $02
-	dw BonusMultiplierRailingTileData_17158
-	dw BonusMultiplierRailingTileData_17162
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_13_1
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_13_2
 
-BonusMultiplierRailingTileData_17036: ; 0x17036
+BonusMultiplierRailingTileGfx_RedField_GameBoy_14: ; 0x17036
 	db $02
-	dw BonusMultiplierRailingTileData_1716c
-	dw BonusMultiplierRailingTileData_17176
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_14_1
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_14_2
 
-BonusMultiplierRailingTileData_1703b: ; 0x1703b
+BonusMultiplierRailingTileGfx_RedField_GameBoy_15: ; 0x1703b
 	db $02
-	dw BonusMultiplierRailingTileData_17180
-	dw BonusMultiplierRailingTileData_1718a
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_15_1
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_15_2
 
-BonusMultiplierRailingTileData_17040: ; 0x17040
+BonusMultiplierRailingTileGfx_RedField_GameBoy_16: ; 0x17040
 	db $02
-	dw BonusMultiplierRailingTileData_17194
-	dw BonusMultiplierRailingTileData_1719e
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_16_1
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_16_2
 
-BonusMultiplierRailingTileData_17045: ; 0x17045
+BonusMultiplierRailingTileGfx_RedField_GameBoy_17: ; 0x17045
 	db $02
-	dw BonusMultiplierRailingTileData_171a8
-	dw BonusMultiplierRailingTileData_171b2
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_17_1
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_17_2
 
-BonusMultiplierRailingTileData_1704a: ; 0x1704a
+BonusMultiplierRailingTileGfx_RedField_GameBoy_18: ; 0x1704a
 	db $02
-	dw BonusMultiplierRailingTileData_171bc
-	dw BonusMultiplierRailingTileData_171c6
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_18_1
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_18_2
 
-BonusMultiplierRailingTileData_1704f: ; 0x1704f
+BonusMultiplierRailingTileGfx_RedField_GameBoy_19: ; 0x1704f
 	db $02
-	dw BonusMultiplierRailingTileData_171d0
-	dw BonusMultiplierRailingTileData_171da
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_19_1
+	dw BonusMultiplierRailingTileGfx_RedField_GameBoy_19_2
 
-BonusMultiplierRailingTileData_17054: ; 0x17054
+BonusMultiplierRailingTileGfx_RedField_GameBoy_0_1: ; 0x17054
 	dw LoadQueuedTiles
 	db $20 ; total number of bytes
 	db $02 ; number of tiles
@@ -129,7 +133,7 @@ BonusMultiplierRailingTileData_17054: ; 0x17054
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-BonusMultiplierRailingTileData_1705e: ; 0x1705e
+BonusMultiplierRailingTileGfx_RedField_GameBoy_0_2: ; 0x1705e
 	dw LoadQueuedTiles
 	db $20 ; total number of bytes
 	db $02 ; number of tiles
@@ -138,7 +142,7 @@ BonusMultiplierRailingTileData_1705e: ; 0x1705e
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-BonusMultiplierRailingTileData_17068: ; 0x17068
+BonusMultiplierRailingTileGfx_RedField_GameBoy_1_1: ; 0x17068
 	dw LoadQueuedTiles
 	db $20 ; total number of bytes
 	db $02 ; number of tiles
@@ -147,7 +151,7 @@ BonusMultiplierRailingTileData_17068: ; 0x17068
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-BonusMultiplierRailingTileData_17072: ; 0x17072
+BonusMultiplierRailingTileGfx_RedField_GameBoy_1_2: ; 0x17072
 	dw LoadQueuedTiles
 	db $20 ; total number of bytes
 	db $02 ; number of tiles
@@ -156,7 +160,7 @@ BonusMultiplierRailingTileData_17072: ; 0x17072
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-BonusMultiplierRailingTileData_1707c: ; 0x1707c
+BonusMultiplierRailingTileGfx_RedField_GameBoy_2_1: ; 0x1707c
 	dw LoadQueuedTiles
 	db $20 ; total number of bytes
 	db $02 ; number of tiles
@@ -165,7 +169,7 @@ BonusMultiplierRailingTileData_1707c: ; 0x1707c
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-BonusMultiplierRailingTileData_17086: ; 0x17086
+BonusMultiplierRailingTileGfx_RedField_GameBoy_2_2: ; 0x17086
 	dw LoadQueuedTiles
 	db $20 ; total number of bytes
 	db $02 ; number of tiles
@@ -174,7 +178,7 @@ BonusMultiplierRailingTileData_17086: ; 0x17086
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-BonusMultiplierRailingTileData_17090: ; 0x17090
+BonusMultiplierRailingTileGfx_RedField_GameBoy_3_1: ; 0x17090
 	dw LoadQueuedTiles
 	db $20 ; total number of bytes
 	db $02 ; number of tiles
@@ -183,7 +187,7 @@ BonusMultiplierRailingTileData_17090: ; 0x17090
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-BonusMultiplierRailingTileData_1709a: ; 0x1709a
+BonusMultiplierRailingTileGfx_RedField_GameBoy_3_2: ; 0x1709a
 	dw LoadQueuedTiles
 	db $20 ; total number of bytes
 	db $02 ; number of tiles
@@ -192,7 +196,7 @@ BonusMultiplierRailingTileData_1709a: ; 0x1709a
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-BonusMultiplierRailingTileData_170a4: ; 0x170a4
+BonusMultiplierRailingTileGfx_RedField_GameBoy_4_1: ; 0x170a4
 	dw LoadQueuedTiles
 	db $20 ; total number of bytes
 	db $02 ; number of tiles
@@ -201,7 +205,7 @@ BonusMultiplierRailingTileData_170a4: ; 0x170a4
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-BonusMultiplierRailingTileData_170ae: ; 0x170ae
+BonusMultiplierRailingTileGfx_RedField_GameBoy_4_2: ; 0x170ae
 	dw LoadQueuedTiles
 	db $20 ; total number of bytes
 	db $02 ; number of tiles
@@ -210,7 +214,7 @@ BonusMultiplierRailingTileData_170ae: ; 0x170ae
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-BonusMultiplierRailingTileData_170b8: ; 0x170b8
+BonusMultiplierRailingTileGfx_RedField_GameBoy_5_1: ; 0x170b8
 	dw LoadQueuedTiles
 	db $20 ; total number of bytes
 	db $02 ; number of tiles
@@ -219,7 +223,7 @@ BonusMultiplierRailingTileData_170b8: ; 0x170b8
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-BonusMultiplierRailingTileData_170c2: ; 0x170c2
+BonusMultiplierRailingTileGfx_RedField_GameBoy_5_2: ; 0x170c2
 	dw LoadQueuedTiles
 	db $20 ; total number of bytes
 	db $02 ; number of tiles
@@ -228,7 +232,7 @@ BonusMultiplierRailingTileData_170c2: ; 0x170c2
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-BonusMultiplierRailingTileData_170cc: ; 0x170cc
+BonusMultiplierRailingTileGfx_RedField_GameBoy_6_1: ; 0x170cc
 	dw LoadQueuedTiles
 	db $20 ; total number of bytes
 	db $02 ; number of tiles
@@ -237,7 +241,7 @@ BonusMultiplierRailingTileData_170cc: ; 0x170cc
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-BonusMultiplierRailingTileData_170d6: ; 0x170d6
+BonusMultiplierRailingTileGfx_RedField_GameBoy_6_2: ; 0x170d6
 	dw LoadQueuedTiles
 	db $20 ; total number of bytes
 	db $02 ; number of tiles
@@ -246,7 +250,7 @@ BonusMultiplierRailingTileData_170d6: ; 0x170d6
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-BonusMultiplierRailingTileData_170e0: ; 0x170e0
+BonusMultiplierRailingTileGfx_RedField_GameBoy_7_1: ; 0x170e0
 	dw LoadQueuedTiles
 	db $20 ; total number of bytes
 	db $02 ; number of tiles
@@ -255,7 +259,7 @@ BonusMultiplierRailingTileData_170e0: ; 0x170e0
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-BonusMultiplierRailingTileData_170ea: ; 0x170ea
+BonusMultiplierRailingTileGfx_RedField_GameBoy_7_2: ; 0x170ea
 	dw LoadQueuedTiles
 	db $20 ; total number of bytes
 	db $02 ; number of tiles
@@ -264,7 +268,7 @@ BonusMultiplierRailingTileData_170ea: ; 0x170ea
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-BonusMultiplierRailingTileData_170f4: ; 0x170f4
+BonusMultiplierRailingTileGfx_RedField_GameBoy_8_1: ; 0x170f4
 	dw LoadQueuedTiles
 	db $20 ; total number of bytes
 	db $02 ; number of tiles
@@ -273,7 +277,7 @@ BonusMultiplierRailingTileData_170f4: ; 0x170f4
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-BonusMultiplierRailingTileData_170fe: ; 0x170fe
+BonusMultiplierRailingTileGfx_RedField_GameBoy_8_2: ; 0x170fe
 	dw LoadQueuedTiles
 	db $20 ; total number of bytes
 	db $02 ; number of tiles
@@ -282,7 +286,7 @@ BonusMultiplierRailingTileData_170fe: ; 0x170fe
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-BonusMultiplierRailingTileData_17108: ; 0x17108
+BonusMultiplierRailingTileGfx_RedField_GameBoy_9_1: ; 0x17108
 	dw LoadQueuedTiles
 	db $20 ; total number of bytes
 	db $02 ; number of tiles
@@ -291,7 +295,7 @@ BonusMultiplierRailingTileData_17108: ; 0x17108
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-BonusMultiplierRailingTileData_17112: ; 0x17112
+BonusMultiplierRailingTileGfx_RedField_GameBoy_9_2: ; 0x17112
 	dw LoadQueuedTiles
 	db $20 ; total number of bytes
 	db $02 ; number of tiles
@@ -300,7 +304,7 @@ BonusMultiplierRailingTileData_17112: ; 0x17112
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-BonusMultiplierRailingTileData_1711c: ; 0x1711c
+BonusMultiplierRailingTileGfx_RedField_GameBoy_10_1: ; 0x1711c
 	dw LoadQueuedTiles
 	db $20 ; total number of bytes
 	db $02 ; number of tiles
@@ -309,7 +313,7 @@ BonusMultiplierRailingTileData_1711c: ; 0x1711c
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-BonusMultiplierRailingTileData_17126: ; 0x17126
+BonusMultiplierRailingTileGfx_RedField_GameBoy_10_2: ; 0x17126
 	dw LoadQueuedTiles
 	db $20 ; total number of bytes
 	db $02 ; number of tiles
@@ -318,7 +322,7 @@ BonusMultiplierRailingTileData_17126: ; 0x17126
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-BonusMultiplierRailingTileData_17130: ; 0x17130
+BonusMultiplierRailingTileGfx_RedField_GameBoy_11_1: ; 0x17130
 	dw LoadQueuedTiles
 	db $20 ; total number of bytes
 	db $02 ; number of tiles
@@ -327,7 +331,7 @@ BonusMultiplierRailingTileData_17130: ; 0x17130
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-BonusMultiplierRailingTileData_1713a: ; 0x1713a
+BonusMultiplierRailingTileGfx_RedField_GameBoy_11_2: ; 0x1713a
 	dw LoadQueuedTiles
 	db $20 ; total number of bytes
 	db $02 ; number of tiles
@@ -336,7 +340,7 @@ BonusMultiplierRailingTileData_1713a: ; 0x1713a
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-BonusMultiplierRailingTileData_17144: ; 0x17144
+BonusMultiplierRailingTileGfx_RedField_GameBoy_12_1: ; 0x17144
 	dw LoadQueuedTiles
 	db $20 ; total number of bytes
 	db $02 ; number of tiles
@@ -345,7 +349,7 @@ BonusMultiplierRailingTileData_17144: ; 0x17144
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-BonusMultiplierRailingTileData_1714e: ; 0x1714e
+BonusMultiplierRailingTileGfx_RedField_GameBoy_12_2: ; 0x1714e
 	dw LoadQueuedTiles
 	db $20 ; total number of bytes
 	db $02 ; number of tiles
@@ -354,7 +358,7 @@ BonusMultiplierRailingTileData_1714e: ; 0x1714e
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-BonusMultiplierRailingTileData_17158: ; 0x17158
+BonusMultiplierRailingTileGfx_RedField_GameBoy_13_1: ; 0x17158
 	dw LoadQueuedTiles
 	db $20 ; total number of bytes
 	db $02 ; number of tiles
@@ -363,7 +367,7 @@ BonusMultiplierRailingTileData_17158: ; 0x17158
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-BonusMultiplierRailingTileData_17162: ; 0x17162
+BonusMultiplierRailingTileGfx_RedField_GameBoy_13_2: ; 0x17162
 	dw LoadQueuedTiles
 	db $20 ; total number of bytes
 	db $02 ; number of tiles
@@ -372,7 +376,7 @@ BonusMultiplierRailingTileData_17162: ; 0x17162
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-BonusMultiplierRailingTileData_1716c: ; 0x1716c
+BonusMultiplierRailingTileGfx_RedField_GameBoy_14_1: ; 0x1716c
 	dw LoadQueuedTiles
 	db $20 ; total number of bytes
 	db $02 ; number of tiles
@@ -381,7 +385,7 @@ BonusMultiplierRailingTileData_1716c: ; 0x1716c
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-BonusMultiplierRailingTileData_17176: ; 0x17176
+BonusMultiplierRailingTileGfx_RedField_GameBoy_14_2: ; 0x17176
 	dw LoadQueuedTiles
 	db $20 ; total number of bytes
 	db $02 ; number of tiles
@@ -390,7 +394,7 @@ BonusMultiplierRailingTileData_17176: ; 0x17176
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-BonusMultiplierRailingTileData_17180: ; 0x17180
+BonusMultiplierRailingTileGfx_RedField_GameBoy_15_1: ; 0x17180
 	dw LoadQueuedTiles
 	db $20 ; total number of bytes
 	db $02 ; number of tiles
@@ -399,7 +403,7 @@ BonusMultiplierRailingTileData_17180: ; 0x17180
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-BonusMultiplierRailingTileData_1718a: ; 0x1718a
+BonusMultiplierRailingTileGfx_RedField_GameBoy_15_2: ; 0x1718a
 	dw LoadQueuedTiles
 	db $20 ; total number of bytes
 	db $02 ; number of tiles
@@ -408,7 +412,7 @@ BonusMultiplierRailingTileData_1718a: ; 0x1718a
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-BonusMultiplierRailingTileData_17194: ; 0x17194
+BonusMultiplierRailingTileGfx_RedField_GameBoy_16_1: ; 0x17194
 	dw LoadQueuedTiles
 	db $20 ; total number of bytes
 	db $02 ; number of tiles
@@ -417,7 +421,7 @@ BonusMultiplierRailingTileData_17194: ; 0x17194
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-BonusMultiplierRailingTileData_1719e: ; 0x1719e
+BonusMultiplierRailingTileGfx_RedField_GameBoy_16_2: ; 0x1719e
 	dw LoadQueuedTiles
 	db $20 ; total number of bytes
 	db $02 ; number of tiles
@@ -426,7 +430,7 @@ BonusMultiplierRailingTileData_1719e: ; 0x1719e
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-BonusMultiplierRailingTileData_171a8: ; 0x171a8
+BonusMultiplierRailingTileGfx_RedField_GameBoy_17_1: ; 0x171a8
 	dw LoadQueuedTiles
 	db $20 ; total number of bytes
 	db $02 ; number of tiles
@@ -435,7 +439,7 @@ BonusMultiplierRailingTileData_171a8: ; 0x171a8
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-BonusMultiplierRailingTileData_171b2: ; 0x171b2
+BonusMultiplierRailingTileGfx_RedField_GameBoy_17_2: ; 0x171b2
 	dw LoadQueuedTiles
 	db $20 ; total number of bytes
 	db $02 ; number of tiles
@@ -444,7 +448,7 @@ BonusMultiplierRailingTileData_171b2: ; 0x171b2
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-BonusMultiplierRailingTileData_171bc: ; 0x171bc
+BonusMultiplierRailingTileGfx_RedField_GameBoy_18_1: ; 0x171bc
 	dw LoadQueuedTiles
 	db $20 ; total number of bytes
 	db $02 ; number of tiles
@@ -453,7 +457,7 @@ BonusMultiplierRailingTileData_171bc: ; 0x171bc
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-BonusMultiplierRailingTileData_171c6: ; 0x171c6
+BonusMultiplierRailingTileGfx_RedField_GameBoy_18_2: ; 0x171c6
 	dw LoadQueuedTiles
 	db $20 ; total number of bytes
 	db $02 ; number of tiles
@@ -462,7 +466,7 @@ BonusMultiplierRailingTileData_171c6: ; 0x171c6
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-BonusMultiplierRailingTileData_171d0: ; 0x171d0
+BonusMultiplierRailingTileGfx_RedField_GameBoy_19_1: ; 0x171d0
 	dw LoadQueuedTiles
 	db $20 ; total number of bytes
 	db $02 ; number of tiles
@@ -471,7 +475,7 @@ BonusMultiplierRailingTileData_171d0: ; 0x171d0
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-BonusMultiplierRailingTileData_171da: ; 0x171da
+BonusMultiplierRailingTileGfx_RedField_GameBoy_19_2: ; 0x171da
 	dw LoadQueuedTiles
 	db $20 ; total number of bytes
 	db $02 ; number of tiles
@@ -480,29 +484,35 @@ BonusMultiplierRailingTileData_171da: ; 0x171da
 	db Bank(StageRedFieldBottomIndicatorsGfx_Gameboy)
 	db $00
 
-BonusMultiplierRailingTileData_171e4:
-	dw BonusMultiplierRailingTileData_171ec
-	dw BonusMultiplierRailingTileData_171ef
-	dw BonusMultiplierRailingTileData_171f2
-	dw BonusMultiplierRailingTileData_171f5
+BonusMultiplierRailingTileIdsPointers_RedField_GameBoy:
+; Sets the tile id for a bonus multiplier railing's digit, which selects its unlit or lit graphics.
+; Indexed by:
+;   0: left railing digit, unlit
+;   1: left railing digit, lit
+;   2: right railing digit, unlit
+;   3: right railing digit, lit
+	dw BonusMultiplierRailingTileIds_RedField_GameBoy_0
+	dw BonusMultiplierRailingTileIds_RedField_GameBoy_1
+	dw BonusMultiplierRailingTileIds_RedField_GameBoy_2
+	dw BonusMultiplierRailingTileIds_RedField_GameBoy_3
 
-BonusMultiplierRailingTileData_171ec: ; 0x171ec
+BonusMultiplierRailingTileIds_RedField_GameBoy_0: ; 0x171ec
 	db $01
-	dw BonusMultiplierRailingTileData_171f8
+	dw BonusMultiplierRailingTileIds_RedField_GameBoy_0_1
 
-BonusMultiplierRailingTileData_171ef: ; 0x171ef
+BonusMultiplierRailingTileIds_RedField_GameBoy_1: ; 0x171ef
 	db $01
-	dw BonusMultiplierRailingTileData_17204
+	dw BonusMultiplierRailingTileIds_RedField_GameBoy_1_1
 
-BonusMultiplierRailingTileData_171f2: ; 0x171f2
+BonusMultiplierRailingTileIds_RedField_GameBoy_2: ; 0x171f2
 	db $01
-	dw BonusMultiplierRailingTileData_17210
+	dw BonusMultiplierRailingTileIds_RedField_GameBoy_2_1
 
-BonusMultiplierRailingTileData_171f5: ; 0x171f5
+BonusMultiplierRailingTileIds_RedField_GameBoy_3: ; 0x171f5
 	db $01
-	dw BonusMultiplierRailingTileData_1721c
+	dw BonusMultiplierRailingTileIds_RedField_GameBoy_3_1
 
-BonusMultiplierRailingTileData_171f8: ; 0x171f8
+BonusMultiplierRailingTileIds_RedField_GameBoy_0_1: ; 0x171f8
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -516,7 +526,7 @@ BonusMultiplierRailingTileData_171f8: ; 0x171f8
 
 	db $00
 
-BonusMultiplierRailingTileData_17204: ; 0x17204
+BonusMultiplierRailingTileIds_RedField_GameBoy_1_1: ; 0x17204
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -530,7 +540,7 @@ BonusMultiplierRailingTileData_17204: ; 0x17204
 
 	db $00
 
-BonusMultiplierRailingTileData_17210: ; 0x17210
+BonusMultiplierRailingTileIds_RedField_GameBoy_2_1: ; 0x17210
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -544,7 +554,7 @@ BonusMultiplierRailingTileData_17210: ; 0x17210
 
 	db $00
 
-BonusMultiplierRailingTileData_1721c: ; 0x1721c
+BonusMultiplierRailingTileIds_RedField_GameBoy_3_1: ; 0x1721c
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -558,209 +568,215 @@ BonusMultiplierRailingTileData_1721c: ; 0x1721c
 
 	db $00
 
-BonusMultiplierRailingTileDataPointers_17228:
-	dw BonusMultiplierRailingTileData_17278
-	dw BonusMultiplierRailingTileData_1727b
-	dw BonusMultiplierRailingTileData_1727e
-	dw BonusMultiplierRailingTileData_17281
-	dw BonusMultiplierRailingTileData_17284
-	dw BonusMultiplierRailingTileData_17287
-	dw BonusMultiplierRailingTileData_1728a
-	dw BonusMultiplierRailingTileData_1728d
-	dw BonusMultiplierRailingTileData_17290
-	dw BonusMultiplierRailingTileData_17293
-	dw BonusMultiplierRailingTileData_17296
-	dw BonusMultiplierRailingTileData_17299
-	dw BonusMultiplierRailingTileData_1729c
-	dw BonusMultiplierRailingTileData_1729f
-	dw BonusMultiplierRailingTileData_172a2
-	dw BonusMultiplierRailingTileData_172a5
-	dw BonusMultiplierRailingTileData_172a8
-	dw BonusMultiplierRailingTileData_172ab
-	dw BonusMultiplierRailingTileData_172ae
-	dw BonusMultiplierRailingTileData_172b1
-	dw BonusMultiplierRailingTileData_172b4
-	dw BonusMultiplierRailingTileData_172b7
-	dw BonusMultiplierRailingTileData_172ba
-	dw BonusMultiplierRailingTileData_172bd
-	dw BonusMultiplierRailingTileData_172c0
-	dw BonusMultiplierRailingTileData_172c3
-	dw BonusMultiplierRailingTileData_172c6
-	dw BonusMultiplierRailingTileData_172c9
-	dw BonusMultiplierRailingTileData_172cc
-	dw BonusMultiplierRailingTileData_172cf
-	dw BonusMultiplierRailingTileData_172d2
-	dw BonusMultiplierRailingTileData_172d5
-	dw BonusMultiplierRailingTileData_172d8
-	dw BonusMultiplierRailingTileData_172db
-	dw BonusMultiplierRailingTileData_172de
-	dw BonusMultiplierRailingTileData_172e1
-	dw BonusMultiplierRailingTileData_172e4
-	dw BonusMultiplierRailingTileData_172e7
-	dw BonusMultiplierRailingTileData_172ea
-	dw BonusMultiplierRailingTileData_172ed
+BonusMultiplierRailingTileIdsPointers_RedField_GameBoyColor:
+; Sets the tile ids for the digit shown on a bonus multiplier railing.
+; Indexed by:
+;   0 - 9:   left railing digit (tens), unlit
+;   10 - 19: left railing digit (tens), lit
+;   20 - 29: right railing digit (ones), unlit
+;   30 - 39: right railing digit (ones), lit
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_0
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_1
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_2
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_3
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_4
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_5
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_6
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_7
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_8
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_9
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_10
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_11
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_12
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_13
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_14
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_15
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_16
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_17
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_18
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_19
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_20
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_21
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_22
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_23
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_24
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_25
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_26
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_27
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_28
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_29
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_30
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_31
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_32
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_33
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_34
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_35
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_36
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_37
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_38
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_39
 
-BonusMultiplierRailingTileData_17278: ; 0x17278
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_0: ; 0x17278
 	db $01
-	dw BonusMultiplierRailingTileData_172f0
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_0_1
 
-BonusMultiplierRailingTileData_1727b: ; 0x1727b
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_1: ; 0x1727b
 	db $01
-	dw BonusMultiplierRailingTileData_172fc
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_1_1
 
-BonusMultiplierRailingTileData_1727e: ; 0x1727e
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_2: ; 0x1727e
 	db $01
-	dw BonusMultiplierRailingTileData_17308
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_2_1
 
-BonusMultiplierRailingTileData_17281: ; 0x17281
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_3: ; 0x17281
 	db $01
-	dw BonusMultiplierRailingTileData_17314
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_3_1
 
-BonusMultiplierRailingTileData_17284: ; 0x17284
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_4: ; 0x17284
 	db $01
-	dw BonusMultiplierRailingTileData_17320
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_4_1
 
-BonusMultiplierRailingTileData_17287: ; 0x17287
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_5: ; 0x17287
 	db $01
-	dw BonusMultiplierRailingTileData_1732c
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_5_1
 
-BonusMultiplierRailingTileData_1728a: ; 0x1728a
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_6: ; 0x1728a
 	db $01
-	dw BonusMultiplierRailingTileData_17338
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_6_1
 
-BonusMultiplierRailingTileData_1728d: ; 0x1728d
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_7: ; 0x1728d
 	db $01
-	dw BonusMultiplierRailingTileData_17344
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_7_1
 
-BonusMultiplierRailingTileData_17290: ; 0x17290
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_8: ; 0x17290
 	db $01
-	dw BonusMultiplierRailingTileData_17350
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_8_1
 
-BonusMultiplierRailingTileData_17293: ; 0x17293
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_9: ; 0x17293
 	db $01
-	dw BonusMultiplierRailingTileData_1735c
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_9_1
 
-BonusMultiplierRailingTileData_17296: ; 0x17296
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_10: ; 0x17296
 	db $01
-	dw BonusMultiplierRailingTileData_17368
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_10_1
 
-BonusMultiplierRailingTileData_17299: ; 0x17299
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_11: ; 0x17299
 	db $01
-	dw BonusMultiplierRailingTileData_17374
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_11_1
 
-BonusMultiplierRailingTileData_1729c: ; 0x1729c
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_12: ; 0x1729c
 	db $01
-	dw BonusMultiplierRailingTileData_17380
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_12_1
 
-BonusMultiplierRailingTileData_1729f: ; 0x1729f
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_13: ; 0x1729f
 	db $01
-	dw BonusMultiplierRailingTileData_1738c
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_13_1
 
-BonusMultiplierRailingTileData_172a2: ; 0x172a2
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_14: ; 0x172a2
 	db $01
-	dw BonusMultiplierRailingTileData_17398
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_14_1
 
-BonusMultiplierRailingTileData_172a5: ; 0x172a5
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_15: ; 0x172a5
 	db $01
-	dw BonusMultiplierRailingTileData_173a4
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_15_1
 
-BonusMultiplierRailingTileData_172a8: ; 0x172a8
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_16: ; 0x172a8
 	db $01
-	dw BonusMultiplierRailingTileData_173b0
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_16_1
 
-BonusMultiplierRailingTileData_172ab: ; 0x172ab
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_17: ; 0x172ab
 	db $01
-	dw BonusMultiplierRailingTileData_173bc
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_17_1
 
-BonusMultiplierRailingTileData_172ae: ; 0x172ae
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_18: ; 0x172ae
 	db $01
-	dw BonusMultiplierRailingTileData_173c8
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_18_1
 
-BonusMultiplierRailingTileData_172b1: ; 0x172b1
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_19: ; 0x172b1
 	db $01
-	dw BonusMultiplierRailingTileData_173d4
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_19_1
 
-BonusMultiplierRailingTileData_172b4: ; 0x172b4
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_20: ; 0x172b4
 	db $01
-	dw BonusMultiplierRailingTileData_173e0
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_20_1
 
-BonusMultiplierRailingTileData_172b7: ; 0x172b7
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_21: ; 0x172b7
 	db $01
-	dw BonusMultiplierRailingTileData_173ec
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_21_1
 
-BonusMultiplierRailingTileData_172ba: ; 0x172ba
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_22: ; 0x172ba
 	db $01
-	dw BonusMultiplierRailingTileData_173f8
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_22_1
 
-BonusMultiplierRailingTileData_172bd: ; 0x172bd
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_23: ; 0x172bd
 	db $01
-	dw BonusMultiplierRailingTileData_17404
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_23_1
 
-BonusMultiplierRailingTileData_172c0: ; 0x172c0
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_24: ; 0x172c0
 	db $01
-	dw BonusMultiplierRailingTileData_17410
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_24_1
 
-BonusMultiplierRailingTileData_172c3: ; 0x172c3
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_25: ; 0x172c3
 	db $01
-	dw BonusMultiplierRailingTileData_1741c
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_25_1
 
-BonusMultiplierRailingTileData_172c6: ; 0x172c6
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_26: ; 0x172c6
 	db $01
-	dw BonusMultiplierRailingTileData_17428
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_26_1
 
-BonusMultiplierRailingTileData_172c9: ; 0x172c9
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_27: ; 0x172c9
 	db $01
-	dw BonusMultiplierRailingTileData_17434
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_27_1
 
-BonusMultiplierRailingTileData_172cc: ; 0x172cc
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_28: ; 0x172cc
 	db $01
-	dw BonusMultiplierRailingTileData_17440
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_28_1
 
-BonusMultiplierRailingTileData_172cf: ; 0x172cf
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_29: ; 0x172cf
 	db $01
-	dw BonusMultiplierRailingTileData_1744c
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_29_1
 
-BonusMultiplierRailingTileData_172d2: ; 0x172d2
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_30: ; 0x172d2
 	db $01
-	dw BonusMultiplierRailingTileData_17458
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_30_1
 
-BonusMultiplierRailingTileData_172d5: ; 0x172d5
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_31: ; 0x172d5
 	db $01
-	dw BonusMultiplierRailingTileData_17464
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_31_1
 
-BonusMultiplierRailingTileData_172d8: ; 0x172d8
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_32: ; 0x172d8
 	db $01
-	dw BonusMultiplierRailingTileData_17470
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_32_1
 
-BonusMultiplierRailingTileData_172db: ; 0x172db
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_33: ; 0x172db
 	db $01
-	dw BonusMultiplierRailingTileData_1747c
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_33_1
 
-BonusMultiplierRailingTileData_172de: ; 0x172de
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_34: ; 0x172de
 	db $01
-	dw BonusMultiplierRailingTileData_17488
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_34_1
 
-BonusMultiplierRailingTileData_172e1: ; 0x172e1
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_35: ; 0x172e1
 	db $01
-	dw BonusMultiplierRailingTileData_17494
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_35_1
 
-BonusMultiplierRailingTileData_172e4: ; 0x172e4
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_36: ; 0x172e4
 	db $01
-	dw BonusMultiplierRailingTileData_174a0
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_36_1
 
-BonusMultiplierRailingTileData_172e7: ; 0x172e7
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_37: ; 0x172e7
 	db $01
-	dw BonusMultiplierRailingTileData_174ac
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_37_1
 
-BonusMultiplierRailingTileData_172ea: ; 0x172ea
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_38: ; 0x172ea
 	db $01
-	dw BonusMultiplierRailingTileData_174b8
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_38_1
 
-BonusMultiplierRailingTileData_172ed: ; 0x172ed
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_39: ; 0x172ed
 	db $01
-	dw BonusMultiplierRailingTileData_174c4
+	dw BonusMultiplierRailingTileIds_RedField_GameBoyColor_39_1
 
-BonusMultiplierRailingTileData_172f0: ; 0x172f0
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_0_1: ; 0x172f0
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -774,7 +790,7 @@ BonusMultiplierRailingTileData_172f0: ; 0x172f0
 
 	db $00
 
-BonusMultiplierRailingTileData_172fc: ; 0x172fc
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_1_1: ; 0x172fc
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -788,7 +804,7 @@ BonusMultiplierRailingTileData_172fc: ; 0x172fc
 
 	db $00
 
-BonusMultiplierRailingTileData_17308: ; 0x17308
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_2_1: ; 0x17308
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -802,7 +818,7 @@ BonusMultiplierRailingTileData_17308: ; 0x17308
 
 	db $00
 
-BonusMultiplierRailingTileData_17314: ; 0x17314
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_3_1: ; 0x17314
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -816,7 +832,7 @@ BonusMultiplierRailingTileData_17314: ; 0x17314
 
 	db $00
 
-BonusMultiplierRailingTileData_17320: ; 0x17320
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_4_1: ; 0x17320
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -830,7 +846,7 @@ BonusMultiplierRailingTileData_17320: ; 0x17320
 
 	db $00
 
-BonusMultiplierRailingTileData_1732c: ; 0x1732c
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_5_1: ; 0x1732c
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -844,7 +860,7 @@ BonusMultiplierRailingTileData_1732c: ; 0x1732c
 
 	db $00
 
-BonusMultiplierRailingTileData_17338: ; 0x17338
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_6_1: ; 0x17338
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -858,7 +874,7 @@ BonusMultiplierRailingTileData_17338: ; 0x17338
 
 	db $00
 
-BonusMultiplierRailingTileData_17344: ; 0x17344
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_7_1: ; 0x17344
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -872,7 +888,7 @@ BonusMultiplierRailingTileData_17344: ; 0x17344
 
 	db $00
 
-BonusMultiplierRailingTileData_17350: ; 0x17350
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_8_1: ; 0x17350
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -886,7 +902,7 @@ BonusMultiplierRailingTileData_17350: ; 0x17350
 
 	db $00
 
-BonusMultiplierRailingTileData_1735c: ; 0x1735c
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_9_1: ; 0x1735c
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -900,7 +916,7 @@ BonusMultiplierRailingTileData_1735c: ; 0x1735c
 
 	db $00
 
-BonusMultiplierRailingTileData_17368: ; 0x17368
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_10_1: ; 0x17368
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -914,7 +930,7 @@ BonusMultiplierRailingTileData_17368: ; 0x17368
 
 	db $00
 
-BonusMultiplierRailingTileData_17374: ; 0x17374
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_11_1: ; 0x17374
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -928,7 +944,7 @@ BonusMultiplierRailingTileData_17374: ; 0x17374
 
 	db $00
 
-BonusMultiplierRailingTileData_17380: ; 0x17380
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_12_1: ; 0x17380
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -942,7 +958,7 @@ BonusMultiplierRailingTileData_17380: ; 0x17380
 
 	db $00
 
-BonusMultiplierRailingTileData_1738c: ; 0x1738c
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_13_1: ; 0x1738c
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -956,7 +972,7 @@ BonusMultiplierRailingTileData_1738c: ; 0x1738c
 
 	db $00
 
-BonusMultiplierRailingTileData_17398: ; 0x17398
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_14_1: ; 0x17398
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -970,7 +986,7 @@ BonusMultiplierRailingTileData_17398: ; 0x17398
 
 	db $00
 
-BonusMultiplierRailingTileData_173a4: ; 0x173a4
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_15_1: ; 0x173a4
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -984,7 +1000,7 @@ BonusMultiplierRailingTileData_173a4: ; 0x173a4
 
 	db $00
 
-BonusMultiplierRailingTileData_173b0: ; 0x173b0
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_16_1: ; 0x173b0
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -998,7 +1014,7 @@ BonusMultiplierRailingTileData_173b0: ; 0x173b0
 
 	db $00
 
-BonusMultiplierRailingTileData_173bc: ; 0x173bc
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_17_1: ; 0x173bc
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -1012,7 +1028,7 @@ BonusMultiplierRailingTileData_173bc: ; 0x173bc
 
 	db $00
 
-BonusMultiplierRailingTileData_173c8: ; 0x173c8
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_18_1: ; 0x173c8
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -1026,7 +1042,7 @@ BonusMultiplierRailingTileData_173c8: ; 0x173c8
 
 	db $00
 
-BonusMultiplierRailingTileData_173d4: ; 0x173d4
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_19_1: ; 0x173d4
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -1040,7 +1056,7 @@ BonusMultiplierRailingTileData_173d4: ; 0x173d4
 
 	db $00
 
-BonusMultiplierRailingTileData_173e0: ; 0x173e0
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_20_1: ; 0x173e0
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -1054,7 +1070,7 @@ BonusMultiplierRailingTileData_173e0: ; 0x173e0
 
 	db $00
 
-BonusMultiplierRailingTileData_173ec: ; 0x173ec
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_21_1: ; 0x173ec
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -1068,7 +1084,7 @@ BonusMultiplierRailingTileData_173ec: ; 0x173ec
 
 	db $00
 
-BonusMultiplierRailingTileData_173f8: ; 0x173f8
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_22_1: ; 0x173f8
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -1082,7 +1098,7 @@ BonusMultiplierRailingTileData_173f8: ; 0x173f8
 
 	db $00
 
-BonusMultiplierRailingTileData_17404: ; 0x17404
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_23_1: ; 0x17404
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -1096,7 +1112,7 @@ BonusMultiplierRailingTileData_17404: ; 0x17404
 
 	db $00
 
-BonusMultiplierRailingTileData_17410: ; 0x17410
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_24_1: ; 0x17410
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -1110,7 +1126,7 @@ BonusMultiplierRailingTileData_17410: ; 0x17410
 
 	db $00
 
-BonusMultiplierRailingTileData_1741c: ; 0x1741c
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_25_1: ; 0x1741c
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -1124,7 +1140,7 @@ BonusMultiplierRailingTileData_1741c: ; 0x1741c
 
 	db $00
 
-BonusMultiplierRailingTileData_17428: ; 0x17428
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_26_1: ; 0x17428
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -1138,7 +1154,7 @@ BonusMultiplierRailingTileData_17428: ; 0x17428
 
 	db $00
 
-BonusMultiplierRailingTileData_17434: ; 0x17434
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_27_1: ; 0x17434
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -1152,7 +1168,7 @@ BonusMultiplierRailingTileData_17434: ; 0x17434
 
 	db $00
 
-BonusMultiplierRailingTileData_17440: ; 0x17440
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_28_1: ; 0x17440
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -1166,7 +1182,7 @@ BonusMultiplierRailingTileData_17440: ; 0x17440
 
 	db $00
 
-BonusMultiplierRailingTileData_1744c: ; 0x1744c
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_29_1: ; 0x1744c
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -1180,7 +1196,7 @@ BonusMultiplierRailingTileData_1744c: ; 0x1744c
 
 	db $00
 
-BonusMultiplierRailingTileData_17458: ; 0x17458
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_30_1: ; 0x17458
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -1194,7 +1210,7 @@ BonusMultiplierRailingTileData_17458: ; 0x17458
 
 	db $00
 
-BonusMultiplierRailingTileData_17464: ; 0x17464
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_31_1: ; 0x17464
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -1208,7 +1224,7 @@ BonusMultiplierRailingTileData_17464: ; 0x17464
 
 	db $00
 
-BonusMultiplierRailingTileData_17470: ; 0x17470
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_32_1: ; 0x17470
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -1222,7 +1238,7 @@ BonusMultiplierRailingTileData_17470: ; 0x17470
 
 	db $00
 
-BonusMultiplierRailingTileData_1747c: ; 0x1747c
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_33_1: ; 0x1747c
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -1236,7 +1252,7 @@ BonusMultiplierRailingTileData_1747c: ; 0x1747c
 
 	db $00
 
-BonusMultiplierRailingTileData_17488: ; 0x17488
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_34_1: ; 0x17488
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -1250,7 +1266,7 @@ BonusMultiplierRailingTileData_17488: ; 0x17488
 
 	db $00
 
-BonusMultiplierRailingTileData_17494: ; 0x17494
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_35_1: ; 0x17494
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -1264,7 +1280,7 @@ BonusMultiplierRailingTileData_17494: ; 0x17494
 
 	db $00
 
-BonusMultiplierRailingTileData_174a0: ; 0x174a0
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_36_1: ; 0x174a0
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -1278,7 +1294,7 @@ BonusMultiplierRailingTileData_174a0: ; 0x174a0
 
 	db $00
 
-BonusMultiplierRailingTileData_174ac: ; 0x174ac
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_37_1: ; 0x174ac
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -1292,7 +1308,7 @@ BonusMultiplierRailingTileData_174ac: ; 0x174ac
 
 	db $00
 
-BonusMultiplierRailingTileData_174b8: ; 0x174b8
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_38_1: ; 0x174b8
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 
@@ -1306,7 +1322,7 @@ BonusMultiplierRailingTileData_174b8: ; 0x174b8
 
 	db $00
 
-BonusMultiplierRailingTileData_174c4: ; 0x174c4
+BonusMultiplierRailingTileIds_RedField_GameBoyColor_39_1: ; 0x174c4
 	dw LoadQueuedTileIds
 	db $02 ; total number of tiles
 

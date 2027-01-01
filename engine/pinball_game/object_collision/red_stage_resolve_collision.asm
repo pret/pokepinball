@@ -2899,12 +2899,12 @@ QueueBonusMultiplierRailingGraphics_RedField_Gameboy: ; 0x16f38
 	ld c, a
 	ld b, $0
 	sla c
-	ld hl, BonusMultiplierRailingTileDataPointers_16fc8
+	ld hl, BonusMultiplierRailingTileGfxPointers_RedField_GameBoy
 	add hl, bc
 	ld a, [hli]
 	ld h, [hl]
 	ld l, a
-	ld a, Bank(BonusMultiplierRailingTileDataPointers_16fc8)
+	ld a, Bank(BonusMultiplierRailingTileGfxPointers_RedField_GameBoy)
 	call QueueGraphicsToLoad
 .asm_16f5c
 	pop af
@@ -2918,12 +2918,12 @@ QueueBonusMultiplierRailingGraphics_RedField_Gameboy: ; 0x16f38
 	jr c, .asm_16f6e
 	set 2, c
 .asm_16f6e
-	ld hl, BonusMultiplierRailingTileData_171e4
+	ld hl, BonusMultiplierRailingTileIdsPointers_RedField_GameBoy
 	add hl, bc
 	ld a, [hli]
 	ld h, [hl]
 	ld l, a
-	ld a, Bank(BonusMultiplierRailingTileData_171e4)
+	ld a, Bank(BonusMultiplierRailingTileIdsPointers_RedField_GameBoy)
 	call QueueGraphicsToLoad
 	ret
 
@@ -2936,12 +2936,12 @@ QueueBonusMultiplierRailingGraphics_RedField_GameboyColor: ; 0x16f7b
 	ld c, a
 	ld b, $0
 	sla c
-	ld hl, BonusMultiplierRailingTileDataPointers_17228
+	ld hl, BonusMultiplierRailingTileIdsPointers_RedField_GameBoyColor
 	add hl, bc
 	ld a, [hli]
 	ld h, [hl]
 	ld l, a
-	ld a, Bank(BonusMultiplierRailingTileDataPointers_17228)
+	ld a, Bank(BonusMultiplierRailingTileIdsPointers_RedField_GameBoyColor)
 	call QueueGraphicsToLoad
 	ret
 

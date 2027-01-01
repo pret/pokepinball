@@ -36,7 +36,7 @@ Music_RedField_Ch1:
 	volume_envelope 10, 3
 	note G#, 6
 	rest 8
-Music_RedField_branch_3ccf9:
+.mainLoop:
 	rest 8
 	rest 16
 	rest 16
@@ -119,7 +119,7 @@ Music_RedField_branch_3ccf9:
 	rest 16
 	rest 16
 	rest 1
-	sound_loop 0, Music_RedField_branch_3ccf9
+	sound_loop 0, .mainLoop
 
 Music_RedField_Ch2:
 	duty_cycle 2
@@ -149,8 +149,8 @@ Music_RedField_Ch2:
 	volume_envelope 12, 5
 	octave 4
 	note C#, 14
-Music_RedField_branch_3cd81:
-	sound_call Music_RedField_branch_3cf69
+.mainLoop:
+	sound_call .sub1
 	duty_cycle 3
 	volume_envelope 10, 3
 	octave 4
@@ -160,7 +160,7 @@ Music_RedField_branch_3cd81:
 	note G_, 6
 	volume_envelope 10, 4
 	note G#, 8
-	sound_call Music_RedField_branch_3cfa5
+	sound_call .sub2
 	note A#, 4
 	note F#, 2
 	volume_envelope 9, 2
@@ -177,7 +177,7 @@ Music_RedField_branch_3cd81:
 	note F#, 10
 	force_stereo_panning TRUE, TRUE
 	rest 16
-	sound_call Music_RedField_branch_3cf69
+	sound_call .sub1
 	duty_cycle 3
 	volume_envelope 10, 3
 	octave 4
@@ -187,7 +187,7 @@ Music_RedField_branch_3cd81:
 	note G_, 6
 	volume_envelope 10, 6
 	note G#, 8
-	sound_call Music_RedField_branch_3cfa5
+	sound_call .sub2
 	volume_envelope 11, 2
 	note A#, 4
 	volume_envelope 10, 2
@@ -537,9 +537,9 @@ Music_RedField_branch_3cd81:
 	note D#, 2
 	octave 3
 	note B_, 2
-	sound_loop 0, Music_RedField_branch_3cd81
+	sound_loop 0, .mainLoop
 
-Music_RedField_branch_3cf69:
+.sub1:
 	duty_cycle 2
 	volume_envelope 12, 2
 	octave 4
@@ -586,7 +586,7 @@ Music_RedField_branch_3cf69:
 	force_stereo_panning TRUE, TRUE
 	sound_ret
 
-Music_RedField_branch_3cfa5:
+.sub2:
 	duty_cycle 2
 	volume_envelope 12, 2
 	octave 3
@@ -637,7 +637,7 @@ Music_RedField_Ch3:
 	rest 1
 	note C#, 1
 	rest 1
-Music_RedField_branch_3cfe1:
+.mainLoop:
 	octave 2
 	note F#, 1
 	rest 3
@@ -1126,7 +1126,7 @@ Music_RedField_branch_3cfe1:
 	rest 1
 	note C#, 1
 	rest 1
-	sound_loop 0, Music_RedField_branch_3cfe1
+	sound_loop 0, .mainLoop
 
 Music_RedField_Ch4:
 	toggle_noise 0
@@ -1150,7 +1150,7 @@ Music_RedField_Ch4:
 	drum_note 8, 2
 	drum_note 8, 2
 	drum_note 8, 2
-Music_RedField_branch_3d1e4:
+.mainLoop:
 	drum_note 8, 4
 	drum_note 8, 2
 	drum_note 8, 4
@@ -1412,4 +1412,4 @@ Music_RedField_branch_3d1e4:
 	drum_note 8, 2
 	drum_note 3, 4
 	drum_note 8, 2
-	sound_loop 0, Music_RedField_branch_3d1e4
+	sound_loop 0, .mainLoop

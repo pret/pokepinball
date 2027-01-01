@@ -33,7 +33,7 @@ Music_BlueField_Ch1:
 	rest 2
 	note D_, 2
 	rest 12
-Music_BlueField_branch_40cf1:
+.mainLoop:
 	note_type 8, 6, 1
 	duty_cycle 2
 	rest 12
@@ -308,7 +308,7 @@ Music_BlueField_branch_40cf1:
 	note B_, 12
 	note_type 12, 11, 3
 	rest 16
-	sound_loop 0, Music_BlueField_branch_40cf1
+	sound_loop 0, .mainLoop
 
 Music_BlueField_Ch2:
 	vibrato 9, 3, 4
@@ -345,7 +345,7 @@ Music_BlueField_Ch2:
 	note A_, 2
 	rest 2
 	note B_, 2
-Music_BlueField_branch_40e75:
+.mainLoop:
 	note_type 8, 11, 2
 	octave 4
 	note C#, 1
@@ -849,7 +849,7 @@ Music_BlueField_branch_40e75:
 	note A_, 2
 	rest 2
 	note B_, 2
-	sound_loop 0, Music_BlueField_branch_40e75
+	sound_loop 0, .mainLoop
 
 Music_BlueField_Ch3:
 	transpose 1, 0
@@ -864,8 +864,8 @@ Music_BlueField_Ch3:
 	octave 2
 	note G_, 2
 	rest 12
-Music_BlueField_branch_4112d:
-	sound_call Music_BlueField_branch_412dd
+.mainLoop:
+	sound_call .sub
 	note B_, 1
 	rest 1
 	note G_, 1
@@ -880,7 +880,7 @@ Music_BlueField_branch_4112d:
 	octave 2
 	note B_, 2
 	note G_, 2
-	sound_call Music_BlueField_branch_412dd
+	sound_call .sub
 	note B_, 1
 	rest 1
 	note G_, 1
@@ -1289,9 +1289,9 @@ Music_BlueField_branch_4112d:
 	rest 3
 	note D_, 1
 	rest 1
-	sound_loop 0, Music_BlueField_branch_4112d
+	sound_loop 0, .mainLoop
 
-Music_BlueField_branch_412dd:
+.sub:
 	octave 3
 	note C_, 3
 	rest 1
@@ -1354,7 +1354,7 @@ Music_BlueField_Ch4:
 	drum_note 4, 2
 	drum_note 3, 2
 	drum_note 3, 2
-Music_BlueField_branch_4131b:
+.mainLoop:
 	drum_note 7, 4
 	drum_note 8, 2
 	drum_note 8, 4
@@ -1390,7 +1390,7 @@ Music_BlueField_branch_4131b:
 	drum_note 8, 2
 	drum_note 8, 2
 	drum_note 8, 2
-Music_BlueField_branch_4133e:
+.loop1:
 	drum_note 4, 4
 	drum_note 8, 2
 	drum_note 7, 4
@@ -1399,7 +1399,7 @@ Music_BlueField_branch_4133e:
 	drum_note 8, 2
 	drum_note 8, 4
 	drum_note 4, 2
-	sound_loop 3, Music_BlueField_branch_4133e
+	sound_loop 3, .loop1
 	drum_note 4, 4
 	drum_note 8, 2
 	drum_note 7, 4
@@ -1408,8 +1408,8 @@ Music_BlueField_branch_4133e:
 	drum_note 2, 2
 	drum_note 2, 2
 	drum_note 3, 2
-	sound_call Music_BlueField_branch_41386
-	sound_call Music_BlueField_branch_41386
+	sound_call .sub
+	sound_call .sub
 	drum_note 4, 4
 	drum_note 7, 2
 	drum_note 3, 4
@@ -1427,9 +1427,9 @@ Music_BlueField_branch_4133e:
 	drum_note 7, 2
 	drum_note 3, 4
 	drum_note 3, 2
-Music_BlueField_branch_41369:
-	sound_call Music_BlueField_branch_41386
-	sound_loop 3, Music_BlueField_branch_41369
+.loop2:
+	sound_call .sub
+	sound_loop 3, .loop2
 	drum_note 7, 4
 	drum_note 4, 2
 	drum_note 2, 2
@@ -1441,12 +1441,12 @@ Music_BlueField_branch_41369:
 	drum_note 2, 2
 	drum_note 3, 2
 	drum_note 3, 2
-Music_BlueField_branch_4137b:
-	sound_call Music_BlueField_branch_41386
-	sound_loop 10, Music_BlueField_branch_4137b
-	sound_loop 0, Music_BlueField_branch_4131b
+.loop3:
+	sound_call .sub
+	sound_loop 10, .loop3
+	sound_loop 0, .mainLoop
 
-Music_BlueField_branch_41386:
+.sub:
 	drum_note 4, 4
 	drum_note 7, 2
 	drum_note 3, 4

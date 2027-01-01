@@ -12,8 +12,8 @@ Music_Options_Ch1:
 Music_Options_Ch2:
 	duty_cycle 2
 	pitch_offset 1
-Music_Options_branch_49388:
-	sound_call Music_Options_branch_49406
+.mainLoop:
+	sound_call .sub
 	volume_envelope 10, 2
 	note A_, 1
 	volume_envelope 5, 2
@@ -24,7 +24,7 @@ Music_Options_branch_49388:
 	note G#, 1
 	volume_envelope 5, 2
 	note G#, 1
-	sound_call Music_Options_branch_49406
+	sound_call .sub
 	volume_envelope 10, 2
 	note B_, 1
 	volume_envelope 5, 2
@@ -93,9 +93,9 @@ Music_Options_branch_49388:
 	note A_, 1
 	volume_envelope 5, 2
 	note A_, 1
-	sound_loop 0, Music_Options_branch_49388
+	sound_loop 0, .mainLoop
 
-Music_Options_branch_49406:
+.sub:
 	note_type 12, 10, 2
 	octave 5
 	note A#, 1
@@ -118,28 +118,28 @@ Music_Options_branch_49406:
 	sound_ret
 
 Music_Options_Ch3:
-	sound_call Music_Options_branch_494ac
+	sound_call .sub
 	volume_envelope 2, 2
 	octave 5
 	note C#, 1
 	volume_envelope 3, 2
 	note C#, 1
 	rest 2
-	sound_call Music_Options_branch_494ac
+	sound_call .sub
 	volume_envelope 2, 2
 	octave 5
 	note D_, 1
 	volume_envelope 3, 2
 	note D_, 1
 	rest 2
-	sound_call Music_Options_branch_494ac
+	sound_call .sub
 	volume_envelope 2, 2
 	octave 5
 	note D#, 1
 	volume_envelope 3, 2
 	note D#, 1
 	rest 2
-	sound_call Music_Options_branch_494ac
+	sound_call .sub
 	volume_envelope 2, 2
 	octave 5
 	note E_, 1
@@ -208,7 +208,7 @@ Music_Options_Ch3:
 	note B_, 1
 	sound_loop 0, Music_Options_Ch3
 
-Music_Options_branch_494ac:
+.sub:
 	note_type 12, 2, 2
 	octave 4
 	note F#, 1

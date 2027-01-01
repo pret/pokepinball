@@ -14,7 +14,7 @@ Music_CatchEmRed_Ch1:
 	note_type 8, 10, 2
 	rest 12
 	rest 12
-Music_CatchEmRed_branch_3d30b:
+.mainLoop:
 	octave 3
 	note D#, 8
 	note F#, 4
@@ -28,14 +28,14 @@ Music_CatchEmRed_branch_3d30b:
 	rest 12
 	rest 12
 	rest 12
-	sound_call Music_CatchEmRed_branch_3d360
+	sound_call .sub
 	volume_envelope 9, 2
 	octave 4
 	note A_, 2
 	note A_, 3
 	note A_, 16
 	rest 3
-	sound_call Music_CatchEmRed_branch_3d360
+	sound_call .sub
 	volume_envelope 9, 2
 	octave 4
 	note A_, 2
@@ -87,9 +87,9 @@ Music_CatchEmRed_branch_3d30b:
 	note C_, 3
 	note C_, 16
 	rest 3
-	sound_loop 0, Music_CatchEmRed_branch_3d30b
+	sound_loop 0, .mainLoop
 
-Music_CatchEmRed_branch_3d360:
+.sub:
 	volume_envelope 5, 2
 	rest 3
 	octave 3
@@ -138,7 +138,7 @@ Music_CatchEmRed_Ch2:
 	note F#, 1
 	note F_, 2
 	note D#, 1
-Music_CatchEmRed_branch_3d395:
+.mainLoop:
 	duty_cycle 1
 	volume_envelope 12, 1
 	note D_, 2
@@ -178,7 +178,7 @@ Music_CatchEmRed_branch_3d395:
 	rest 12
 	rest 12
 	rest 12
-	sound_call Music_CatchEmRed_branch_3d4fe
+	sound_call .sub
 	volume_envelope 9, 2
 	octave 5
 	note F_, 2
@@ -186,7 +186,7 @@ Music_CatchEmRed_branch_3d395:
 	volume_envelope 9, 4
 	note F_, 12
 	rest 7
-	sound_call Music_CatchEmRed_branch_3d4fe
+	sound_call .sub
 	volume_envelope 9, 2
 	octave 5
 	note F_, 2
@@ -420,9 +420,9 @@ Music_CatchEmRed_branch_3d395:
 	note F#, 1
 	note F_, 2
 	note D#, 1
-	sound_loop 0, Music_CatchEmRed_branch_3d395
+	sound_loop 0, .mainLoop
 
-Music_CatchEmRed_branch_3d4fe:
+.sub:
 	volume_envelope 7, 2
 	octave 4
 	rest 3
@@ -650,7 +650,7 @@ Music_CatchEmRed_Ch3:
 	rest 6
 	octave 2
 	note D#, 6
-Music_CatchEmRed_branch_3d615:
+.mainLoop:
 	note F_, 1
 	rest 7
 	note G#, 4
@@ -699,7 +699,7 @@ Music_CatchEmRed_branch_3d615:
 	rest 1
 	note A_, 2
 	rest 1
-Music_CatchEmRed_branch_3d645:
+.loop:
 	note A#, 2
 	rest 1
 	note A_, 2
@@ -892,7 +892,7 @@ Music_CatchEmRed_branch_3d645:
 	rest 1
 	note A_, 2
 	rest 1
-	sound_loop 2, Music_CatchEmRed_branch_3d645
+	sound_loop 2, .loop
 	note C_, 2
 	rest 10
 	note C_, 1
@@ -1059,7 +1059,7 @@ Music_CatchEmRed_branch_3d645:
 	rest 1
 	note A_, 2
 	rest 1
-	sound_loop 0, Music_CatchEmRed_branch_3d615
+	sound_loop 0, .mainLoop
 
 Music_CatchEmRed_Ch4:
 	toggle_noise 0
@@ -1076,7 +1076,7 @@ Music_CatchEmRed_Ch4:
 	drum_note 8, 2
 	drum_note 8, 1
 	drum_note 7, 3
-Music_CatchEmRed_branch_3d7c3:
+.mainLoop:
 	drum_note 4, 2
 	drum_note 8, 1
 	drum_note 7, 3
@@ -1505,4 +1505,4 @@ Music_CatchEmRed_branch_3d7c3:
 	drum_note 4, 2
 	drum_note 4, 1
 	drum_note 1, 3
-	sound_loop 0, Music_CatchEmRed_branch_3d7c3
+	sound_loop 0, .mainLoop

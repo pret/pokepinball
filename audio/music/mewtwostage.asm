@@ -14,7 +14,7 @@ Music_MewtwoStage_Ch1:
 	rest 16
 	rest 16
 	rest 16
-Music_MewtwoStage_branch_48cd3:
+.mainLoop:
 	note_type 12, 4, 8
 	pitch_sweep 8, 8
 	volume_envelope 4, 8
@@ -42,9 +42,9 @@ Music_MewtwoStage_branch_48cd3:
 	note C_, 1
 	note D_, 1
 	volume_envelope 12, 1
-	sound_call Music_MewtwoStage_branch_48e46
-	sound_call Music_MewtwoStage_branch_48e5c
-	sound_call Music_MewtwoStage_branch_48e46
+	sound_call .sub6
+	sound_call .sub7
+	sound_call .sub6
 	pitch_sweep 10, -3
 	octave 2
 	note F_, 1
@@ -55,17 +55,17 @@ Music_MewtwoStage_branch_48cd3:
 	pitch_sweep 10, -3
 	note F_, 1
 	rest 3
-	sound_call Music_MewtwoStage_branch_48dc4
+	sound_call .sub1
 	volume_envelope 12, 1
-	sound_call Music_MewtwoStage_branch_48e46
-	sound_call Music_MewtwoStage_branch_48ddc
-	sound_call Music_MewtwoStage_branch_48df4
-	sound_call Music_MewtwoStage_branch_48e11
-	sound_call Music_MewtwoStage_branch_48ddc
-	sound_call Music_MewtwoStage_branch_48e20
-	sound_call Music_MewtwoStage_branch_48dc4
+	sound_call .sub6
+	sound_call .sub2
+	sound_call .sub3
+	sound_call .sub4
+	sound_call .sub2
+	sound_call .sub5
+	sound_call .sub1
 	volume_envelope 12, 1
-	sound_call Music_MewtwoStage_branch_48e46
+	sound_call .sub6
 	volume_envelope 12, 1
 	pitch_sweep 10, -3
 	note F_, 1
@@ -92,7 +92,7 @@ Music_MewtwoStage_branch_48cd3:
 	pitch_sweep 10, -3
 	octave 2
 	note F_, 1
-	sound_call Music_MewtwoStage_branch_48e46
+	sound_call .sub6
 	pitch_sweep 10, -3
 	note F_, 1
 	rest 3
@@ -108,11 +108,11 @@ Music_MewtwoStage_branch_48cd3:
 	octave 3
 	note G_, 1
 	rest 1
-	sound_call Music_MewtwoStage_branch_48dc4
+	sound_call .sub1
 	volume_envelope 12, 1
-	sound_call Music_MewtwoStage_branch_48e46
-	sound_call Music_MewtwoStage_branch_48e5c
-	sound_call Music_MewtwoStage_branch_48e46
+	sound_call .sub6
+	sound_call .sub7
+	sound_call .sub6
 	pitch_sweep 10, -3
 	note F_, 1
 	rest 3
@@ -140,20 +140,20 @@ Music_MewtwoStage_branch_48cd3:
 	pitch_sweep 10, -3
 	octave 2
 	note F_, 1
-	sound_call Music_MewtwoStage_branch_48e46
-	sound_call Music_MewtwoStage_branch_48e5c
-	sound_call Music_MewtwoStage_branch_48e46
-	sound_call Music_MewtwoStage_branch_48e5c
-	sound_call Music_MewtwoStage_branch_48e46
-	sound_call Music_MewtwoStage_branch_48ddc
-	sound_call Music_MewtwoStage_branch_48df4
-	sound_call Music_MewtwoStage_branch_48e11
-	sound_call Music_MewtwoStage_branch_48ddc
-	sound_call Music_MewtwoStage_branch_48e20
-	sound_call Music_MewtwoStage_branch_48dc4
-	sound_loop 0, Music_MewtwoStage_branch_48cd3
+	sound_call .sub6
+	sound_call .sub7
+	sound_call .sub6
+	sound_call .sub7
+	sound_call .sub6
+	sound_call .sub2
+	sound_call .sub3
+	sound_call .sub4
+	sound_call .sub2
+	sound_call .sub5
+	sound_call .sub1
+	sound_loop 0, .mainLoop
 
-Music_MewtwoStage_branch_48dc4:
+.sub1:
 	note_type 8, 11, 1
 	pitch_sweep 10, -5
 	octave 4
@@ -170,7 +170,7 @@ Music_MewtwoStage_branch_48dc4:
 	note F#, 1
 	sound_ret
 
-Music_MewtwoStage_branch_48ddc:
+.sub2:
 	volume_envelope 12, 1
 	pitch_sweep 10, -3
 	octave 2
@@ -190,7 +190,7 @@ Music_MewtwoStage_branch_48ddc:
 	rest 1
 	sound_ret
 
-Music_MewtwoStage_branch_48df4:
+.sub3:
 	volume_envelope 12, 1
 	pitch_sweep 10, -3
 	octave 2
@@ -212,7 +212,7 @@ Music_MewtwoStage_branch_48df4:
 	note F_, 1
 	sound_ret
 
-Music_MewtwoStage_branch_48e11:
+.sub4:
 	volume_envelope 12, 1
 	pitch_sweep 10, -3
 	note F_, 1
@@ -225,7 +225,7 @@ Music_MewtwoStage_branch_48e11:
 	rest 3
 	sound_ret
 
-Music_MewtwoStage_branch_48e20:
+.sub5:
 	volume_envelope 12, 1
 	pitch_sweep 10, -3
 	note F_, 1
@@ -253,7 +253,7 @@ Music_MewtwoStage_branch_48e20:
 	duty_cycle 2
 	sound_ret
 
-Music_MewtwoStage_branch_48e46:
+.sub6:
 	pitch_sweep 10, -3
 	octave 2
 	note F_, 1
@@ -272,7 +272,7 @@ Music_MewtwoStage_branch_48e46:
 	rest 1
 	sound_ret
 
-Music_MewtwoStage_branch_48e5c:
+.sub7:
 	pitch_sweep 10, -3
 	octave 2
 	note F_, 1
@@ -292,19 +292,19 @@ Music_MewtwoStage_branch_48e5c:
 
 Music_MewtwoStage_Ch2:
 	duty_cycle 2
-	sound_call Music_MewtwoStage_branch_49033
+	sound_call .sub6
 	rest 4
-	sound_call Music_MewtwoStage_branch_49033
+	sound_call .sub6
 	rest 4
-	sound_call Music_MewtwoStage_branch_49062
-	sound_call Music_MewtwoStage_branch_49033
+	sound_call .sub8
+	sound_call .sub6
 	rest 4
-	sound_call Music_MewtwoStage_branch_49033
-	sound_call Music_MewtwoStage_branch_49043
-	sound_call Music_MewtwoStage_branch_49043
-	sound_call Music_MewtwoStage_branch_49043
-	sound_call Music_MewtwoStage_branch_49043
-	sound_call Music_MewtwoStage_branch_49062
+	sound_call .sub6
+	sound_call .sub7
+	sound_call .sub7
+	sound_call .sub7
+	sound_call .sub7
+	sound_call .sub8
 	rest 4
 	volume_envelope 12, 8
 	octave 3
@@ -316,45 +316,45 @@ Music_MewtwoStage_Ch2:
 	note F_, 1
 	volume_envelope 4, 8
 	note D_, 1
-	sound_call Music_MewtwoStage_branch_49033
-Music_MewtwoStage_branch_48ea6:
-	sound_call Music_MewtwoStage_branch_49033
+	sound_call .sub6
+.loop1:
+	sound_call .sub6
 	rest 12
-	sound_loop 3, Music_MewtwoStage_branch_48ea6
-	sound_call Music_MewtwoStage_branch_49033
+	sound_loop 3, .loop1
+	sound_call .sub6
 	rest 4
-	sound_call Music_MewtwoStage_branch_49033
+	sound_call .sub6
 	rest 4
-Music_MewtwoStage_branch_48eb6:
-	sound_call Music_MewtwoStage_branch_49033
+.loop2:
+	sound_call .sub6
 	rest 12
-	sound_loop 3, Music_MewtwoStage_branch_48eb6
-	sound_call Music_MewtwoStage_branch_49033
+	sound_loop 3, .loop2
+	sound_call .sub6
 	rest 8
-	sound_call Music_MewtwoStage_branch_49033
-Music_MewtwoStage_branch_48ec5:
-	sound_call Music_MewtwoStage_branch_49033
+	sound_call .sub6
+.loop3:
+	sound_call .sub6
 	rest 12
-	sound_loop 3, Music_MewtwoStage_branch_48ec5
-	sound_call Music_MewtwoStage_branch_49033
+	sound_loop 3, .loop3
+	sound_call .sub6
 	rest 4
-	sound_call Music_MewtwoStage_branch_49033
+	sound_call .sub6
 	rest 4
-Music_MewtwoStage_branch_48ed5:
+.mainLoop:
 	vibrato 18, 0, 4
 	note_type 12, 1, -6
 	octave 4
 	note G_, 16
 	vibrato 18, 4, 3
-	sound_call Music_MewtwoStage_branch_48f3f
-	sound_call Music_MewtwoStage_branch_48fd6
-	sound_call Music_MewtwoStage_branch_48fe4
-	sound_call Music_MewtwoStage_branch_48fd6
-	sound_call Music_MewtwoStage_branch_48ff6
-	sound_call Music_MewtwoStage_branch_48f3f
+	sound_call .sub1
+	sound_call .sub2
+	sound_call .sub3
+	sound_call .sub2
+	sound_call .sub4
+	sound_call .sub1
 	duty_cycle 3
 	volume_envelope 9, 8
-	sound_call Music_MewtwoStage_branch_49018
+	sound_call .sub5
 	note_type 12, 9, 8
 	note F#, 12
 	note A_, 4
@@ -371,7 +371,7 @@ Music_MewtwoStage_branch_48ed5:
 	note D_, 2
 	rest 4
 	note_type 6, 9, 8
-	sound_call Music_MewtwoStage_branch_49018
+	sound_call .sub5
 	note F#, 14
 	note F_, 1
 	note F#, 1
@@ -396,13 +396,13 @@ Music_MewtwoStage_branch_48ed5:
 	octave 2
 	note A_, 2
 	duty_cycle 2
-	sound_call Music_MewtwoStage_branch_48fd6
-	sound_call Music_MewtwoStage_branch_48fe4
-	sound_call Music_MewtwoStage_branch_48fd6
-	sound_call Music_MewtwoStage_branch_48ff6
-	sound_loop 0, Music_MewtwoStage_branch_48ed5
+	sound_call .sub2
+	sound_call .sub3
+	sound_call .sub2
+	sound_call .sub4
+	sound_loop 0, .mainLoop
 
-Music_MewtwoStage_branch_48f3f:
+.sub1:
 	note_type 6, 11, 8
 	octave 1
 	note G_, 2
@@ -516,7 +516,7 @@ Music_MewtwoStage_branch_48f3f:
 	note D#, 1
 	sound_ret
 
-Music_MewtwoStage_branch_48fd6:
+.sub2:
 	volume_envelope 11, 8
 	octave 1
 	note G_, 2
@@ -531,7 +531,7 @@ Music_MewtwoStage_branch_48fd6:
 	rest 2
 	sound_ret
 
-Music_MewtwoStage_branch_48fe4:
+.sub3:
 	note G_, 2
 	rest 6
 	note G_, 2
@@ -549,7 +549,7 @@ Music_MewtwoStage_branch_48fe4:
 	note G_, 2
 	sound_ret
 
-Music_MewtwoStage_branch_48ff6:
+.sub4:
 	note G_, 2
 	rest 2
 	duty_cycle 0
@@ -580,7 +580,7 @@ Music_MewtwoStage_branch_48ff6:
 	note F_, 2
 	sound_ret
 
-Music_MewtwoStage_branch_49018:
+.sub5:
 	octave 3
 	note A#, 2
 	octave 4
@@ -607,7 +607,7 @@ Music_MewtwoStage_branch_49018:
 	note F_, 1
 	sound_ret
 
-Music_MewtwoStage_branch_49033:
+.sub6:
 	note_type 3, 12, 8
 	octave 2
 	note F_, 1
@@ -620,7 +620,7 @@ Music_MewtwoStage_branch_49033:
 	note F#, 1
 	sound_ret
 
-Music_MewtwoStage_branch_49043:
+.sub7:
 	note_type 3, 12, 8
 	octave 3
 	note A#, 1
@@ -645,7 +645,7 @@ Music_MewtwoStage_branch_49043:
 	note B_, 1
 	sound_ret
 
-Music_MewtwoStage_branch_49062:
+.sub8:
 	note_type 3, 12, 8
 	octave 3
 	note F#, 1
@@ -758,7 +758,7 @@ Music_MewtwoStage_Ch3:
 	note G_, 2
 	octave 3
 	note F_, 2
-Music_MewtwoStage_branch_490e0:
+.mainLoop:
 	note_type 12, 3, 2
 	octave 3
 	note G#, 8
@@ -766,11 +766,11 @@ Music_MewtwoStage_branch_490e0:
 	note G#, 8
 	volume_envelope 1, 2
 	note G#, 8
-	sound_call Music_MewtwoStage_branch_49156
-	sound_call Music_MewtwoStage_branch_491e6
-	sound_call Music_MewtwoStage_branch_49156
+	sound_call .sub1
+	sound_call .sub2
+	sound_call .sub1
 	volume_envelope 2, 2
-	sound_call Music_MewtwoStage_branch_49237
+	sound_call .sub3
 	octave 2
 	note D_, 2
 	rest 2
@@ -817,7 +817,7 @@ Music_MewtwoStage_branch_490e0:
 	note D_, 2
 	octave 1
 	note A_, 2
-	sound_call Music_MewtwoStage_branch_49237
+	sound_call .sub3
 	octave 2
 	note D_, 2
 	note A_, 2
@@ -854,10 +854,10 @@ Music_MewtwoStage_branch_490e0:
 	note F#, 4
 	octave 1
 	note A_, 4
-	sound_call Music_MewtwoStage_branch_491e6
-	sound_loop 0, Music_MewtwoStage_branch_490e0
+	sound_call .sub2
+	sound_loop 0, .mainLoop
 
-Music_MewtwoStage_branch_49156:
+.sub1:
 	note_type 6, 3, 2
 	octave 4
 	note C#, 1
@@ -991,10 +991,10 @@ Music_MewtwoStage_branch_49156:
 	note D_, 1
 	octave 3
 	note F_, 1
-	sound_loop 2, Music_MewtwoStage_branch_49156
+	sound_loop 2, .sub1
 	sound_ret
 
-Music_MewtwoStage_branch_491e6:
+.sub2:
 	note_type 6, 3, 2
 	octave 4
 	note A_, 1
@@ -1065,10 +1065,10 @@ Music_MewtwoStage_branch_491e6:
 	note D_, 1
 	note A#, 1
 	note D_, 1
-	sound_loop 2, Music_MewtwoStage_branch_491e6
+	sound_loop 2, .sub2
 	sound_ret
 
-Music_MewtwoStage_branch_49237:
+.sub3:
 	octave 2
 	note D#, 2
 	rest 2
@@ -1136,8 +1136,8 @@ Music_MewtwoStage_Ch4:
 	drum_note 3, 2
 	drum_note 3, 1
 	drum_note 3, 1
-	sound_call Music_MewtwoStage_branch_492e5
-	sound_call Music_MewtwoStage_branch_492f6
+	sound_call .sub1
+	sound_call .sub2
 	drum_note 9, 1
 	drum_note 8, 1
 	drum_note 3, 1
@@ -1154,16 +1154,16 @@ Music_MewtwoStage_Ch4:
 	drum_note 8, 1
 	drum_note 9, 1
 	drum_note 8, 1
-Music_MewtwoStage_branch_49292:
+.mainLoop:
 	rest 16
-	sound_call Music_MewtwoStage_branch_49306
-	sound_call Music_MewtwoStage_branch_492f6
-	sound_call Music_MewtwoStage_branch_492e5
-	sound_call Music_MewtwoStage_branch_49317
-	sound_call Music_MewtwoStage_branch_49306
-	sound_call Music_MewtwoStage_branch_4932d
-	sound_call Music_MewtwoStage_branch_4934d
-	sound_call Music_MewtwoStage_branch_49306
+	sound_call .sub3
+	sound_call .sub2
+	sound_call .sub1
+	sound_call .sub4
+	sound_call .sub3
+	sound_call .sub5
+	sound_call .sub6
+	sound_call .sub3
 	drum_note 9, 1
 	drum_note 8, 1
 	drum_note 3, 1
@@ -1179,22 +1179,22 @@ Music_MewtwoStage_branch_49292:
 	drum_note 9, 2
 	drum_note 3, 1
 	drum_note 3, 1
-	sound_call Music_MewtwoStage_branch_492e5
-	sound_call Music_MewtwoStage_branch_49317
-	sound_call Music_MewtwoStage_branch_492e5
-	sound_call Music_MewtwoStage_branch_49363
-	sound_call Music_MewtwoStage_branch_492e5
-	sound_call Music_MewtwoStage_branch_49363
-	sound_call Music_MewtwoStage_branch_492e5
-	sound_call Music_MewtwoStage_branch_49363
-	sound_call Music_MewtwoStage_branch_492e5
-	sound_call Music_MewtwoStage_branch_49363
-	sound_call Music_MewtwoStage_branch_49306
-	sound_call Music_MewtwoStage_branch_4932d
-	sound_call Music_MewtwoStage_branch_4934d
-	sound_loop 0, Music_MewtwoStage_branch_49292
+	sound_call .sub1
+	sound_call .sub4
+	sound_call .sub1
+	sound_call .sub7
+	sound_call .sub1
+	sound_call .sub7
+	sound_call .sub1
+	sound_call .sub7
+	sound_call .sub1
+	sound_call .sub7
+	sound_call .sub3
+	sound_call .sub5
+	sound_call .sub6
+	sound_loop 0, .mainLoop
 
-Music_MewtwoStage_branch_492e5:
+.sub1:
 	drum_note 9, 1
 	drum_note 8, 1
 	drum_note 3, 1
@@ -1213,7 +1213,7 @@ Music_MewtwoStage_branch_492e5:
 	drum_note 3, 1
 	sound_ret
 
-Music_MewtwoStage_branch_492f6:
+.sub2:
 	drum_note 9, 1
 	drum_note 8, 1
 	drum_note 3, 1
@@ -1231,7 +1231,7 @@ Music_MewtwoStage_branch_492f6:
 	drum_note 3, 1
 	sound_ret
 
-Music_MewtwoStage_branch_49306:
+.sub3:
 	drum_note 3, 1
 	drum_note 8, 1
 	drum_note 3, 1
@@ -1250,7 +1250,7 @@ Music_MewtwoStage_branch_49306:
 	drum_note 3, 1
 	sound_ret
 
-Music_MewtwoStage_branch_49317:
+.sub4:
 	drum_note 9, 1
 	drum_note 8, 1
 	drum_note 3, 1
@@ -1272,7 +1272,7 @@ Music_MewtwoStage_branch_49317:
 	drum_note 3, 1
 	sound_ret
 
-Music_MewtwoStage_branch_4932d:
+.sub5:
 	drum_note 9, 1
 	drum_note 8, 1
 	drum_note 3, 1
@@ -1306,7 +1306,7 @@ Music_MewtwoStage_branch_4932d:
 	drum_note 3, 1
 	sound_ret
 
-Music_MewtwoStage_branch_4934d:
+.sub6:
 	drum_note 9, 1
 	drum_note 8, 1
 	drum_note 3, 1
@@ -1328,7 +1328,7 @@ Music_MewtwoStage_branch_4934d:
 	drum_note 3, 1
 	sound_ret
 
-Music_MewtwoStage_branch_49363:
+.sub7:
 	drum_note 9, 1
 	drum_note 8, 1
 	drum_note 3, 1

@@ -28,7 +28,7 @@ Music_HurryUpBlue_Ch1:
 	volume_envelope 10, 8
 	note D_, 2
 	note F_, 2
-Music_HurryUpBlue_branch_4243c:
+.mainLoop:
 	volume_envelope 9, 1
 	rest 2
 	note D_, 4
@@ -55,7 +55,7 @@ Music_HurryUpBlue_branch_4243c:
 	note A_, 1
 	note G_, 4
 	note G_, 6
-	sound_loop 0, Music_HurryUpBlue_branch_4243c
+	sound_loop 0, .mainLoop
 
 Music_HurryUpBlue_Ch2:
 	duty_cycle 2
@@ -93,29 +93,29 @@ Music_HurryUpBlue_Ch2:
 	note B_, 2
 	octave 4
 	note D_, 2
-Music_HurryUpBlue_branch_42490:
+.mainLoop:
 	duty_cycle 2
-	sound_call Music_HurryUpBlue_branch_424b4
-	sound_call Music_HurryUpBlue_branch_424ba
-	sound_call Music_HurryUpBlue_branch_424b4
-	sound_call Music_HurryUpBlue_branch_424ba
-	sound_call Music_HurryUpBlue_branch_424b4
+	sound_call .sub1
+	sound_call .sub2
+	sound_call .sub1
+	sound_call .sub2
+	sound_call .sub1
 	duty_cycle 3
-	sound_call Music_HurryUpBlue_branch_424ba
+	sound_call .sub2
 	duty_cycle 2
-	sound_call Music_HurryUpBlue_branch_424b4
+	sound_call .sub1
 	duty_cycle 3
-	sound_call Music_HurryUpBlue_branch_424ba
-	sound_loop 0, Music_HurryUpBlue_branch_42490
+	sound_call .sub2
+	sound_loop 0, .mainLoop
 
-Music_HurryUpBlue_branch_424b4:
+.sub1:
 	octave 1
 	note D_, 1
 	volume_envelope 2, 8
 	note D_, 1
 	sound_ret
 
-Music_HurryUpBlue_branch_424ba:
+.sub2:
 	volume_envelope 10, 3
 	octave 4
 	note G_, 2
@@ -204,7 +204,7 @@ Music_HurryUpBlue_Ch3:
 	note B_, 2
 	octave 2
 	note G_, 2
-Music_HurryUpBlue_branch_4251f:
+.mainLoop:
 	volume_envelope 1, 2
 	note D_, 1
 	rest 3
@@ -259,4 +259,4 @@ Music_HurryUpBlue_branch_4251f:
 	rest 1
 	note D#, 2
 	note D_, 2
-	sound_loop 0, Music_HurryUpBlue_branch_4251f
+	sound_loop 0, .mainLoop

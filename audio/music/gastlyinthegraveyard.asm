@@ -7,7 +7,7 @@ Music_GastlyInTheGraveyard:
 Music_GastlyInTheGraveyard_Ch1:
 	tempo 272
 	volume 7, 7
-Music_GastlyInTheGraveyard_branch_3ddf8:
+.mainLoop:
 	vibrato 18, 3, 3
 	duty_cycle 3
 	note_type 6, 4, 8
@@ -57,11 +57,11 @@ Music_GastlyInTheGraveyard_branch_3ddf8:
 	note_type 12, 11, 3
 	rest 2
 	rest 16
-	sound_loop 0, Music_GastlyInTheGraveyard_branch_3ddf8
+	sound_loop 0, .mainLoop
 
 Music_GastlyInTheGraveyard_Ch2:
 	pitch_offset 1
-Music_GastlyInTheGraveyard_branch_3de4f:
+.mainLoop:
 	duty_cycle 3
 	vibrato 18, 3, 3
 	note_type 6, 4, 8
@@ -107,8 +107,8 @@ Music_GastlyInTheGraveyard_branch_3de4f:
 	note A_, 2
 	volume_envelope 8, 8
 	note F#, 6
-	sound_call Music_GastlyInTheGraveyard_branch_3dee0
-	sound_call Music_GastlyInTheGraveyard_branch_3dee0
+	sound_call .sub
+	sound_call .sub
 	rest 16
 	duty_cycle 3
 	volume_envelope 4, 8
@@ -149,9 +149,9 @@ Music_GastlyInTheGraveyard_branch_3de4f:
 	note A#, 1
 	note G_, 1
 	note F#, 1
-	sound_loop 0, Music_GastlyInTheGraveyard_branch_3de4f
+	sound_loop 0, .mainLoop
 
-Music_GastlyInTheGraveyard_branch_3dee0:
+.sub:
 	volume_envelope 2, 8
 	note F_, 1
 	note F#, 1
@@ -319,7 +319,7 @@ Music_GastlyInTheGraveyard_Ch3:
 	octave 1
 	note B_, 2
 	rest 6
-Music_GastlyInTheGraveyard_branch_3dfb0:
+.loop:
 	note_type 6, 2, 2
 	octave 1
 	note B_, 2
@@ -333,7 +333,7 @@ Music_GastlyInTheGraveyard_branch_3dfb0:
 	octave 2
 	note A#, 1
 	rest 1
-	sound_loop 3, Music_GastlyInTheGraveyard_branch_3dfb0
+	sound_loop 3, .loop
 	note_type 6, 2, 2
 	octave 1
 	note B_, 2

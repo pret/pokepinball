@@ -10,7 +10,7 @@ Music_Pokedex_Ch1:
 	volume 7, 7
 	note_type 12, 11, 3
 	rest 4
-Music_Pokedex_branch_3d988:
+.mainLoop:
 	note_type 12, 9, 2
 	duty_cycle 2
 	rest 4
@@ -68,7 +68,7 @@ Music_Pokedex_branch_3d988:
 	note D_, 1
 	rest 1
 	rest 16
-	sound_call Music_Pokedex_branch_3d9e2
+	sound_call .sub
 	rest 2
 	note D_, 1
 	rest 3
@@ -81,15 +81,15 @@ Music_Pokedex_branch_3d988:
 	volume_envelope 11, 2
 	note D_, 1
 	rest 1
-	sound_call Music_Pokedex_branch_3d9e2
+	sound_call .sub
 	rest 2
 	note D_, 1
 	rest 3
 	note E_, 1
 	rest 9
-	sound_loop 0, Music_Pokedex_branch_3d988
+	sound_loop 0, .mainLoop
 
-Music_Pokedex_branch_3d9e2:
+.sub:
 	volume_envelope 9, 2
 	rest 4
 	note F#, 1
@@ -123,7 +123,7 @@ Music_Pokedex_Ch2:
 	note_type 12, 11, 3
 	rest 4
 	pitch_offset 1
-Music_Pokedex_branch_3da06:
+.mainLoop:
 	note_type 12, 10, 2
 	duty_cycle 2
 	rest 4
@@ -275,7 +275,7 @@ Music_Pokedex_branch_3da06:
 	rest 2
 	note D_, 2
 	rest 2
-	sound_call Music_Pokedex_branch_3dae5
+	sound_call .sub
 	rest 4
 	volume_envelope 11, 2
 	note A_, 2
@@ -289,7 +289,7 @@ Music_Pokedex_branch_3da06:
 	volume_envelope 12, 2
 	note A_, 2
 	rest 2
-	sound_call Music_Pokedex_branch_3dae5
+	sound_call .sub
 	rest 4
 	volume_envelope 11, 2
 	note A_, 2
@@ -297,9 +297,9 @@ Music_Pokedex_branch_3da06:
 	note G#, 2
 	note_type 12, 11, 3
 	rest 9
-	sound_loop 0, Music_Pokedex_branch_3da06
+	sound_loop 0, .mainLoop
 
-Music_Pokedex_branch_3dae5:
+.sub:
 	rest 2
 	volume_envelope 6, 1
 	octave 4
@@ -373,7 +373,7 @@ Music_Pokedex_branch_3dae5:
 Music_Pokedex_Ch3:
 	note_type 12, 2, 2
 	rest 4
-Music_Pokedex_branch_3db3e:
+.mainLoop:
 	note_type 12, 2, 2
 	octave 1
 	note A_, 4
@@ -618,7 +618,7 @@ Music_Pokedex_branch_3db3e:
 	note E_, 2
 	note_type 12, 2, 2
 	rest 1
-	sound_loop 0, Music_Pokedex_branch_3db3e
+	sound_loop 0, .mainLoop
 
 Music_Pokedex_Ch4:
 	toggle_noise 0
@@ -627,13 +627,13 @@ Music_Pokedex_Ch4:
 	drum_note 2, 1
 	drum_note 2, 1
 	drum_note 2, 1
-Music_Pokedex_branch_3dc50:
+.mainLoop:
 	drum_speed 8
-	sound_call Music_Pokedex_branch_3dc7c
-	sound_call Music_Pokedex_branch_3dc97
-	sound_call Music_Pokedex_branch_3dc7c
-	sound_call Music_Pokedex_branch_3dc97
-	sound_call Music_Pokedex_branch_3dc7c
+	sound_call .sub1
+	sound_call .sub2
+	sound_call .sub1
+	sound_call .sub2
+	sound_call .sub1
 	drum_note 8, 3
 	drum_note 8, 3
 	drum_note 8, 3
@@ -642,7 +642,7 @@ Music_Pokedex_branch_3dc50:
 	drum_note 5, 3
 	drum_note 5, 3
 	drum_note 5, 3
-	sound_call Music_Pokedex_branch_3dc7c
+	sound_call .sub1
 	drum_note 8, 3
 	drum_note 7, 3
 	drum_note 8, 3
@@ -654,9 +654,9 @@ Music_Pokedex_branch_3dc50:
 	drum_note 8, 1
 	drum_note 8, 1
 	drum_note 8, 1
-	sound_loop 0, Music_Pokedex_branch_3dc50
+	sound_loop 0, .mainLoop
 
-Music_Pokedex_branch_3dc7c:
+.sub1:
 	drum_note 7, 3
 	drum_note 8, 3
 	drum_note 5, 3
@@ -685,7 +685,7 @@ Music_Pokedex_branch_3dc7c:
 	drum_note 7, 3
 	sound_ret
 
-Music_Pokedex_branch_3dc97:
+.sub2:
 	drum_note 8, 3
 	drum_note 8, 3
 	drum_note 8, 3

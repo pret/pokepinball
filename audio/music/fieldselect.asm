@@ -31,18 +31,18 @@ Music_FieldSelect_Ch1:
 	volume_envelope 11, 8
 	note C_, 1
 	note C#, 1
-Music_FieldSelect_branch_494ef:
+.mainLoop:
 	duty_cycle 2
 	volume_envelope 10, 8
 	octave 3
 	note A#, 1
 	rest 16
 	rest 5
-	sound_call Music_FieldSelect_branch_49514
+	sound_call .sub
 	rest 14
-	sound_call Music_FieldSelect_branch_49514
+	sound_call .sub
 	rest 14
-	sound_call Music_FieldSelect_branch_49514
+	sound_call .sub
 	force_stereo_panning TRUE, TRUE
 	rest 14
 	volume_envelope 10, 4
@@ -53,9 +53,9 @@ Music_FieldSelect_branch_494ef:
 	volume_envelope 10, 4
 	note A#, 4
 	note B_, 4
-	sound_loop 0, Music_FieldSelect_branch_494ef
+	sound_loop 0, .mainLoop
 
-Music_FieldSelect_branch_49514:
+.sub:
 	volume_envelope 8, 1
 	octave 4
 	note F#, 2
@@ -113,7 +113,7 @@ Music_FieldSelect_Ch2:
 	note B_, 1
 	octave 4
 	note C_, 3
-Music_FieldSelect_branch_49563:
+.mainLoop:
 	volume_envelope 11, 4
 	note C#, 1
 	volume_envelope 2, 4
@@ -164,7 +164,7 @@ Music_FieldSelect_branch_49563:
 	note C_, 1
 	volume_envelope 11, 4
 	note C#, 3
-	sound_call Music_FieldSelect_branch_49630
+	sound_call .sub
 	rest 2
 	volume_envelope 11, 4
 	note D_, 1
@@ -237,7 +237,7 @@ Music_FieldSelect_branch_49563:
 	note D_, 1
 	volume_envelope 11, 4
 	note D#, 3
-	sound_call Music_FieldSelect_branch_49630
+	sound_call .sub
 	rest 2
 	volume_envelope 11, 4
 	note D_, 1
@@ -252,9 +252,9 @@ Music_FieldSelect_branch_49563:
 	volume_envelope 11, 4
 	note F#, 4
 	note G#, 4
-	sound_loop 0, Music_FieldSelect_branch_49563
+	sound_loop 0, .mainLoop
 
-Music_FieldSelect_branch_49630:
+.sub:
 	volume_envelope 11, 4
 	note D_, 1
 	volume_envelope 2, 4
@@ -309,7 +309,7 @@ Music_FieldSelect_Ch3:
 	note_type 6, 2, 2
 	note G#, 1
 	note A_, 3
-Music_FieldSelect_branch_49678:
+.mainLoop:
 	octave 1
 	note F#, 4
 	rest 2
@@ -383,7 +383,7 @@ Music_FieldSelect_branch_49678:
 	note C#, 4
 	octave 2
 	note F_, 4
-	sound_loop 0, Music_FieldSelect_branch_49678
+	sound_loop 0, .mainLoop
 
 Music_FieldSelect_Ch4:
 	toggle_noise 0
@@ -404,7 +404,7 @@ Music_FieldSelect_Ch4:
 	drum_note 4, 1
 	drum_note 3, 1
 	drum_note 3, 2
-Music_FieldSelect_branch_496db:
+.mainLoop:
 	drum_note 4, 4
 	drum_note 3, 1
 	drum_note 4, 2
@@ -436,4 +436,4 @@ Music_FieldSelect_branch_496db:
 	drum_note 3, 2
 	drum_note 3, 1
 	drum_note 3, 1
-	sound_loop 0, Music_FieldSelect_branch_496db
+	sound_loop 0, .mainLoop

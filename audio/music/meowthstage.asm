@@ -11,8 +11,8 @@ Music_MeowthStage_Ch1:
 	vibrato 18, 2, 4
 	duty_cycle 3
 	note_type 8, 9, 3
-	sound_call Music_MeowthStage_branch_497e7
-Music_MeowthStage_branch_4971a:
+	sound_call .sub1
+.mainLoop:
 	volume_envelope 9, 1
 	octave 3
 	rest 6
@@ -43,7 +43,7 @@ Music_MeowthStage_branch_4971a:
 	rest 2
 	note C#, 4
 	rest 2
-	sound_call Music_MeowthStage_branch_49804
+	sound_call .sub2
 	volume_envelope 9, 1
 	rest 6
 	note G_, 4
@@ -98,7 +98,7 @@ Music_MeowthStage_branch_4971a:
 	rest 2
 	note C#, 4
 	rest 2
-	sound_call Music_MeowthStage_branch_49804
+	sound_call .sub2
 	volume_envelope 9, 7
 	note A#, 4
 	note B_, 2
@@ -114,7 +114,7 @@ Music_MeowthStage_branch_4971a:
 	octave 4
 	note D#, 14
 	rest 10
-	sound_call Music_MeowthStage_branch_49814
+	sound_call .sub3
 	volume_envelope 9, 7
 	note B_, 14
 	rest 2
@@ -141,7 +141,7 @@ Music_MeowthStage_branch_4971a:
 	volume_envelope 9, 1
 	note E_, 6
 	note D#, 2
-	sound_call Music_MeowthStage_branch_49814
+	sound_call .sub3
 	volume_envelope 9, 7
 	note E_, 14
 	rest 2
@@ -169,11 +169,11 @@ Music_MeowthStage_branch_4971a:
 	note C#, 10
 	rest 4
 	transpose 0, 12
-	sound_call Music_MeowthStage_branch_497e7
+	sound_call .sub1
 	transpose 0, 0
-	sound_loop 0, Music_MeowthStage_branch_4971a
+	sound_loop 0, .mainLoop
 
-Music_MeowthStage_branch_497e7:
+.sub1:
 	volume_envelope 9, 1
 	octave 2
 	note A#, 4
@@ -199,7 +199,7 @@ Music_MeowthStage_branch_497e7:
 	note F#, 6
 	sound_ret
 
-Music_MeowthStage_branch_49804:
+.sub2:
 	volume_envelope 9, 1
 	octave 3
 	rest 6
@@ -216,7 +216,7 @@ Music_MeowthStage_branch_49804:
 	note G#, 8
 	sound_ret
 
-Music_MeowthStage_branch_49814:
+.sub3:
 	volume_envelope 9, 1
 	octave 4
 	note G_, 4
@@ -262,10 +262,10 @@ Music_MeowthStage_Ch2:
 	vibrato 18, 2, 4
 	duty_cycle 3
 	note_type 8, 11, 3
-	sound_call Music_MeowthStage_branch_4993c
-Music_MeowthStage_branch_4984c:
-	sound_call Music_MeowthStage_branch_4995b
-	sound_call Music_MeowthStage_branch_499bb
+	sound_call .sub1
+.mainLoop:
+	sound_call .sub2
+	sound_call .sub3
 	volume_envelope 11, 1
 	octave 4
 	note F#, 4
@@ -322,8 +322,8 @@ Music_MeowthStage_branch_4984c:
 	note D#, 1
 	volume_envelope 6, 8
 	note D_, 1
-	sound_call Music_MeowthStage_branch_4995b
-	sound_call Music_MeowthStage_branch_499bb
+	sound_call .sub2
+	sound_call .sub3
 	volume_envelope 11, 7
 	octave 4
 	note F#, 4
@@ -358,7 +358,7 @@ Music_MeowthStage_branch_4984c:
 	volume_envelope 7, 8
 	octave 4
 	note A_, 1
-	sound_call Music_MeowthStage_branch_499e5
+	sound_call .sub4
 	volume_envelope 11, 7
 	note G#, 14
 	volume_envelope 1, 8
@@ -393,7 +393,7 @@ Music_MeowthStage_branch_4984c:
 	note C#, 6
 	octave 4
 	note B_, 2
-	sound_call Music_MeowthStage_branch_499e5
+	sound_call .sub4
 	volume_envelope 11, 7
 	note G#, 14
 	volume_envelope 1, 8
@@ -428,11 +428,11 @@ Music_MeowthStage_branch_4984c:
 	note F#, 2
 	rest 2
 	transpose 0, 12
-	sound_call Music_MeowthStage_branch_4993c
+	sound_call .sub1
 	transpose 0, 0
-	sound_loop 0, Music_MeowthStage_branch_4984c
+	sound_loop 0, .mainLoop
 
-Music_MeowthStage_branch_4993c:
+.sub1:
 	volume_envelope 11, 1
 	octave 3
 	note F#, 4
@@ -458,7 +458,7 @@ Music_MeowthStage_branch_4993c:
 	note C#, 6
 	sound_ret
 
-Music_MeowthStage_branch_4995b:
+.sub2:
 	volume_envelope 11, 7
 	octave 4
 	note D#, 1
@@ -534,7 +534,7 @@ Music_MeowthStage_branch_4995b:
 	note C_, 1
 	sound_ret
 
-Music_MeowthStage_branch_499bb:
+.sub3:
 	volume_envelope 11, 7
 	octave 4
 	note C#, 1
@@ -571,7 +571,7 @@ Music_MeowthStage_branch_499bb:
 	note C#, 2
 	sound_ret
 
-Music_MeowthStage_branch_499e5:
+.sub4:
 	volume_envelope 11, 1
 	octave 4
 	note A#, 4
@@ -620,9 +620,9 @@ Music_MeowthStage_branch_499e5:
 
 Music_MeowthStage_Ch3:
 	note_type 8, 2, 2
-	sound_call Music_MeowthStage_branch_49add
-Music_MeowthStage_branch_49a21:
-	sound_call Music_MeowthStage_branch_49af9
+	sound_call .sub1
+.mainLoop:
+	sound_call .sub2
 	octave 3
 	note E_, 2
 	rest 2
@@ -655,7 +655,7 @@ Music_MeowthStage_branch_49a21:
 	rest 2
 	note A#, 4
 	rest 2
-	sound_call Music_MeowthStage_branch_49af9
+	sound_call .sub2
 	octave 2
 	note A#, 4
 	note B_, 2
@@ -681,7 +681,7 @@ Music_MeowthStage_branch_49a21:
 	rest 2
 	note A_, 4
 	rest 2
-	sound_call Music_MeowthStage_branch_49b66
+	sound_call .sub3
 	octave 2
 	note E_, 2
 	rest 2
@@ -741,7 +741,7 @@ Music_MeowthStage_branch_49a21:
 	rest 4
 	note F#, 2
 	rest 4
-	sound_call Music_MeowthStage_branch_49b66
+	sound_call .sub3
 	octave 2
 	note B_, 2
 	rest 2
@@ -790,11 +790,11 @@ Music_MeowthStage_branch_49a21:
 	note C#, 4
 	rest 2
 	transpose 0, 12
-	sound_call Music_MeowthStage_branch_49add
+	sound_call .sub1
 	transpose 0, 0
-	sound_loop 0, Music_MeowthStage_branch_49a21
+	sound_loop 0, .mainLoop
 
-Music_MeowthStage_branch_49add:
+.sub1:
 	octave 1
 	note F#, 1
 	rest 3
@@ -824,7 +824,7 @@ Music_MeowthStage_branch_49add:
 	rest 5
 	sound_ret
 
-Music_MeowthStage_branch_49af9:
+.sub2:
 	octave 1
 	note B_, 2
 	rest 2
@@ -935,7 +935,7 @@ Music_MeowthStage_branch_49af9:
 	rest 1
 	sound_ret
 
-Music_MeowthStage_branch_49b66:
+.sub3:
 	octave 2
 	note A#, 2
 	rest 2
@@ -989,34 +989,34 @@ Music_MeowthStage_Ch4:
 	drum_note 8, 2
 	drum_note 9, 4
 	drum_note 8, 2
-Music_MeowthStage_branch_49b9c:
-	sound_call Music_MeowthStage_branch_49bf0
-	sound_call Music_MeowthStage_branch_49bf9
-Music_MeowthStage_branch_49ba2:
-	sound_call Music_MeowthStage_branch_49bf0
-	sound_loop 7, Music_MeowthStage_branch_49ba2
-	sound_call Music_MeowthStage_branch_49bf9
-Music_MeowthStage_branch_49bac:
-	sound_call Music_MeowthStage_branch_49bf0
-	sound_loop 5, Music_MeowthStage_branch_49bac
+.mainLoop:
+	sound_call .sub1
+	sound_call .sub2
+.loop1:
+	sound_call .sub1
+	sound_loop 7, .loop1
+	sound_call .sub2
+.loop2:
+	sound_call .sub1
+	sound_loop 5, .loop2
 	drum_speed 12
 	drum_note 8, 16
 	drum_speed 8
-	sound_call Music_MeowthStage_branch_49bf0
-	sound_call Music_MeowthStage_branch_49bf9
-	sound_call Music_MeowthStage_branch_49bf0
-	sound_call Music_MeowthStage_branch_49bf9
-Music_MeowthStage_branch_49bc4:
-	sound_call Music_MeowthStage_branch_49bf0
-	sound_loop 3, Music_MeowthStage_branch_49bc4
-	sound_call Music_MeowthStage_branch_49bf9
-	sound_call Music_MeowthStage_branch_49bf0
-	sound_call Music_MeowthStage_branch_49bf9
-	sound_call Music_MeowthStage_branch_49bf0
-	sound_call Music_MeowthStage_branch_49bf9
-Music_MeowthStage_branch_49bda:
-	sound_call Music_MeowthStage_branch_49bf0
-	sound_loop 4, Music_MeowthStage_branch_49bda
+	sound_call .sub1
+	sound_call .sub2
+	sound_call .sub1
+	sound_call .sub2
+.loop3:
+	sound_call .sub1
+	sound_loop 3, .loop3
+	sound_call .sub2
+	sound_call .sub1
+	sound_call .sub2
+	sound_call .sub1
+	sound_call .sub2
+.loop4:
+	sound_call .sub1
+	sound_loop 4, .loop4
 	drum_speed 12
 	rest 16
 	rest 8
@@ -1026,9 +1026,9 @@ Music_MeowthStage_branch_49bda:
 	drum_note 8, 2
 	drum_note 9, 4
 	drum_note 8, 2
-	sound_loop 0, Music_MeowthStage_branch_49b9c
+	sound_loop 0, .mainLoop
 
-Music_MeowthStage_branch_49bf0:
+.sub1:
 	drum_note 9, 4
 	drum_note 8, 2
 	drum_note 8, 4
@@ -1039,7 +1039,7 @@ Music_MeowthStage_branch_49bf0:
 	drum_note 8, 2
 	sound_ret
 
-Music_MeowthStage_branch_49bf9:
+.sub2:
 	drum_note 8, 1
 	drum_note 8, 1
 	drum_note 8, 2

@@ -28,15 +28,15 @@ Music_WhackTheDiglett_Ch1:
 	rest 1
 	note G_, 1
 	rest 1
-Music_WhackTheDiglett_branch_44ce1:
+.mainLoop:
 	duty_cycle 3
-	sound_call Music_WhackTheDiglett_branch_44d6e
-	sound_call Music_WhackTheDiglett_branch_44d6e
-	sound_call Music_WhackTheDiglett_branch_44d8e
-	sound_call Music_WhackTheDiglett_branch_44d8e
-	sound_call Music_WhackTheDiglett_branch_44d6e
-	sound_call Music_WhackTheDiglett_branch_44d6e
-	sound_call Music_WhackTheDiglett_branch_44d8e
+	sound_call .sub1
+	sound_call .sub1
+	sound_call .sub2
+	sound_call .sub2
+	sound_call .sub1
+	sound_call .sub1
+	sound_call .sub2
 	octave 2
 	note A#, 1
 	rest 1
@@ -77,7 +77,7 @@ Music_WhackTheDiglett_branch_44ce1:
 	rest 16
 	note_type 6, 7, 3
 	duty_cycle 0
-Music_WhackTheDiglett_branch_44d25:
+.loop1:
 	octave 2
 	note F_, 1
 	rest 1
@@ -109,8 +109,8 @@ Music_WhackTheDiglett_branch_44d25:
 	rest 1
 	note F_, 1
 	rest 1
-	sound_loop 2, Music_WhackTheDiglett_branch_44d25
-Music_WhackTheDiglett_branch_44d48:
+	sound_loop 2, .loop1
+.loop2:
 	note A#, 1
 	rest 1
 	note A#, 1
@@ -141,10 +141,10 @@ Music_WhackTheDiglett_branch_44d48:
 	rest 1
 	note A#, 1
 	rest 1
-	sound_loop 2, Music_WhackTheDiglett_branch_44d48
-	sound_loop 0, Music_WhackTheDiglett_branch_44ce1
+	sound_loop 2, .loop2
+	sound_loop 0, .mainLoop
 
-Music_WhackTheDiglett_branch_44d6e:
+.sub1:
 	note F_, 1
 	rest 1
 	note F_, 1
@@ -178,7 +178,7 @@ Music_WhackTheDiglett_branch_44d6e:
 	rest 1
 	sound_ret
 
-Music_WhackTheDiglett_branch_44d8e:
+.sub2:
 	octave 2
 	note A#, 1
 	rest 1
@@ -237,10 +237,10 @@ Music_WhackTheDiglett_Ch2:
 	rest 1
 	note C_, 1
 	rest 1
-Music_WhackTheDiglett_branch_44dce:
+.mainLoop:
 	duty_cycle 2
 	volume_envelope 11, 3
-	sound_call Music_WhackTheDiglett_branch_44eaf
+	sound_call .sub
 	octave 3
 	note F_, 1
 	rest 1
@@ -268,7 +268,7 @@ Music_WhackTheDiglett_branch_44dce:
 	rest 1
 	note B_, 1
 	rest 1
-	sound_call Music_WhackTheDiglett_branch_44eaf
+	sound_call .sub
 	octave 3
 	note F_, 1
 	rest 1
@@ -302,7 +302,7 @@ Music_WhackTheDiglett_branch_44dce:
 	rest 1
 	volume_envelope 9, 2
 	duty_cycle 0
-Music_WhackTheDiglett_branch_44e16:
+.loop1:
 	octave 1
 	note F_, 1
 	rest 1
@@ -339,8 +339,8 @@ Music_WhackTheDiglett_branch_44e16:
 	octave 2
 	note C_, 1
 	rest 1
-	sound_loop 2, Music_WhackTheDiglett_branch_44e16
-Music_WhackTheDiglett_branch_44e3e:
+	sound_loop 2, .loop1
+.loop2:
 	octave 1
 	note A#, 1
 	rest 1
@@ -375,9 +375,9 @@ Music_WhackTheDiglett_branch_44e3e:
 	rest 1
 	note F_, 1
 	rest 1
-	sound_loop 2, Music_WhackTheDiglett_branch_44e3e
+	sound_loop 2, .loop2
 	duty_cycle 2
-Music_WhackTheDiglett_branch_44e66:
+.loop3:
 	octave 3
 	note C_, 1
 	rest 1
@@ -409,8 +409,8 @@ Music_WhackTheDiglett_branch_44e66:
 	rest 1
 	note C_, 1
 	rest 1
-	sound_loop 2, Music_WhackTheDiglett_branch_44e66
-Music_WhackTheDiglett_branch_44e89:
+	sound_loop 2, .loop3
+.loop4:
 	note F_, 1
 	rest 1
 	note F_, 1
@@ -441,10 +441,10 @@ Music_WhackTheDiglett_branch_44e89:
 	rest 1
 	note F_, 1
 	rest 1
-	sound_loop 2, Music_WhackTheDiglett_branch_44e89
-	sound_loop 0, Music_WhackTheDiglett_branch_44dce
+	sound_loop 2, .loop4
+	sound_loop 0, .mainLoop
 
-Music_WhackTheDiglett_branch_44eaf:
+.sub:
 	octave 3
 	note C_, 1
 	rest 1
@@ -540,14 +540,14 @@ Music_WhackTheDiglett_Ch3:
 	rest 1
 	note C_, 1
 	rest 1
-Music_WhackTheDiglett_branch_44f10:
-	sound_call Music_WhackTheDiglett_branch_44f69
-	sound_call Music_WhackTheDiglett_branch_44f69
-	sound_call Music_WhackTheDiglett_branch_44f8e
-	sound_call Music_WhackTheDiglett_branch_44f8e
-	sound_call Music_WhackTheDiglett_branch_44f69
-	sound_call Music_WhackTheDiglett_branch_44f69
-	sound_call Music_WhackTheDiglett_branch_44f8e
+.mainLoop:
+	sound_call .sub1
+	sound_call .sub1
+	sound_call .sub2
+	sound_call .sub2
+	sound_call .sub1
+	sound_call .sub1
+	sound_call .sub2
 	octave 1
 	note A#, 1
 	rest 1
@@ -588,17 +588,17 @@ Music_WhackTheDiglett_branch_44f10:
 	octave 3
 	note G#, 1
 	rest 1
-	sound_call Music_WhackTheDiglett_branch_44f69
-	sound_call Music_WhackTheDiglett_branch_44f69
-	sound_call Music_WhackTheDiglett_branch_44f8e
-	sound_call Music_WhackTheDiglett_branch_44f8e
-	sound_call Music_WhackTheDiglett_branch_44f69
-	sound_call Music_WhackTheDiglett_branch_44f69
-	sound_call Music_WhackTheDiglett_branch_44f8e
-	sound_call Music_WhackTheDiglett_branch_44f8e
-	sound_loop 0, Music_WhackTheDiglett_branch_44f10
+	sound_call .sub1
+	sound_call .sub1
+	sound_call .sub2
+	sound_call .sub2
+	sound_call .sub1
+	sound_call .sub1
+	sound_call .sub2
+	sound_call .sub2
+	sound_loop 0, .mainLoop
 
-Music_WhackTheDiglett_branch_44f69:
+.sub1:
 	octave 1
 	note F_, 1
 	rest 1
@@ -637,7 +637,7 @@ Music_WhackTheDiglett_branch_44f69:
 	rest 1
 	sound_ret
 
-Music_WhackTheDiglett_branch_44f8e:
+.sub2:
 	octave 1
 	note A#, 1
 	rest 1
@@ -691,14 +691,14 @@ Music_WhackTheDiglett_Ch4:
 	drum_note 3, 2
 	drum_note 3, 2
 	drum_note 3, 2
-Music_WhackTheDiglett_branch_44fc3:
-	sound_call Music_WhackTheDiglett_branch_4501f
-	sound_call Music_WhackTheDiglett_branch_4502f
-	sound_call Music_WhackTheDiglett_branch_4501f
-	sound_call Music_WhackTheDiglett_branch_4501f
-	sound_call Music_WhackTheDiglett_branch_4501f
-	sound_call Music_WhackTheDiglett_branch_4502f
-	sound_call Music_WhackTheDiglett_branch_4501f
+.mainLoop:
+	sound_call .sub1
+	sound_call .sub2
+	sound_call .sub1
+	sound_call .sub1
+	sound_call .sub1
+	sound_call .sub2
+	sound_call .sub1
 	drum_note 4, 2
 	drum_note 4, 2
 	drum_note 3, 2
@@ -716,9 +716,9 @@ Music_WhackTheDiglett_branch_44fc3:
 	drum_note 3, 1
 	drum_note 3, 1
 	drum_note 3, 2
-	sound_call Music_WhackTheDiglett_branch_4501f
-	sound_call Music_WhackTheDiglett_branch_4502f
-	sound_call Music_WhackTheDiglett_branch_4501f
+	sound_call .sub1
+	sound_call .sub2
+	sound_call .sub1
 	drum_note 4, 2
 	drum_note 4, 2
 	drum_note 3, 2
@@ -735,9 +735,9 @@ Music_WhackTheDiglett_branch_44fc3:
 	drum_note 3, 2
 	drum_note 4, 2
 	drum_note 3, 2
-	sound_call Music_WhackTheDiglett_branch_4501f
-	sound_call Music_WhackTheDiglett_branch_4502f
-	sound_call Music_WhackTheDiglett_branch_4501f
+	sound_call .sub1
+	sound_call .sub2
+	sound_call .sub1
 	drum_note 4, 2
 	drum_note 4, 2
 	drum_note 3, 2
@@ -754,9 +754,9 @@ Music_WhackTheDiglett_branch_44fc3:
 	drum_note 4, 2
 	drum_note 3, 2
 	drum_note 3, 2
-	sound_loop 0, Music_WhackTheDiglett_branch_44fc3
+	sound_loop 0, .mainLoop
 
-Music_WhackTheDiglett_branch_4501f:
+.sub1:
 	drum_note 4, 2
 	drum_note 4, 2
 	drum_note 3, 2
@@ -774,7 +774,7 @@ Music_WhackTheDiglett_branch_4501f:
 	drum_note 3, 2
 	sound_ret
 
-Music_WhackTheDiglett_branch_4502f:
+.sub2:
 	drum_note 4, 2
 	drum_note 4, 2
 	drum_note 3, 2

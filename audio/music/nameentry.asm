@@ -30,20 +30,20 @@ Music_NameEntry_Ch1:
 	rest 1
 	note D#, 3
 	rest 3
-Music_NameEntry_branch_4d55c:
+.mainLoop:
 	duty_cycle 2
 	volume_envelope 6, 8
 	transpose 0, 7
-	sound_call Music_NameEntry_branch_4d80d
+	sound_call .sub
 	transpose 0, 5
-	sound_call Music_NameEntry_branch_4d80d
-	sound_call Music_NameEntry_branch_4d80d
-Music_NameEntry_branch_4d56d:
+	sound_call .sub
+	sound_call .sub
+.loop:
 	transpose 0, 3
-	sound_call Music_NameEntry_branch_4d80d
-	sound_loop 3, Music_NameEntry_branch_4d56d
+	sound_call .sub
+	sound_loop 3, .loop
 	transpose 0, 0
-	sound_call Music_NameEntry_branch_4d80d
+	sound_call .sub
 	octave 3
 	note C#, 4
 	rest 2
@@ -560,9 +560,9 @@ Music_NameEntry_branch_4d56d:
 	note A_, 4
 	note B_, 1
 	rest 1
-	sound_loop 0, Music_NameEntry_branch_4d55c
+	sound_loop 0, .mainLoop
 
-Music_NameEntry_branch_4d80d:
+.sub:
 	octave 2
 	note A#, 2
 	rest 4
@@ -617,7 +617,7 @@ Music_NameEntry_Ch2:
 	volume_envelope 10, 8
 	note F_, 1
 	note F#, 1
-Music_NameEntry_branch_4d854:
+.mainLoop:
 	vibrato 24, 3, 4
 	octave 4
 	note G#, 12
@@ -862,11 +862,11 @@ Music_NameEntry_branch_4d854:
 	note F#, 1
 	volume_envelope 2, 8
 	note F#, 1
-	sound_call Music_NameEntry_branch_4da64
+	sound_call .sub1
 	note F#, 4
 	volume_envelope 2, 8
 	note F#, 2
-	sound_call Music_NameEntry_branch_4da8d
+	sound_call .sub2
 	volume_envelope 2, 8
 	note A_, 3
 	volume_envelope 7, 8
@@ -910,13 +910,13 @@ Music_NameEntry_branch_4d854:
 	note G_, 1
 	vibrato 24, 2, 4
 	transpose 0, 12
-	sound_call Music_NameEntry_branch_4da64
+	sound_call .sub1
 	transpose 0, 0
 	octave 5
 	note F_, 1
 	note F#, 5
 	transpose 0, 12
-	sound_call Music_NameEntry_branch_4da8d
+	sound_call .sub2
 	volume_envelope 2, 8
 	note A_, 2
 	octave 5
@@ -989,9 +989,9 @@ Music_NameEntry_branch_4d854:
 	note F#, 4
 	note F_, 1
 	note F#, 1
-	sound_loop 0, Music_NameEntry_branch_4d854
+	sound_loop 0, .mainLoop
 
-Music_NameEntry_branch_4da64:
+.sub1:
 	volume_envelope 10, 8
 	octave 4
 	note G#, 12
@@ -1024,7 +1024,7 @@ Music_NameEntry_branch_4da64:
 	note G#, 2
 	sound_ret
 
-Music_NameEntry_branch_4da8d:
+.sub2:
 	volume_envelope 10, 8
 	octave 4
 	note F_, 4
@@ -1116,7 +1116,7 @@ Music_NameEntry_Ch3:
 	rest 1
 	note B_, 1
 	rest 1
-Music_NameEntry_branch_4daf5:
+.mainLoop:
 	note G#, 2
 	rest 2
 	note C#, 1
@@ -1575,7 +1575,7 @@ Music_NameEntry_branch_4daf5:
 	note B_, 1
 	rest 5
 	note G#, 2
-	sound_call Music_NameEntry_branch_4ddc7
+	sound_call .sub
 	note D#, 6
 	rest 6
 	note_type 8, 3, 2
@@ -1691,7 +1691,7 @@ Music_NameEntry_branch_4daf5:
 	note B_, 1
 	rest 5
 	note G#, 2
-	sound_call Music_NameEntry_branch_4ddc7
+	sound_call .sub
 	note E_, 1
 	rest 1
 	note E_, 1
@@ -1769,9 +1769,9 @@ Music_NameEntry_branch_4daf5:
 	octave 3
 	note D#, 1
 	rest 1
-	sound_loop 0, Music_NameEntry_branch_4daf5
+	sound_loop 0, .mainLoop
 
-Music_NameEntry_branch_4ddc7:
+.sub:
 	note F#, 2
 	rest 2
 	note F#, 1
@@ -1846,41 +1846,41 @@ Music_NameEntry_Ch4:
 	drum_note 2, 2
 	drum_note 2, 2
 	drum_note 3, 2
-Music_NameEntry_branch_4de1e:
-	sound_call Music_NameEntry_branch_4dec7
+.mainLoop:
+	sound_call .sub1
 	drum_note 3, 2
 	drum_note 8, 2
 	drum_note 9, 2
-	sound_call Music_NameEntry_branch_4dec7
+	sound_call .sub1
 	drum_note 3, 2
 	drum_note 8, 2
 	drum_note 2, 2
-	sound_call Music_NameEntry_branch_4dec7
+	sound_call .sub1
 	drum_note 3, 2
 	drum_note 8, 2
 	drum_note 9, 2
-	sound_call Music_NameEntry_branch_4ded1
+	sound_call .sub2
 	drum_note 9, 2
 	drum_note 8, 2
 	drum_note 3, 2
-	sound_call Music_NameEntry_branch_4dec7
+	sound_call .sub1
 	drum_note 3, 2
 	drum_note 8, 2
 	drum_note 9, 2
-	sound_call Music_NameEntry_branch_4dec7
+	sound_call .sub1
 	drum_note 3, 2
 	drum_note 8, 2
 	drum_note 2, 2
-	sound_call Music_NameEntry_branch_4ded1
+	sound_call .sub2
 	drum_note 3, 2
 	drum_note 8, 2
 	drum_note 3, 2
-	sound_call Music_NameEntry_branch_4dec7
+	sound_call .sub1
 	drum_note 3, 2
 	drum_note 3, 2
 	drum_note 3, 2
-Music_NameEntry_branch_4de4e:
-	sound_call Music_NameEntry_branch_4dedb
+.loop1:
+	sound_call .sub3
 	drum_note 4, 2
 	drum_note 8, 2
 	drum_note 4, 2
@@ -1893,8 +1893,8 @@ Music_NameEntry_branch_4de4e:
 	drum_note 3, 2
 	drum_note 8, 2
 	drum_note 2, 2
-	sound_loop 3, Music_NameEntry_branch_4de4e
-	sound_call Music_NameEntry_branch_4dedb
+	sound_loop 3, .loop1
+	sound_call .sub3
 	drum_note 4, 2
 	drum_note 8, 2
 	drum_note 4, 2
@@ -1917,9 +1917,9 @@ Music_NameEntry_branch_4de4e:
 	drum_note 3, 2
 	drum_note 8, 2
 	drum_note 3, 2
-Music_NameEntry_branch_4de7a:
-	sound_call Music_NameEntry_branch_4dee8
-	sound_loop 5, Music_NameEntry_branch_4de7a
+.loop2:
+	sound_call .sub4
+	sound_loop 5, .loop2
 	drum_note 4, 2
 	drum_note 8, 2
 	drum_note 7, 2
@@ -1938,9 +1938,9 @@ Music_NameEntry_branch_4de7a:
 	drum_note 2, 2
 	drum_note 2, 2
 	drum_note 3, 2
-Music_NameEntry_branch_4de93:
-	sound_call Music_NameEntry_branch_4dee8
-	sound_loop 7, Music_NameEntry_branch_4de93
+.loop3:
+	sound_call .sub4
+	sound_loop 7, .loop3
 	drum_note 4, 2
 	drum_note 4, 2
 	drum_note 4, 2
@@ -1980,9 +1980,9 @@ Music_NameEntry_branch_4de93:
 	drum_note 2, 2
 	drum_note 2, 2
 	drum_note 3, 2
-	sound_loop 0, Music_NameEntry_branch_4de1e
+	sound_loop 0, .mainLoop
 
-Music_NameEntry_branch_4dec7:
+.sub1:
 	drum_note 4, 2
 	drum_note 8, 2
 	drum_note 9, 2
@@ -1994,7 +1994,7 @@ Music_NameEntry_branch_4dec7:
 	drum_note 4, 2
 	sound_ret
 
-Music_NameEntry_branch_4ded1:
+.sub2:
 	drum_note 4, 2
 	drum_note 8, 2
 	drum_note 9, 2
@@ -2006,7 +2006,7 @@ Music_NameEntry_branch_4ded1:
 	drum_note 4, 2
 	sound_ret
 
-Music_NameEntry_branch_4dedb:
+.sub3:
 	drum_note 4, 2
 	drum_note 8, 2
 	drum_note 4, 2
@@ -2021,7 +2021,7 @@ Music_NameEntry_branch_4dedb:
 	drum_note 8, 2
 	sound_ret
 
-Music_NameEntry_branch_4dee8:
+.sub4:
 	drum_note 4, 2
 	drum_note 8, 2
 	drum_note 7, 2

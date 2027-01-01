@@ -12,7 +12,7 @@ Music_CatchEmBlue_Ch1:
 	pitch_offset 1
 	note_type 12, 11, 3
 	rest 16
-Music_CatchEmBlue_branch_413aa:
+.mainLoop:
 	note_type 8, 10, 2
 	duty_cycle 3
 	octave 4
@@ -207,7 +207,7 @@ Music_CatchEmBlue_branch_413aa:
 	octave 4
 	note F_, 2
 	rest 10
-	sound_call Music_CatchEmBlue_branch_4158d
+	sound_call .sub
 	note G#, 2
 	note F_, 1
 	octave 4
@@ -256,7 +256,7 @@ Music_CatchEmBlue_branch_413aa:
 	rest 3
 	note A_, 4
 	duty_cycle 2
-	sound_call Music_CatchEmBlue_branch_4158d
+	sound_call .sub
 	note G#, 2
 	note D_, 1
 	note F_, 2
@@ -415,9 +415,9 @@ Music_CatchEmBlue_branch_413aa:
 	note G#, 1
 	octave 4
 	note G#, 1
-	sound_loop 0, Music_CatchEmBlue_branch_413aa
+	sound_loop 0, .mainLoop
 
-Music_CatchEmBlue_branch_4158d:
+.sub:
 	volume_envelope 7, 1
 	duty_cycle 2
 	octave 2
@@ -450,10 +450,10 @@ Music_CatchEmBlue_Ch2:
 	vibrato 9, 3, 4
 	note_type 12, 11, 3
 	rest 16
-Music_CatchEmBlue_branch_415b1:
+.mainLoop:
 	note_type 8, 11, 2
 	duty_cycle 3
-	sound_call Music_CatchEmBlue_branch_418d2
+	sound_call .sub1
 	volume_envelope 11, 2
 	note G_, 2
 	rest 1
@@ -475,7 +475,7 @@ Music_CatchEmBlue_branch_415b1:
 	note F_, 1
 	note D#, 2
 	note C_, 1
-	sound_call Music_CatchEmBlue_branch_418d2
+	sound_call .sub1
 	volume_envelope 11, 2
 	note A#, 2
 	rest 1
@@ -496,7 +496,7 @@ Music_CatchEmBlue_branch_415b1:
 	note A#, 1
 	note A#, 2
 	note A#, 1
-	sound_call Music_CatchEmBlue_branch_41900
+	sound_call .sub2
 	note A#, 3
 	octave 4
 	note C#, 3
@@ -508,7 +508,7 @@ Music_CatchEmBlue_branch_415b1:
 	note F#, 2
 	note G#, 3
 	note C_, 1
-	sound_call Music_CatchEmBlue_branch_41900
+	sound_call .sub2
 	octave 4
 	note F_, 3
 	note F_, 3
@@ -522,7 +522,7 @@ Music_CatchEmBlue_branch_415b1:
 	note F#, 3
 	volume_envelope 11, 3
 	note G#, 4
-	sound_call Music_CatchEmBlue_branch_41900
+	sound_call .sub2
 	note A#, 3
 	octave 4
 	note C#, 3
@@ -1089,9 +1089,9 @@ Music_CatchEmBlue_branch_415b1:
 	note C_, 12
 	volume_envelope 11, 4
 	note C_, 4
-	sound_loop 0, Music_CatchEmBlue_branch_415b1
+	sound_loop 0, .mainLoop
 
-Music_CatchEmBlue_branch_418d2:
+.sub1:
 	volume_envelope 11, 2
 	octave 4
 	note A#, 2
@@ -1124,7 +1124,7 @@ Music_CatchEmBlue_branch_418d2:
 	note G#, 1
 	sound_ret
 
-Music_CatchEmBlue_branch_41900:
+.sub2:
 	volume_envelope 11, 1
 	octave 4
 	note C#, 2
@@ -1167,7 +1167,7 @@ Music_CatchEmBlue_branch_41900:
 Music_CatchEmBlue_Ch3:
 	note_type 12, 11, 3
 	rest 16
-Music_CatchEmBlue_branch_41937:
+.mainLoop:
 	note_type 8, 2, 2
 	octave 1
 	note A#, 2
@@ -1221,7 +1221,7 @@ Music_CatchEmBlue_branch_41937:
 	note F_, 3
 	rest 6
 	note A_, 1
-	sound_call Music_CatchEmBlue_branch_41b46
+	sound_call .sub1
 	note F#, 2
 	octave 2
 	note F#, 1
@@ -1242,8 +1242,8 @@ Music_CatchEmBlue_branch_41937:
 	rest 1
 	note F_, 2
 	note A_, 1
-	sound_call Music_CatchEmBlue_branch_41b5b
-	sound_call Music_CatchEmBlue_branch_41b46
+	sound_call .sub2
+	sound_call .sub1
 	octave 2
 	note F#, 1
 	note C#, 1
@@ -1270,7 +1270,7 @@ Music_CatchEmBlue_branch_41937:
 	octave 2
 	note F_, 3
 	note A_, 1
-	sound_call Music_CatchEmBlue_branch_41b5b
+	sound_call .sub2
 	octave 1
 	note A#, 2
 	rest 3
@@ -1288,7 +1288,7 @@ Music_CatchEmBlue_branch_41937:
 	volume_envelope 3, 2
 	octave 1
 	note D_, 1
-Music_CatchEmBlue_branch_419ba:
+.loop:
 	volume_envelope 2, 2
 	note D#, 2
 	rest 3
@@ -1332,7 +1332,7 @@ Music_CatchEmBlue_branch_419ba:
 	rest 2
 	octave 1
 	note A_, 1
-	sound_loop 2, Music_CatchEmBlue_branch_419ba
+	sound_loop 2, .loop
 	note G_, 2
 	octave 2
 	note D_, 1
@@ -1416,7 +1416,7 @@ Music_CatchEmBlue_branch_419ba:
 	rest 9
 	octave 1
 	note A_, 1
-	sound_call Music_CatchEmBlue_branch_41b7e
+	sound_call .sub3
 	note G#, 2
 	rest 1
 	note F_, 2
@@ -1475,7 +1475,7 @@ Music_CatchEmBlue_branch_419ba:
 	note F_, 3
 	octave 1
 	note A_, 1
-	sound_call Music_CatchEmBlue_branch_41b7e
+	sound_call .sub3
 	note G#, 2
 	rest 1
 	note F_, 2
@@ -1667,9 +1667,9 @@ Music_CatchEmBlue_branch_419ba:
 	octave 3
 	note D#, 2
 	note D#, 16
-	sound_loop 0, Music_CatchEmBlue_branch_41937
+	sound_loop 0, .mainLoop
 
-Music_CatchEmBlue_branch_41b46:
+.sub1:
 	note A#, 2
 	rest 1
 	octave 2
@@ -1692,7 +1692,7 @@ Music_CatchEmBlue_branch_41b46:
 	rest 1
 	sound_ret
 
-Music_CatchEmBlue_branch_41b5b:
+.sub2:
 	note A#, 2
 	rest 1
 	note A_, 2
@@ -1729,7 +1729,7 @@ Music_CatchEmBlue_branch_41b5b:
 	note F_, 4
 	sound_ret
 
-Music_CatchEmBlue_branch_41b7e:
+.sub3:
 	note A#, 2
 	rest 3
 	note A#, 1
@@ -1767,7 +1767,7 @@ Music_CatchEmBlue_Ch4:
 	drum_note 2, 1
 	drum_note 3, 2
 	drum_note 3, 1
-Music_CatchEmBlue_branch_41ba3:
+.mainLoop:
 	drum_note 3, 3
 	drum_note 4, 2
 	drum_note 4, 1
@@ -1820,7 +1820,7 @@ Music_CatchEmBlue_branch_41ba3:
 	drum_note 3, 1
 	drum_note 3, 2
 	drum_note 4, 1
-	sound_call Music_CatchEmBlue_branch_41cfe
+	sound_call .sub1
 	drum_note 8, 2
 	drum_note 8, 1
 	drum_note 8, 2
@@ -1828,7 +1828,7 @@ Music_CatchEmBlue_branch_41ba3:
 	drum_note 8, 2
 	drum_note 8, 1
 	drum_note 7, 3
-	sound_call Music_CatchEmBlue_branch_41cfe
+	sound_call .sub1
 	drum_note 8, 2
 	drum_note 8, 1
 	drum_note 7, 3
@@ -1836,7 +1836,7 @@ Music_CatchEmBlue_branch_41ba3:
 	drum_note 3, 1
 	drum_note 4, 2
 	drum_note 4, 1
-	sound_call Music_CatchEmBlue_branch_41cfe
+	sound_call .sub1
 	drum_note 3, 1
 	drum_note 2, 1
 	drum_note 2, 1
@@ -1844,7 +1844,7 @@ Music_CatchEmBlue_branch_41ba3:
 	drum_note 3, 2
 	drum_note 4, 1
 	drum_note 7, 3
-	sound_call Music_CatchEmBlue_branch_41cfe
+	sound_call .sub1
 	drum_note 3, 2
 	drum_note 3, 1
 	drum_note 3, 2
@@ -1866,7 +1866,7 @@ Music_CatchEmBlue_branch_41ba3:
 	drum_note 8, 2
 	drum_note 8, 1
 	drum_note 7, 3
-	sound_call Music_CatchEmBlue_branch_41cfe
+	sound_call .sub1
 	drum_note 8, 2
 	drum_note 8, 1
 	drum_note 7, 3
@@ -1874,7 +1874,7 @@ Music_CatchEmBlue_branch_41ba3:
 	drum_note 3, 1
 	drum_note 3, 2
 	drum_note 4, 1
-	sound_call Music_CatchEmBlue_branch_41cfe
+	sound_call .sub1
 	drum_note 3, 1
 	drum_note 2, 1
 	drum_note 2, 1
@@ -1882,7 +1882,7 @@ Music_CatchEmBlue_branch_41ba3:
 	drum_note 3, 2
 	drum_note 4, 1
 	drum_note 7, 3
-	sound_call Music_CatchEmBlue_branch_41cfe
+	sound_call .sub1
 	drum_note 3, 2
 	drum_note 4, 3
 	drum_note 4, 1
@@ -1897,7 +1897,7 @@ Music_CatchEmBlue_branch_41ba3:
 	drum_note 3, 3
 	drum_note 3, 1
 	drum_note 12, 12
-	sound_call Music_CatchEmBlue_branch_41d05
+	sound_call .sub2
 	drum_note 4, 3
 	drum_note 8, 2
 	drum_note 8, 1
@@ -1910,7 +1910,7 @@ Music_CatchEmBlue_branch_41ba3:
 	drum_note 3, 3
 	drum_note 3, 2
 	drum_note 3, 1
-	sound_call Music_CatchEmBlue_branch_41d05
+	sound_call .sub2
 	drum_note 4, 3
 	drum_note 8, 2
 	drum_note 8, 1
@@ -1925,19 +1925,19 @@ Music_CatchEmBlue_branch_41ba3:
 	drum_note 3, 3
 	drum_note 3, 2
 	drum_note 3, 1
-	sound_call Music_CatchEmBlue_branch_41d12
+	sound_call .sub3
 	drum_note 3, 2
 	drum_note 3, 2
 	drum_note 3, 2
-	sound_call Music_CatchEmBlue_branch_41d12
+	sound_call .sub3
 	drum_note 8, 2
 	drum_note 8, 1
 	drum_note 7, 3
-Music_CatchEmBlue_branch_41c5e:
+.loop1:
 	drum_note 8, 2
 	drum_note 8, 1
 	drum_note 7, 3
-	sound_loop 4, Music_CatchEmBlue_branch_41c5e
+	sound_loop 4, .loop1
 	drum_note 8, 2
 	drum_note 8, 1
 	drum_note 7, 3
@@ -1948,14 +1948,14 @@ Music_CatchEmBlue_branch_41c5e:
 	drum_note 4, 2
 	drum_note 4, 2
 	drum_note 1, 6
-	sound_call Music_CatchEmBlue_branch_41d1c
+	sound_call .sub4
 	drum_note 4, 3
 	drum_note 8, 2
 	drum_note 8, 1
 	drum_note 7, 3
 	drum_note 8, 2
 	drum_note 4, 1
-	sound_call Music_CatchEmBlue_branch_41d1c
+	sound_call .sub4
 	drum_note 4, 3
 	drum_note 8, 2
 	drum_note 8, 1
@@ -1964,115 +1964,6 @@ Music_CatchEmBlue_branch_41c5e:
 	drum_note 4, 1
 	drum_note 4, 3
 	drum_note 4, 2
-	drum_note 8, 1
-	drum_note 3, 3
-	drum_note 8, 2
-	drum_note 8, 1
-	drum_note 4, 3
-	drum_note 8, 2
-	drum_note 8, 1
-	drum_note 3, 3
-	drum_note 8, 2
-	drum_note 4, 1
-	drum_note 4, 3
-	drum_note 8, 2
-	drum_note 8, 1
-	drum_note 3, 3
-	drum_note 3, 2
-	drum_note 3, 1
-	drum_note 4, 2
-	drum_note 3, 3
-	drum_note 4, 1
-	drum_note 4, 2
-	drum_note 3, 2
-	drum_note 3, 2
-	sound_call Music_CatchEmBlue_branch_41d23
-	drum_note 3, 2
-	drum_note 8, 1
-	drum_note 8, 2
-	drum_note 8, 1
-	sound_call Music_CatchEmBlue_branch_41d23
-	drum_note 3, 2
-	drum_note 8, 1
-	drum_note 3, 2
-	drum_note 3, 1
-	sound_call Music_CatchEmBlue_branch_41d23
-	drum_note 3, 2
-	drum_note 8, 1
-	drum_note 7, 3
-	drum_note 7, 3
-	drum_note 8, 2
-	drum_note 8, 1
-	drum_note 8, 2
-	drum_note 8, 1
-	drum_note 7, 3
-	drum_note 4, 3
-	drum_note 2, 1
-	drum_note 2, 1
-	drum_note 3, 1
-	drum_note 3, 3
-	drum_note 3, 2
-	drum_note 3, 1
-Music_CatchEmBlue_branch_41cba:
-	sound_call Music_CatchEmBlue_branch_41d30
-	sound_loop 4, Music_CatchEmBlue_branch_41cba
-	sound_call Music_CatchEmBlue_branch_41d30
-	drum_note 4, 2
-	drum_note 3, 3
-	drum_note 3, 1
-	drum_note 4, 2
-	drum_note 3, 3
-	drum_note 3, 1
-	sound_call Music_CatchEmBlue_branch_41d30
-	sound_call Music_CatchEmBlue_branch_41d30
-	sound_call Music_CatchEmBlue_branch_41d30
-	drum_note 2, 1
-	drum_note 2, 1
-	drum_note 2, 1
-	drum_note 3, 3
-	drum_note 3, 3
-	drum_note 4, 2
-	drum_note 3, 1
-	sound_call Music_CatchEmBlue_branch_41d30
-	drum_note 4, 2
-	drum_note 3, 1
-	drum_note 4, 2
-	drum_note 3, 1
-	drum_note 3, 2
-	drum_note 3, 1
-	drum_note 4, 2
-	drum_note 3, 1
-	sound_call Music_CatchEmBlue_branch_41d30
-	sound_call Music_CatchEmBlue_branch_41d30
-	drum_note 3, 1
-	drum_note 3, 1
-	drum_note 3, 1
-	drum_note 3, 3
-	drum_note 3, 2
-	drum_note 3, 1
-	drum_note 4, 2
-	drum_note 2, 1
-	drum_note 3, 3
-	drum_note 3, 3
-	drum_note 2, 1
-	drum_note 2, 1
-	drum_note 2, 1
-	drum_note 3, 2
-	drum_note 3, 1
-	sound_loop 0, Music_CatchEmBlue_branch_41ba3
-
-Music_CatchEmBlue_branch_41cfe:
-	drum_note 8, 2
-	drum_note 8, 1
-	drum_note 7, 3
-	drum_note 8, 2
-	drum_note 8, 1
-	drum_note 7, 3
-	sound_ret
-
-Music_CatchEmBlue_branch_41d05:
-	drum_note 4, 3
-	drum_note 8, 2
 	drum_note 8, 1
 	drum_note 3, 3
 	drum_note 8, 2
@@ -2083,9 +1974,118 @@ Music_CatchEmBlue_branch_41d05:
 	drum_note 3, 3
 	drum_note 8, 2
 	drum_note 4, 1
+	drum_note 4, 3
+	drum_note 8, 2
+	drum_note 8, 1
+	drum_note 3, 3
+	drum_note 3, 2
+	drum_note 3, 1
+	drum_note 4, 2
+	drum_note 3, 3
+	drum_note 4, 1
+	drum_note 4, 2
+	drum_note 3, 2
+	drum_note 3, 2
+	sound_call .sub5
+	drum_note 3, 2
+	drum_note 8, 1
+	drum_note 8, 2
+	drum_note 8, 1
+	sound_call .sub5
+	drum_note 3, 2
+	drum_note 8, 1
+	drum_note 3, 2
+	drum_note 3, 1
+	sound_call .sub5
+	drum_note 3, 2
+	drum_note 8, 1
+	drum_note 7, 3
+	drum_note 7, 3
+	drum_note 8, 2
+	drum_note 8, 1
+	drum_note 8, 2
+	drum_note 8, 1
+	drum_note 7, 3
+	drum_note 4, 3
+	drum_note 2, 1
+	drum_note 2, 1
+	drum_note 3, 1
+	drum_note 3, 3
+	drum_note 3, 2
+	drum_note 3, 1
+.loop2:
+	sound_call .sub6
+	sound_loop 4, .loop2
+	sound_call .sub6
+	drum_note 4, 2
+	drum_note 3, 3
+	drum_note 3, 1
+	drum_note 4, 2
+	drum_note 3, 3
+	drum_note 3, 1
+	sound_call .sub6
+	sound_call .sub6
+	sound_call .sub6
+	drum_note 2, 1
+	drum_note 2, 1
+	drum_note 2, 1
+	drum_note 3, 3
+	drum_note 3, 3
+	drum_note 4, 2
+	drum_note 3, 1
+	sound_call .sub6
+	drum_note 4, 2
+	drum_note 3, 1
+	drum_note 4, 2
+	drum_note 3, 1
+	drum_note 3, 2
+	drum_note 3, 1
+	drum_note 4, 2
+	drum_note 3, 1
+	sound_call .sub6
+	sound_call .sub6
+	drum_note 3, 1
+	drum_note 3, 1
+	drum_note 3, 1
+	drum_note 3, 3
+	drum_note 3, 2
+	drum_note 3, 1
+	drum_note 4, 2
+	drum_note 2, 1
+	drum_note 3, 3
+	drum_note 3, 3
+	drum_note 2, 1
+	drum_note 2, 1
+	drum_note 2, 1
+	drum_note 3, 2
+	drum_note 3, 1
+	sound_loop 0, .mainLoop
+
+.sub1:
+	drum_note 8, 2
+	drum_note 8, 1
+	drum_note 7, 3
+	drum_note 8, 2
+	drum_note 8, 1
+	drum_note 7, 3
 	sound_ret
 
-Music_CatchEmBlue_branch_41d12:
+.sub2:
+	drum_note 4, 3
+	drum_note 8, 2
+	drum_note 8, 1
+	drum_note 3, 3
+	drum_note 8, 2
+	drum_note 8, 1
+	drum_note 4, 3
+	drum_note 8, 2
+	drum_note 8, 1
+	drum_note 3, 3
+	drum_note 8, 2
+	drum_note 4, 1
+	sound_ret
+
+.sub3:
 	drum_note 4, 2
 	drum_note 8, 1
 	drum_note 7, 3
@@ -2097,7 +2097,7 @@ Music_CatchEmBlue_branch_41d12:
 	drum_note 7, 3
 	sound_ret
 
-Music_CatchEmBlue_branch_41d1c:
+.sub4:
 	drum_note 4, 3
 	drum_note 8, 2
 	drum_note 8, 1
@@ -2106,7 +2106,7 @@ Music_CatchEmBlue_branch_41d1c:
 	drum_note 8, 1
 	sound_ret
 
-Music_CatchEmBlue_branch_41d23:
+.sub5:
 	drum_note 4, 2
 	drum_note 8, 1
 	drum_note 8, 2
@@ -2121,7 +2121,7 @@ Music_CatchEmBlue_branch_41d23:
 	drum_note 8, 1
 	sound_ret
 
-Music_CatchEmBlue_branch_41d30:
+.sub6:
 	drum_note 7, 3
 	drum_note 8, 2
 	drum_note 8, 1

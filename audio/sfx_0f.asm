@@ -207,7 +207,7 @@ Sfx_SoundEffect16_BankF:
 Sfx_SoundEffect16_BankF_Ch5:
 	toggle_sfx
 	transpose 0, 4
-Sfx_SoundEffect16_BankF_branch_3e5cb:
+.loop:
 	note_type 1, 15, 8
 	pitch_sweep 2, 4
 	duty_cycle 0
@@ -218,7 +218,7 @@ Sfx_SoundEffect16_BankF_branch_3e5cb:
 	volume_envelope 14, 8
 	octave 4
 	note G_, 1
-	sound_loop 21, Sfx_SoundEffect16_BankF_branch_3e5cb
+	sound_loop 21, .loop
 	octave 5
 	note G_, 2
 	note C_, 1
@@ -507,12 +507,12 @@ Sfx_SoundEffect35_BankF_Ch6:
 	note E_, 1
 	volume_envelope 2, 8
 	note E_, 1
-	sound_call Sfx_SoundEffect35_BankF_branch_3e7b8
+	sound_call .sub
 	volume_envelope 11, 4
 	note A#, 1
 	volume_envelope 2, 8
 	note A#, 1
-	sound_call Sfx_SoundEffect35_BankF_branch_3e7b8
+	sound_call .sub
 	volume_envelope 11, 8
 	note B_, 5
 	volume_envelope 2, 8
@@ -525,7 +525,7 @@ Sfx_SoundEffect35_BankF_Ch6:
 	note A_, 12
 	sound_ret
 
-Sfx_SoundEffect35_BankF_branch_3e7b8:
+.sub:
 	volume_envelope 11, 4
 	note G_, 1
 	volume_envelope 2, 8
@@ -614,7 +614,7 @@ Sfx_SoundEffect36_BankF_Ch5:
 	duty_cycle 2
 	note_type 8, 8, 1
 	rest 3
-Sfx_SoundEffect36_BankF_branch_3e825:
+.loop:
 	octave 4
 	note F_, 2
 	note D_, 2
@@ -622,7 +622,7 @@ Sfx_SoundEffect36_BankF_branch_3e825:
 	octave 2
 	note A#, 1
 	rest 1
-	sound_loop 2, Sfx_SoundEffect36_BankF_branch_3e825
+	sound_loop 2, .loop
 	volume_envelope 8, 1
 	octave 4
 	note E_, 2
@@ -1148,20 +1148,20 @@ Sfx_SoundEffect41_BankF_Ch6:
 	toggle_sfx
 	vibrato 9, 3, 4
 	duty_cycle 2
-	sound_call Sfx_SoundEffect41_BankF_branch_3ead9
+	sound_call .sub
 	transpose 1, 8
-	sound_call Sfx_SoundEffect41_BankF_branch_3ead9
+	sound_call .sub
 	transpose 0, 3
-	sound_call Sfx_SoundEffect41_BankF_branch_3ead9
+	sound_call .sub
 	transpose 0, 1
-	sound_call Sfx_SoundEffect41_BankF_branch_3ead9
+	sound_call .sub
 	transpose 0, 0
 	volume_envelope 11, 5
 	note D_, 16
 	rest 1
 	sound_ret
 
-Sfx_SoundEffect41_BankF_branch_3ead9:
+.sub:
 	note_type 6, 11, 3
 	octave 4
 	note D_, 2
@@ -1504,9 +1504,9 @@ Sfx_SoundEffect50_BankF:
 Sfx_SoundEffect50_BankF_Ch5:
 	duty_cycle 0
 	square_note 1, 9, 1, 1942
-Sfx_SoundEffect50_BankF_branch_3ecc0:
+.loop:
 	square_note 3, 15, 1, 1990
-	sound_loop 2, Sfx_SoundEffect50_BankF_branch_3ecc0
+	sound_loop 2, .loop
 	square_note 10, 12, 1, 1990
 	square_note 1, 0, 0, 0
 	sound_ret
@@ -1700,10 +1700,10 @@ Sfx_SoundEffect64_BankF_Ch8:
 	noise_note 6, 15, 1, 71
 	noise_note 4, 12, 8, 53
 	noise_note 4, 11, 1, 89
-Sfx_SoundEffect64_BankF_branch_3edff:
+.loop:
 	noise_note 4, 9, 8, 51
 	noise_note 6, 6, 4, 105
-	sound_loop 3, Sfx_SoundEffect64_BankF_branch_3edff
+	sound_loop 3, .loop
 	noise_note 6, 6, -4, 17
 	noise_note 6, 6, -4, 34
 	noise_note 6, 6, -4, 51
@@ -1866,10 +1866,10 @@ Sfx_SoundEffect73_BankF:
 
 Sfx_SoundEffect73_BankF_Ch5:
 	duty_cycle 2
-Sfx_SoundEffect73_BankF_branch_3eed9:
+.loop:
 	square_note 2, 15, 1, 1974
 	square_note 2, 3, 1, 1974
-	sound_loop 4, Sfx_SoundEffect73_BankF_branch_3eed9
+	sound_loop 4, .loop
 	square_note 1, 0, 0, 0
 	sound_ret
 
@@ -1879,10 +1879,10 @@ Sfx_SoundEffect74_BankF:
 
 Sfx_SoundEffect74_BankF_Ch5:
 	duty_cycle 2
-Sfx_SoundEffect74_BankF_branch_3eeef:
+.loop:
 	square_note 2, 15, 1, 1974
 	square_note 2, 3, 1, 1974
-	sound_loop 6, Sfx_SoundEffect74_BankF_branch_3eeef
+	sound_loop 6, .loop
 	square_note 1, 0, 0, 0
 	sound_ret
 
@@ -1892,10 +1892,10 @@ Sfx_SoundEffect75_BankF:
 
 Sfx_SoundEffect75_BankF_Ch5:
 	duty_cycle 2
-Sfx_SoundEffect75_BankF_branch_3ef05:
+.loop:
 	square_note 2, 15, 1, 1974
 	square_note 2, 3, 1, 1974
-	sound_loop 8, Sfx_SoundEffect75_BankF_branch_3ef05
+	sound_loop 8, .loop
 	square_note 1, 0, 0, 0
 	sound_ret
 

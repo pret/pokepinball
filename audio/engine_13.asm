@@ -95,7 +95,8 @@ LoadChannel_Bank13:
 	ld [hl], a
 	ret
 
-Unused_4c08b: ; 4008b
+; 4008b
+; Junk bytes that pad PlaySong to a $10-aligned address.
 	db $35, $39, $C8, $41, $3B
 
 PlaySong_Bank13:
@@ -118,17 +119,18 @@ PlaySong_Bank13:
 	rlca
 	and $3
 	inc a
-.asm_4c0ac
+.loop
 	push af
 	call LoadChannel_Bank13
 	call StartChannel_Bank13
 	pop af
 	dec a
-	jr nz, .asm_4c0ac
+	jr nz, .loop
 	call MusicOn_Bank13
 	ret
 
-Unused_4c0bb: ; 400bb
+; 400bb
+; Junk bytes that pad PlaySoundEffect to a $10-aligned address.
 	db $39, $A1, $43, $37, $53
 
 PlaySoundEffect_Bank13:
@@ -148,7 +150,7 @@ PlaySoundEffect_Bank13:
 	rlca
 	and $3
 	inc a
-.asm_4c0d7
+.loop
 	push af
 	call LoadChannel_Bank13
 	ld hl, CHANNEL_FLAGS1
@@ -157,12 +159,11 @@ PlaySoundEffect_Bank13:
 	call StartChannel_Bank13
 	pop af
 	dec a
-	jr nz, .asm_4c0d7
+	jr nz, .loop
 	call MusicOn_Bank13
 	ret
 
-Unused_4c0ec:
-; ???
+; Junk bytes that pad PlayCry to a $10-aligned address.
 	db $0E, $07, $00, $37
 
 PlayCry_Bank13:
@@ -208,7 +209,7 @@ PlayCry_Bank13:
 	rlca
 	and $3
 	inc a
-.asm_4c12a
+.loop
 	push af
 	call LoadChannel_Bank13
 	ld hl, CHANNEL_FLAGS1
@@ -226,33 +227,33 @@ PlayCry_Bank13:
 	ld a, [wCurChannel]
 	and $3
 	cp $3
-	jr nc, .asm_4c15b
+	jr nc, .start
 	ld hl, CHANNEL_TEMPO
 	add hl, bc
 	ld a, [wCryLength]
 	ld [hli], a
 	ld a, [wCryLength + 1]
 	ld [hl], a
-.asm_4c15b
+.start
 	call StartChannel_Bank13
 	pop af
 	dec a
-	jr nz, .asm_4c12a
+	jr nz, .loop
 	ld a, [wLastVolume]
 	and a
-	jr nz, .asm_4c173
+	jr nz, .end
 	ld a, [wVolume]
 	ld [wLastVolume], a
 	ld a, $77
 	ld [wVolume], a
-.asm_4c173
+.end
 	ld a, $1
 	ld [wSFXPriority], a
 	call MusicOn_Bank13
 	ret
 
-Unused_4c17c: ; 0x4017c
-; ???
+; 0x4017c
+; Junk bytes that pad UpdateSound to a $10-aligned address.
 	db $C1, $41, $52, $00
 
 UpdateSound_Bank13:
@@ -263,20 +264,20 @@ UpdateSound_Bank13:
 	ld [wCurChannel], a
 	ld [wSoundOutput], a
 	ld bc, wChannel1
-.asm_4c18f
+.loop
 	ld hl, CHANNEL_FLAGS1
 	add hl, bc
 	bit SOUND_CHANNEL_ON, [hl]
-	jp z, .asm_4c22d
+	jp z, .nextChannel
 	ld hl, CHANNEL_NOTE_DURATION
 	add hl, bc
 	ld a, [hl]
 	cp $2
-	jr c, .asm_4c1a4
+	jr c, .noteOver
 	dec [hl]
-	jr .asm_4c1c1
+	jr .continueSoundUpdate
 
-.asm_4c1a4
+.noteOver
 	ld hl, CHANNEL_VIBRATO_DELAY
 	add hl, bc
 	ld a, [hl]
@@ -293,7 +294,7 @@ UpdateSound_Bank13:
 	add hl, bc
 	res SOUND_PITCH_SLIDE, [hl]
 	call ParseMusic_Bank13
-.asm_4c1c1
+.continueSoundUpdate
 	ld hl, CHANNEL_DUTY_CYCLE
 	add hl, bc
 	ld a, [hli]
@@ -308,47 +309,47 @@ UpdateSound_Bank13:
 	call HandleNoise_Bank13
 	ld a, [wSFXPriority]
 	and a
-	jr z, .asm_4c20a
+	jr z, .next
 	ld a, [wCurChannel]
 	cp $4
-	jr nc, .asm_4c219
+	jr nc, .sfxChannel
 	ld hl, wChannel5Flags1
 	bit SOUND_CHANNEL_ON, [hl]
-	jr nz, .asm_4c204
+	jr nz, .restNote
 	ld hl, wChannel6Flags1
 	bit SOUND_CHANNEL_ON, [hl]
-	jr nz, .asm_4c204
+	jr nz, .restNote
 	ld hl, wChannel7Flags1
 	bit SOUND_CHANNEL_ON, [hl]
-	jr nz, .asm_4c204
+	jr nz, .restNote
 	ld hl, wChannel8Flags1
 	bit SOUND_CHANNEL_ON, [hl]
-	jr z, .asm_4c20a
-.asm_4c204
+	jr z, .next
+.restNote
 	ld hl, CHANNEL_NOTE_FLAGS
 	add hl, bc
 	set NOTE_REST, [hl]
-.asm_4c20a
+.next
 	ld a, [wCurChannel]
 	cp $4
-	jr nc, .asm_4c219
+	jr nc, .sfxChannel
 	ld hl, CHANNEL_STRUCT_LENGTH * NUM_MUSIC_CHANS + CHANNEL_FLAGS1
 	add hl, bc
 	bit SOUND_CHANNEL_ON, [hl]
-	jr nz, .asm_4c227
-.asm_4c219
+	jr nz, .soundChannelOn
+.sfxChannel
 	call UpdateChannels_Bank13
 	ld hl, CHANNEL_TRACKS
 	add hl, bc
 	ld a, [wSoundOutput]
 	or [hl]
 	ld [wSoundOutput], a
-.asm_4c227
+.soundChannelOn
 	ld hl, CHANNEL_NOTE_FLAGS
 	add hl, bc
 	xor a
 	ld [hl], a
-.asm_4c22d
+.nextChannel
 	ld hl, CHANNEL_STRUCT_LENGTH
 	add hl, bc
 	ld c, l
@@ -357,7 +358,7 @@ UpdateSound_Bank13:
 	inc a
 	ld [wCurChannel], a
 	cp $8
-	jp nz, .asm_4c18f
+	jp nz, .loop
 	call FadeMusic_Bank13
 	ld a, [wVolume]
 	ldh [rNR50], a
@@ -392,31 +393,31 @@ UpdateChannels_Channel1_Bank13:
 	ld hl, CHANNEL_NOTE_FLAGS
 	add hl, bc
 	bit NOTE_PITCH_SWEEP, [hl]
-	jr z, .asm_4c27b
+	jr z, .noPitchSweep
 	ld a, [wPitchSweep]
 	ldh [rNR10], a
-.asm_4c27b
+.noPitchSweep
 	bit NOTE_REST, [hl]
-	jr nz, .asm_4c2ba
+	jr nz, .ch1Rest
 	bit NOTE_NOISE_SAMPLING, [hl]
-	jr nz, .asm_4c2c6
+	jr nz, .ch1NoiseSampling
 	bit NOTE_VIBRATO_OVERRIDE, [hl]
-	jr nz, .asm_4c2b4
+	jr nz, .ch1VibratoOverride
 	bit NOTE_FREQ_OVERRIDE, [hl]
-	jr z, .asm_4c295
+	jr z, .ch1CheckEnvOverride
 	ld a, [wCurTrackFrequency]
 	ldh [rNR13], a
 	ld a, [wCurTrackFrequency + 1]
 	ldh [rNR14], a
-.asm_4c295
+.ch1CheckEnvOverride
 	bit NOTE_ENV_OVERRIDE, [hl]
-	jr z, .asm_4c2a5
+	jr z, .ch1CheckDutyOverride
 	ld a, [wCurTrackVolumeEnvelope]
 	ldh [rNR12], a
 	ld a, [wCurTrackFrequency + 1]
 	or $80
 	ldh [rNR14], a
-.asm_4c2a5
+.ch1CheckDutyOverride
 	bit NOTE_DUTY_OVERRIDE, [hl]
 	ret z
 	ld a, [wCurTrackDuty]
@@ -427,12 +428,12 @@ UpdateChannels_Channel1_Bank13:
 	ldh [rNR11], a
 	ret
 
-.asm_4c2b4
+.ch1VibratoOverride
 	ld a, [wCurTrackFrequency]
 	ldh [rNR13], a
 	ret
 
-.asm_4c2ba
+.ch1Rest
 	ld a, $8
 	ldh [rNR12], a
 	ld a, [wCurTrackFrequency + 1]
@@ -440,7 +441,7 @@ UpdateChannels_Channel1_Bank13:
 	ldh [rNR14], a
 	ret
 
-.asm_4c2c6
+.ch1NoiseSampling
 	ld hl, wCurTrackDuty
 	ld a, $3f
 	or [hl]
@@ -458,26 +459,26 @@ UpdateChannels_Channel2_Bank13:
 	ld hl, CHANNEL_NOTE_FLAGS
 	add hl, bc
 	bit NOTE_REST, [hl]
-	jr nz, .asm_4c323
+	jr nz, .ch2Rest
 	bit NOTE_NOISE_SAMPLING, [hl]
-	jr nz, .asm_4c32f
+	jr nz, .ch2NoiseSampling
 	bit NOTE_VIBRATO_OVERRIDE, [hl]
-	jr nz, .asm_4c31d
+	jr nz, .ch2VibratoOverride
 	bit NOTE_FREQ_OVERRIDE, [hl]
-	jr z, .asm_4c2fe
+	jr z, .ch2CheckEnvOverride
 	ld a, [wCurTrackFrequency]
 	ldh [rNR23], a
 	ld a, [wCurTrackFrequency + 1]
 	ldh [rNR24], a
-.asm_4c2fe
+.ch2CheckEnvOverride
 	bit NOTE_ENV_OVERRIDE, [hl]
-	jr z, .asm_4c30e
+	jr z, .ch2CheckDutyOverride
 	ld a, [wCurTrackVolumeEnvelope]
 	ldh [rNR22], a
 	ld a, [wCurTrackFrequency + 1]
 	or $80
 	ldh [rNR24], a
-.asm_4c30e
+.ch2CheckDutyOverride
 	bit NOTE_DUTY_OVERRIDE, [hl]
 	ret z
 	ld a, [wCurTrackDuty]
@@ -488,12 +489,12 @@ UpdateChannels_Channel2_Bank13:
 	ldh [rNR21], a
 	ret
 
-.asm_4c31d
+.ch2VibratoOverride
 	ld a, [wCurTrackFrequency]
 	ldh [rNR23], a
 	ret
 
-.asm_4c323
+.ch2Rest
 	ld a, $8
 	ldh [rNR22], a
 	ld a, [wCurTrackFrequency + 1]
@@ -501,7 +502,7 @@ UpdateChannels_Channel2_Bank13:
 	ldh [rNR24], a
 	ret
 
-.asm_4c32f
+.ch2NoiseSampling
 	ld hl, wCurTrackDuty
 	ld a, $3f
 	or [hl]
@@ -519,18 +520,18 @@ UpdateChannels_Channel3_Bank13:
 	ld hl, CHANNEL_NOTE_FLAGS
 	add hl, bc
 	bit NOTE_REST, [hl]
-	jr nz, .asm_4c387
+	jr nz, .ch3Rest
 	bit NOTE_NOISE_SAMPLING, [hl]
-	jr nz, .asm_4c38b
+	jr nz, .ch3NoiseSampling
 	bit NOTE_VIBRATO_OVERRIDE, [hl]
-	jr nz, .asm_4c381
+	jr nz, .ch3VibratoOverride
 	bit NOTE_FREQ_OVERRIDE, [hl]
-	jr z, .asm_4c367
+	jr z, .ch3CheckEnvOverride
 	ld a, [wCurTrackFrequency]
 	ldh [rNR33], a
 	ld a, [wCurTrackFrequency + 1]
 	ldh [rNR34], a
-.asm_4c367
+.ch3CheckEnvOverride
 	bit NOTE_ENV_OVERRIDE, [hl]
 	ret z
 	xor a
@@ -545,17 +546,17 @@ UpdateChannels_Channel3_Bank13:
 	ldh [rNR34], a
 	ret
 
-.asm_4c381
+.ch3VibratoOverride
 	ld a, [wCurTrackFrequency]
 	ldh [rNR33], a
 	ret
 
-.asm_4c387
+.ch3Rest
 	xor a
 	ldh [rNR30], a
 	ret
 
-.asm_4c38b
+.ch3NoiseSampling
 	ld a, $3f
 	ldh [rNR31], a
 	xor a
@@ -603,14 +604,14 @@ UpdateChannels_Channel4_Bank13:
 	ld hl, CHANNEL_NOTE_FLAGS
 	add hl, bc
 	bit NOTE_REST, [hl]
-	jr nz, .asm_4c3f1
+	jr nz, .ch4Rest
 	bit NOTE_NOISE_SAMPLING, [hl]
-	jr nz, .asm_4c3fa
+	jr nz, .ch4NoiseSampling
 	bit NOTE_FREQ_OVERRIDE, [hl]
-	jr z, .asm_4c3e4
+	jr z, .ch4CheckEnvOverride
 	ld a, [wCurTrackFrequency]
 	ldh [rNR43], a
-.asm_4c3e4
+.ch4CheckEnvOverride
 	bit NOTE_ENV_OVERRIDE, [hl]
 	ret z
 	ld a, [wCurTrackVolumeEnvelope]
@@ -619,14 +620,14 @@ UpdateChannels_Channel4_Bank13:
 	ldh [rNR44], a
 	ret
 
-.asm_4c3f1
+.ch4Rest
 	ld a, $8
 	ldh [rNR42], a
 	ld a, $80
 	ldh [rNR44], a
 	ret
 
-.asm_4c3fa
+.ch4NoiseSampling
 	ld a, $3f
 	ldh [rNR41], a
 	ld a, [wCurTrackVolumeEnvelope]
@@ -643,12 +644,12 @@ FadeMusic_Bank13:
 	ret z
 	ld a, [wMusicFadeCount]
 	and a
-	jr z, .asm_4c41d
+	jr z, .update
 	dec a
 	ld [wMusicFadeCount], a
 	ret
 
-.asm_4c41d
+.update
 	ld a, [wMusicFade]
 	ld d, a
 	and $7f
@@ -656,13 +657,13 @@ FadeMusic_Bank13:
 	ld a, [wVolume]
 	and $7
 	bit MUSIC_FADE_IN_F, d
-	jr nz, .asm_4c448
+	jr nz, .fadeIn
 	and a
-	jr z, .asm_4c435
+	jr z, .noVolume
 	dec a
-	jr .asm_4c454
+	jr .updateVolume
 
-.asm_4c435
+.noVolume
 	ld a, [wMusicFadeID]
 	ld e, a
 	ld a, [wMusicFadeID + 1]
@@ -674,18 +675,18 @@ FadeMusic_Bank13:
 	set MUSIC_FADE_IN_F, [hl]
 	ret
 
-.asm_4c448
+.fadeIn
 	cp $7
-	jr nc, .asm_4c44f
+	jr nc, .maxVolume
 	inc a
-	jr .asm_4c454
+	jr .updateVolume
 
-.asm_4c44f
+.maxVolume
 	xor a
 	ld [wMusicFade], a
 	ret
 
-.asm_4c454
+.updateVolume
 	ld d, a
 	swap a
 	or d
@@ -702,9 +703,9 @@ LoadNote_Bank13:
 	ld a, [hl]
 	ld hl, wCurNoteDuration
 	sub [hl]
-	jr nc, .asm_4c470
+	jr nc, .ok
 	ld a, $1
-.asm_4c470
+.ok
 	ld [hl], a
 	ld hl, CHANNEL_FREQUENCY
 	add hl, bc
@@ -722,7 +723,7 @@ LoadNote_Bank13:
 	ld hl, CHANNEL_PITCH_SLIDE_TARGET + 1
 	add hl, bc
 	sub [hl]
-	jr nc, .asm_4c4ab
+	jr nc, .greaterThan
 	ld hl, CHANNEL_FLAGS3
 	add hl, bc
 	set SOUND_PITCH_SLIDE_DIR, [hl]
@@ -744,9 +745,9 @@ LoadNote_Bank13:
 	ld a, [hl]
 	sub d
 	ld d, a
-	jr .asm_4c4c9
+	jr .resume
 
-.asm_4c4ab
+.greaterThan
 	ld hl, CHANNEL_FLAGS3
 	add hl, bc
 	res SOUND_PITCH_SLIDE_DIR, [hl]
@@ -767,23 +768,23 @@ LoadNote_Bank13:
 	add hl, bc
 	sub [hl]
 	ld d, a
-.asm_4c4c9
+.resume
 	push bc
 	ld hl, wCurNoteDuration
 	ld b, $0
-.asm_4c4cf
+.loop
 	inc b
 	ld a, e
 	sub [hl]
 	ld e, a
-	jr nc, .asm_4c4cf
+	jr nc, .loop
 	ld a, d
 	and a
-	jr z, .asm_4c4dc
+	jr z, .quit
 	dec d
-	jr .asm_4c4cf
+	jr .loop
 
-.asm_4c4dc
+.quit
 	ld a, e
 	add [hl]
 	ld d, b
@@ -805,7 +806,7 @@ GeneralHandler_Bank13:
 	ld hl, CHANNEL_FLAGS2
 	add hl, bc
 	bit SOUND_DUTY_LOOP, [hl]
-	jr z, .asm_4c50b
+	jr z, .pitchOffset
 	ld hl, CHANNEL_DUTY_CYCLE_PATTERN
 	add hl, bc
 	ld a, [hl]
@@ -817,11 +818,11 @@ GeneralHandler_Bank13:
 	ld hl, CHANNEL_NOTE_FLAGS
 	add hl, bc
 	set NOTE_DUTY_OVERRIDE, [hl]
-.asm_4c50b
+.pitchOffset
 	ld hl, CHANNEL_FLAGS2
 	add hl, bc
 	bit SOUND_PITCH_OFFSET, [hl]
-	jr z, .asm_4c529
+	jr z, .pitchSlide
 	ld hl, CHANNEL_PITCH_OFFSET
 	add hl, bc
 	ld e, [hl]
@@ -838,11 +839,11 @@ GeneralHandler_Bank13:
 	ld [hl], e
 	inc hl
 	ld [hl], d
-.asm_4c529
+.pitchSlide
 	ld hl, CHANNEL_FLAGS2
 	add hl, bc
 	bit SOUND_PITCH_SLIDE, [hl]
-	jp z, .asm_4c5c1
+	jp z, .vibrato
 	ld hl, CHANNEL_FREQUENCY
 	add hl, bc
 	ld e, [hl]
@@ -851,7 +852,7 @@ GeneralHandler_Bank13:
 	ld hl, CHANNEL_FLAGS3
 	add hl, bc
 	bit SOUND_PITCH_SLIDE_DIR, [hl]
-	jr z, .asm_4c574
+	jr z, .decreasing
 	ld hl, CHANNEL_PITCH_SLIDE_AMOUNT
 	add hl, bc
 	ld l, [hl]
@@ -876,16 +877,16 @@ GeneralHandler_Bank13:
 	add hl, bc
 	ld a, [hl]
 	cp d
-	jp c, .asm_4c5a1
-	jr nz, .asm_4c5b4
+	jp c, .finishedPitchSlide
+	jr nz, .continuePitchSlide
 	ld hl, CHANNEL_PITCH_SLIDE_TARGET
 	add hl, bc
 	ld a, [hl]
 	cp e
-	jp c, .asm_4c5a1
-	jr .asm_4c5b4
+	jp c, .finishedPitchSlide
+	jr .continuePitchSlide
 
-.asm_4c574
+.decreasing
 	ld a, e
 	ld hl, CHANNEL_PITCH_SLIDE_AMOUNT
 	add hl, bc
@@ -910,14 +911,14 @@ GeneralHandler_Bank13:
 	add hl, bc
 	ld a, d
 	cp [hl]
-	jr c, .asm_4c5a1
-	jr nz, .asm_4c5b4
+	jr c, .finishedPitchSlide
+	jr nz, .continuePitchSlide
 	ld hl, CHANNEL_PITCH_SLIDE_TARGET
 	add hl, bc
 	ld a, e
 	cp [hl]
-	jr nc, .asm_4c5b4
-.asm_4c5a1
+	jr nc, .continuePitchSlide
+.finishedPitchSlide
 	ld hl, CHANNEL_FLAGS2
 	add hl, bc
 	res SOUND_PITCH_SLIDE, [hl]
@@ -931,7 +932,7 @@ GeneralHandler_Bank13:
 	ld e, [hl]
 	inc hl
 	ld d, [hl]
-.asm_4c5b4
+.continuePitchSlide
 	ld hl, CHANNEL_FREQUENCY
 	add hl, bc
 	ld [hl], e
@@ -940,32 +941,32 @@ GeneralHandler_Bank13:
 	ld hl, CHANNEL_NOTE_FLAGS
 	add hl, bc
 	set NOTE_FREQ_OVERRIDE, [hl]
-.asm_4c5c1
+.vibrato
 	ld hl, CHANNEL_FLAGS2
 	add hl, bc
 	bit SOUND_VIBRATO, [hl]
-	jr z, .asm_4c61a
+	jr z, .noteCutoff
 	ld hl, CHANNEL_VIBRATO_DELAY_COUNT
 	add hl, bc
 	ld a, [hl]
 	and a
-	jr nz, .asm_4c5e3
+	jr nz, .subExit
 	ld hl, CHANNEL_VIBRATO_EXTENT
 	add hl, bc
 	ld a, [hl]
 	and a
-	jr z, .asm_4c61a
+	jr z, .noteCutoff
 	ld d, a
 	ld hl, CHANNEL_VIBRATO_RATE
 	add hl, bc
 	ld a, [hl]
 	and $f
-	jr z, .asm_4c5e6
-.asm_4c5e3
+	jr z, .toggle
+.subExit
 	dec [hl]
-	jr .asm_4c61a
+	jr .noteCutoff
 
-.asm_4c5e6
+.toggle
 	ld a, [hl]
 	swap [hl]
 	or [hl]
@@ -975,31 +976,31 @@ GeneralHandler_Bank13:
 	ld hl, CHANNEL_FLAGS3
 	add hl, bc
 	bit SOUND_VIBRATO_DIR, [hl]
-	jr z, .asm_4c605
+	jr z, .down
 	res SOUND_VIBRATO_DIR, [hl]
 	ld a, d
 	and $f
 	ld d, a
 	ld a, e
 	sub d
-	jr nc, .asm_4c611
+	jr nc, .noCarry
 	ld a, $0
-	jr .asm_4c611
+	jr .noCarry
 
-.asm_4c605
+.down
 	set SOUND_VIBRATO_DIR, [hl]
 	ld a, d
 	and $f0
 	swap a
 	add e
-	jr nc, .asm_4c611
+	jr nc, .noCarry
 	ld a, $ff
-.asm_4c611
+.noCarry
 	ld [wCurTrackFrequency], a
 	ld hl, CHANNEL_NOTE_FLAGS
 	add hl, bc
 	set NOTE_VIBRATO_OVERRIDE, [hl]
-.asm_4c61a
+.noteCutoff
 	ld hl, CHANNEL_FLAGS2
 	add hl, bc
 	bit SOUND_UNKN_0B, [hl]
@@ -1008,11 +1009,11 @@ GeneralHandler_Bank13:
 	add hl, bc
 	ld a, [hl]
 	and a
-	jr z, .asm_4c62b
+	jr z, .rest
 	dec [hl]
 	ret
 
-.asm_4c62b
+.rest
 	ld hl, CHANNEL_NOTE_FLAGS
 	add hl, bc
 	set NOTE_REST, [hl]
@@ -1025,12 +1026,12 @@ HandleNoise_Bank13:
 	ret z
 	ld a, [wNoiseSampleDelay]
 	and a
-	jr z, .asm_4c644
+	jr z, .readSample
 	dec a
 	ld [wNoiseSampleDelay], a
 	ret
 
-.asm_4c644
+.readSample
 	ld hl, wNoiseSampleAddress
 	ld e, [hl]
 	inc hl
@@ -1062,14 +1063,14 @@ HandleNoise_Bank13:
 ParseMusic_Bank13:
 	call GetMusicByte_Bank13
 	cp $ff
-	jr z, .asm_4c6c9
+	jr z, .soundRet
 	cp $d0
-	jr c, .asm_4c680
-.asm_4c67b
+	jr c, .readNote
+.readCommand
 	call ParseMusicCommand_Bank13
 	jr ParseMusic_Bank13
 
-.asm_4c680
+.readNote
 	ld hl, CHANNEL_FLAGS1
 	add hl, bc
 	bit SOUND_SFX, [hl]
@@ -1084,7 +1085,7 @@ ParseMusic_Bank13:
 	ld a, [wCurMusicByte]
 	swap a
 	and $f
-	jr z, .asm_4c6c2
+	jr z, .rest
 	ld hl, CHANNEL_PITCH
 	add hl, bc
 	ld [hl], a
@@ -1103,36 +1104,36 @@ ParseMusic_Bank13:
 	set NOTE_NOISE_SAMPLING, [hl]
 	jp LoadNote_Bank13
 
-.asm_4c6c2
+.rest
 	ld hl, CHANNEL_NOTE_FLAGS
 	add hl, bc
 	set NOTE_REST, [hl]
 	ret
 
-.asm_4c6c9
+.soundRet
 	ld hl, CHANNEL_FLAGS1
 	add hl, bc
 	bit SOUND_SUBROUTINE, [hl]
-	jr nz, .asm_4c67b
+	jr nz, .readCommand
 	ld a, [wCurChannel]
 	cp $4
-	jr nc, .asm_4c6e0
+	jr nc, .chan5to8
 	ld hl, CHANNEL_STRUCT_LENGTH * NUM_MUSIC_CHANS + CHANNEL_FLAGS1
 	add hl, bc
 	bit SOUND_CHANNEL_ON, [hl]
-	jr nz, .asm_4c6f6
-.asm_4c6e0
+	jr nz, .ok
+.chan5to8
 	ld hl, CHANNEL_FLAGS1
 	add hl, bc
 	bit SOUND_CRY, [hl]
 	call nz, RestoreVolume_Bank13
 	ld a, [wCurChannel]
 	cp $4
-	jr nz, .asm_4c6f6
+	jr nz, .ok
 	xor a
 	ldh [rNR10], a
 	ld [wPitchSweep], a
-.asm_4c6f6
+.ok
 	ld hl, CHANNEL_FLAGS1
 	add hl, bc
 	res SOUND_CHANNEL_ON, [hl]
@@ -1359,22 +1360,22 @@ Music_Loop_Bank13:
 	ld hl, CHANNEL_FLAGS1
 	add hl, bc
 	bit SOUND_LOOPING, [hl]
-	jr nz, .asm_4c859
+	jr nz, .checkLoop
 	and a
-	jr z, .asm_4c862
+	jr z, .loop
 	dec a
 	set SOUND_LOOPING, [hl]
 	ld hl, CHANNEL_LOOP_COUNT
 	add hl, bc
 	ld [hl], a
-.asm_4c859
+.checkLoop
 	ld hl, CHANNEL_LOOP_COUNT
 	add hl, bc
 	ld a, [hl]
 	and a
-	jr z, .asm_4c872
+	jr z, .endLoop
 	dec [hl]
-.asm_4c862
+.loop
 	call GetMusicByte_Bank13
 	ld e, a
 	call GetMusicByte_Bank13
@@ -1386,7 +1387,7 @@ Music_Loop_Bank13:
 	ld [hl], d
 	ret
 
-.asm_4c872
+.endLoop
 	ld hl, CHANNEL_FLAGS1
 	add hl, bc
 	res SOUND_LOOPING, [hl]
@@ -1414,7 +1415,7 @@ Music_JumpIf_Bank13:
 	ld hl, CHANNEL_CONDITION
 	add hl, bc
 	cp [hl]
-	jr z, .asm_4c8a5
+	jr z, .jump
 	ld hl, CHANNEL_MUSIC_ADDRESS
 	add hl, bc
 	ld e, [hl]
@@ -1427,7 +1428,7 @@ Music_JumpIf_Bank13:
 	ld [hl], e
 	ret
 
-.asm_4c8a5
+.jump
 	call GetMusicByte_Bank13
 	ld e, a
 	call GetMusicByte_Bank13
@@ -1540,11 +1541,11 @@ Music_ToggleSFX_Bank13:
 	ld hl, CHANNEL_FLAGS1
 	add hl, bc
 	bit SOUND_SFX, [hl]
-	jr z, .asm_4c95c
+	jr z, .on
 	res SOUND_SFX, [hl]
 	ret
 
-.asm_4c95c
+.on
 	set SOUND_SFX, [hl]
 	ret
 
@@ -1552,11 +1553,11 @@ Music_ToggleNoise_Bank13:
 	ld hl, CHANNEL_FLAGS1
 	add hl, bc
 	bit SOUND_NOISE, [hl]
-	jr z, .asm_4c96a
+	jr z, .on
 	res SOUND_NOISE, [hl]
 	ret
 
-.asm_4c96a
+.on
 	set SOUND_NOISE, [hl]
 	call GetMusicByte_Bank13
 	ld [wSFXNoiseSampleSet], a
@@ -1646,13 +1647,13 @@ Music_TempoRelative_Bank13:
 	; cast to s16
 	ld e, a
 	cp $80
-	jr nc, .asm_4c9f5
+	jr nc, .negative
 	ld d, $0
-	jr .asm_4c9f7
+	jr .ok
 
-.asm_4c9f5
+.negative
 	ld d, $ff
-.asm_4c9f7
+.ok
 	ld hl, CHANNEL_TEMPO
 	add hl, bc
 	ld a, [hli]
@@ -1718,15 +1719,15 @@ GetFrequency_Bank13:
 	inc hl
 	ld d, [hl]
 	pop af
-.asm_4ca4b
+.loop
 	cp $7
-	jr nc, .asm_4ca56
+	jr nc, .ok
 	sra d
 	rr e
 	inc a
-	jr .asm_4ca4b
+	jr .loop
 
-.asm_4ca56
+.ok
 	ld a, d
 	and $7
 	ld d, a
@@ -1763,22 +1764,22 @@ SetNoteDuration_Bank13:
 
 SetNoteDuration_Multiply_Bank13:
 	ld h, $0
-.asm_4ca88
+.loop
 	srl a
-	jr nc, .asm_4ca8d
+	jr nc, .skip
 	add hl, de
-.asm_4ca8d
+.skip
 	sla e
 	rl d
 	and a
-	jr nz, .asm_4ca88
+	jr nz, .loop
 	ret
 
 SetGlobalTempo_Bank13:
 	push bc
 	ld a, [wCurChannel]
 	cp $4
-	jr nc, .asm_4cab7
+	jr nc, .sfxChannels
 	ld bc, wChannel1
 	call Tempo_Bank13
 	ld bc, wChannel2
@@ -1787,9 +1788,9 @@ SetGlobalTempo_Bank13:
 	call Tempo_Bank13
 	ld bc, wChannel4
 	call Tempo_Bank13
-	jr .asm_4cacf
+	jr .end
 
-.asm_4cab7
+.sfxChannels
 	ld bc, wChannel5
 	call Tempo_Bank13
 	ld bc, wChannel6
@@ -1798,7 +1799,7 @@ SetGlobalTempo_Bank13:
 	call Tempo_Bank13
 	ld bc, wChannel8
 	call Tempo_Bank13
-.asm_4cacf
+.end
 	pop bc
 	ret
 
@@ -1817,10 +1818,10 @@ Tempo_Bank13:
 StartChannel_Bank13:
 	call ResetPitchSweep_Bank13
 	ld a, [wCurLoadingChannel]
-	jr .asm_4caea
+	jr .gotChannel
 
 	ld a, [wCurChannel]
-.asm_4caea
+.gotChannel
 	call SetLRTracks_Bank13
 	ld hl, CHANNEL_FLAGS1
 	add hl, bc
